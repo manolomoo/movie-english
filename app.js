@@ -51,7 +51,7 @@
   }
 
   function prefs() {
-    return Object.assign({ hideZh: false, hideEn: false, rate: 1 }, load(PREF, {}));
+    return Object.assign({ rate: 1 }, load(PREF, {}));
   }
   function savePrefs(p) {
     save(PREF, p);
@@ -98,7 +98,7 @@
     let out = "";
     let cur = 0;
     ranges.forEach(([a, b, word]) => {
-      out += esc(en.slice(cur, a)) + `<span class="kw" data-word="${esc(word)}">${esc(en.slice(a, b))}</span>`;
+      out += esc(en.slice(cur, a)) + `<span class="kw" role="button" tabindex="0" data-word="${esc(word)}">${esc(en.slice(a, b))}</span>`;
       cur = b;
     });
     return out + esc(en.slice(cur));
@@ -158,11 +158,7 @@
     audio.preload = "auto";
     let lessonData = null;
     let pref = prefs();
-    let mode = null; // {type, id}
     let playToken = 0;
-    let loopOn = false;
-    let finishPlay = null;
-
     const $ = (id) => document.getElementById(id);
 
     function toast(msg) {
@@ -179,15 +175,55 @@
     let selected, inGap = false;
     const english = s => highlight(s.en, [...(s.highlights || []), ...(s.vocab || []).map(v => v.w)]);
 
+
+    const panel = $("panel");
+    const screen = $("screen");
+    // 字幕中的變化形與詞條原形
+    const aliases = new Map([
+      ["wind the clocks back", "wind the clock back"],
+      ["squealers", "squealer"],
+      ["putting the word out", "put the word out"],
+      ["teach him some manners", "teach someone some manners"],
+      ["taking things", "take ... seriously"]
+    ]);
+
+    function lookup(word) {
+      const key = aliases.get(word) || word;
+      const entries = [...selected.vocab, ...(selected.card?.items || [])];
+      const name = entry => (entry.w || entry.phrase).toLowerCase();
+      let index = entries.findIndex(entry => name(entry) === key);
+      if (index < 0) index = entries.findIndex(entry => name(entry).includes(key));
+      const entry = entries[index];
+      if (!entry) return;
+      if (entry.audio) playSrc(entry.audio);
+      else pauseVideo();
+      if (screen.classList.contains("theater")) {
+        $("word").textContent = entry.w || entry.phrase;
+        $("meaning").textContent = [entry.type, entry.zh].filter(Boolean).join(" ");
+        $("lookup").hidden = false;
+        $("replay").disabled = !entry.audio;
+        $("replay").onclick = () => playSrc(entry.audio);
+        return;
+      }
+      const row = panel.querySelectorAll(".vw")[index];
+      panel.scrollTo({top:row.offsetTop - (panel.clientHeight - row.offsetHeight)/2, behavior:"smooth"});
+      row.animate([{background:"#efbf7844", borderColor:"#efbf78"}, {background:"transparent", borderColor:"transparent"}],
+        {duration:850, iterations:2});
+    }
+
     function select(s) {
-      if (!s) return;
-      if (selected === s && !inGap) return;
+      if (!s || (selected === s && !inGap)) return;
       inGap = false;
-      selected = s;
-      $("lookup").hidden = true;
-      $("number").textContent = `第 ${s.id} / ${lessonData.sentences.length} 句`;
-      $("prev").disabled = s === lessonData.sentences[0];
-      $("next").disabled = s === lessonData.sentences.at(-1);
+      if (selected !== s) {
+        selected = s;
+        $("lookup").hidden = true;
+        $("number").textContent = `第 ${s.id} / ${lessonData.sentences.length} 句 · ${fmtTime(s.start)}`;
+        $("prev").disabled = s === lessonData.sentences[0];
+        $("next").disabled = s === lessonData.sentences.at(-1);
+        $("detail").innerHTML = sentenceHTML(s);
+        panel.scrollTop = 0;
+        refreshProgress();
+      }
       captions();
     }
 
@@ -197,70 +233,64 @@
       $("captionZh").textContent = language.includes("中") ? selected.zh : "";
     }
 
-    function showNotes() {
-      stop();
-      $("lookup").hidden = true;
-      $("detail").innerHTML = sentenceHTML(selected, true);
-      refreshProgress();
-      $("notes").showModal();
-      $("notes").scrollTop = 0;
-    }
-
-    function setView(view) {
-      const practice = view === "practice";
-      $("list").hidden = $("options").hidden = !practice;
-      $("quick").hidden = practice;
-      $("watch").setAttribute("aria-pressed", !practice);
-      $("practice").setAttribute("aria-pressed", practice);
-      $("shortcuts").hidden = false;
-      expand(true);
-      try { localStorage.setItem("movie-english:mode", view); } catch {}
-    }
 
     function setupControls() {
-      $("infoBtn").onclick = () => $("info").showModal();
-      for (const dialog of [$("info"), $("notes")]) {
-        dialog.querySelector(".sheetHead button:last-child").onclick = () => dialog.close();
-        dialog.onclick = e => { if (e.target === dialog) dialog.close(); };
-      }
-      $("notes").onclose = () => {
-        if (loopOn) stopAudio();
-        $("detail").replaceChildren();
+      const info = $("info");
+      $("infoBtn").onclick = () => info.showModal();
+      info.querySelector("button").onclick = () => info.close();
+      info.onclick = e => { if (e.target === info) info.close(); };
+      $("dismiss").onclick = () => $("lookup").hidden = true;
+      $("captionEn").onclick = e => {
+        const word = e.target.closest(".kw")?.dataset.word;
+        if (word) lookup(word.toLowerCase());
       };
-      $("halt").onclick = stop;
-      $("noteBtn").onclick = showNotes;
-      $("original").onclick = () => { stop(); playSrc(selected.movie, selected.id, "原音"); };
-      $("standard").onclick = () => { stop(); playSrc(selected.tts, selected.id, "Andrew 標準發音"); };
+      $("detail").onclick = e => {
+        const row = e.target.closest("[data-src]");
+        if (row) playSrc(row.dataset.src, row);
+      };
+      document.addEventListener("keydown", e => {
+        if (e.target.matches('[role="button"]') && ["Enter", " "].includes(e.key)) {
+          e.preventDefault();
+          e.target.click();
+        }
+      });
+      $("original").onclick = () => playSrc(selected.movie, $("original"));
+      $("standard").onclick = () => playSrc(selected.tts, $("standard"));
+      $("loop").onclick = () => audio.loop ? stopAudio() : playSrc(selected.movie, $("loop"));
+      $("stopBtn").onclick = stopAudio;
       $("prev").onclick = () => seek(lessonData.sentences[lessonData.sentences.indexOf(selected)-1]);
       $("next").onclick = () => seek(lessonData.sentences[lessonData.sentences.indexOf(selected)+1]);
-      $("dismiss").onclick = () => $("lookup").hidden = true;
-      document.querySelector(".captions").onclick = e => {
-        const word = e.target.closest(".kw")?.dataset.word;
-        const entry = selected.vocab?.find(v => v.w.toLowerCase() === word?.toLowerCase());
-        if (!entry) return showNotes();
-        e.stopPropagation();
-        $("word").textContent = entry.w;
-        $("meaning").textContent = [entry.type, entry.zh].filter(Boolean).join(" ");
-        $("lookup").hidden = false;
-        $("replay").disabled = !entry.audio;
-        $("replay").onclick = () => {
-          stop();
-          playSrc(entry.audio, selected.id, "單字", {inline:true});
-        };
-        if (entry.audio) $("replay").click();
+      $("mark").onclick = () => {
+        setPracticed(lessonData.id, selected.id, !practicedMap(lessonData.id)[selected.id]);
+        refreshProgress();
       };
-      $("watch").onclick = () => setView("watch");
-      $("practice").onclick = () => setView("practice");
-      let view;
-      try { view = localStorage.getItem("movie-english:mode"); } catch {}
-      setView(view === "practice" ? view : "watch");
+      $("rate").onclick = () => {
+        pref.rate = pref.rate === 1 ? 0.75 : 1;
+        savePrefs(pref);
+        applyPref();
+      };
+      $("nextBtn").onclick = () => {
+        const map = practicedMap(lessonData.id);
+        const lines = lessonData.sentences;
+        const i = lines.indexOf(selected) + 1;
+        const next = lines.slice(i).concat(lines.slice(0, i)).find(s => !map[s.id]);
+        if (!next) return toast("全部句子都練過了");
+        seek(next);
+      };
+      applyPref();
     }
 
-    const screen = $("screen");
+    function applyPref() {
+      $("rate").textContent = pref.rate + "×";
+      audio.playbackRate = Number(pref.rate);
+      videoCall("setPlaybackRate", Number(pref.rate));
+    }
+
     const fullscreen = () => document.fullscreenElement || document.webkitFullscreenElement;
     function exitTheater() {
       if (!screen.classList.contains("theater")) return;
       screen.classList.remove("theater");
+      $("lookup").hidden = true;
       if (fullscreen() === screen) (document.exitFullscreen || document.webkitExitFullscreen)?.call(document);
       $("theater").focus({preventScroll:true});
     }
@@ -274,7 +304,6 @@
         captions();
       };
       $("theater").onclick = async () => {
-        expand(true);
         screen.classList.add("theater");
         $("exitTheater").focus({preventScroll:true});
         try {
@@ -283,25 +312,13 @@
       };
       $("exitTheater").onclick = exitTheater;
       document.addEventListener("keydown", e => {
-        if (e.key === "Escape" && !$("notes").open) exitTheater();
+        if (e.key === "Escape") exitTheater();
       });
       for (const event of ["fullscreenchange", "webkitfullscreenchange"]) {
         document.addEventListener(event, () => {
           if (fullscreen() !== screen) exitTheater();
         });
       }
-    }
-
-    function applyPref() {
-      $("list").classList.toggle("listen", !!pref.hideEn);
-      $("zhBtn").textContent = pref.hideZh ? "顯示中文" : "隱藏中文";
-      $("zhBtn").classList.toggle("on", !!pref.hideZh);
-      $("enBtn").textContent = pref.hideEn ? "顯示英文" : "隱藏英文";
-      $("enBtn").classList.toggle("on", !!pref.hideEn);
-      $("list").classList.toggle("hideZh", !!pref.hideZh);
-      $("rate").textContent = pref.rate + "×";
-      audio.playbackRate = Number(pref.rate) || 1;
-      videoCall("setPlaybackRate", audio.playbackRate);
     }
 
     function refreshProgress() {
@@ -311,24 +328,11 @@
       $("progText").textContent = done + "/" + total;
       $("progBar").style.width = total ? (done / total) * 100 + "%" : "0%";
       const map = practicedMap(lessonData.id);
-      document.querySelectorAll(".sent").forEach(card => {
-        const btn = card.querySelector(".mark");
-        const on = !!map[card.dataset.id];
-        card.classList.toggle("done", on);
-        if (btn) {
-          btn.classList.toggle("on", on);
-          btn.textContent = on ? "✓ 已練過" : "標為已練";
-        }
-      });
-    }
-
-    function clearHighlight() {
-      document.querySelectorAll(".sent.hl").forEach((el) => el.classList.remove("hl"));
-      $("nowText").textContent = "";
+      $("mark").setAttribute("aria-pressed", !!map[selected.id]);
     }
 
     let player, pending, timer, current, videoId;
-    let ready = false, failed = false, manualUntil = 0;
+    let ready = false, failed = false;
 
     function videoCall(method, ...args) {
       try {
@@ -350,7 +354,6 @@
       failed = true;
       ready = false;
       clearInterval(timer);
-      if (current) clearHighlight();
       current = pending = null;
       inGap = false;
       captions();
@@ -370,19 +373,11 @@
       $("repeat").disabled = $("pauseEnd").disabled = true;
     }
 
-    function expand(open) {
-      $("screen").hidden = !open;
-      $("collapse").textContent = open ? "收合影片" : "展開影片";
-      $("collapse").setAttribute("aria-expanded", open);
-    }
-
     const startTime = s => s.clipStart ?? s.start;
     function seek(s) {
       if (!s) return;
       stopAudio();
       select(s);
-      expand(true);
-      screen.scrollIntoView({block:"nearest"});
       if (failed) return;
       if (!ready) {
         pending = s;
@@ -390,7 +385,6 @@
         return;
       }
       current = s;
-      markPlaying(s.id, "影片 · 第 " + s.id + " 句");
       videoCall("seekTo", startTime(s), true);
       videoCall("playVideo");
     }
@@ -405,7 +399,6 @@
         }
         if ($("pauseEnd").getAttribute("aria-pressed") === "true") {
           pauseVideo();
-          clearHighlight();
           return;
         }
       }
@@ -416,10 +409,8 @@
         inGap = true;
         captions();
       }
-      if (s === current) return;
+
       current = s;
-      if (s) markPlaying(s.id, "影片 · 第 " + s.id + " 句");
-      else clearHighlight();
     }
 
     function stateChanged({data}) {
@@ -431,7 +422,6 @@
         timer = setInterval(sync, 120);
         sync();
       } else if (data === 0 || data === 2) {
-        if (current) clearHighlight();
         current = null;
       }
     }
@@ -453,12 +443,7 @@
         $("yt").hidden = false;
         $("yt").href = youtube || "https://youtu.be/" + videoId;
       }
-      document.body.classList.add("has-video");
       setupView();
-      $("collapse").onclick = () => {
-        expand(screen.hidden);
-        window.scrollTo(0, 0);
-      };
       if (!videoId) return fallback();
       for (const id of ["repeat","pauseEnd"]) {
         $(id).onclick = () => {
@@ -497,88 +482,35 @@
       document.head.append(script);
     }
 
-    function stop() {
-      pauseVideo();
-      stopAudio();
-    }
 
     function stopAudio() {
       playToken++;
-      loopOn = false;
-      mode = null;
       audio.onended = null;
       audio.pause();
-      if (finishPlay) {
-        const done = finishPlay;
-        finishPlay = null;
-        done(false);
-      }
-      try {
-        audio.removeAttribute("src");
-        audio.load();
-      } catch (e) {}
-      clearHighlight();
-      document.querySelectorAll(".acts .b.on").forEach((b) => b.classList.remove("on"));
+      audio.loop = false;
+      audio.removeAttribute("src");
+      $("stopBtn").disabled = true;
+      panel.querySelector(".on")?.classList.remove("on");
     }
 
-    function markPlaying(sid, label) {
-      clearHighlight();
-      const card = document.getElementById("s" + sid);
-      if (card) {
-        card.classList.add("hl");
-        if (mode?.type === "all" && !$("list").hidden && !screen.classList.contains("theater") && Date.now() > manualUntil) card.scrollIntoView({ block: "start", behavior: "smooth" });
-      }
-      $("nowText").textContent = label || "";
-    }
-
-    function playSrc(src, sid, label, opts) {
-      if (!opts?.inline) select(lessonData.sentences.find(s => s.id === sid));
+    async function playSrc(src, button) {
+      pauseVideo();
+      stopAudio();
+      if (!src) return;
       const token = playToken;
-      loopOn = !!(opts && opts.loop);
-      audio.onended = null;
-      audio.pause();
       audio.src = src;
-      audio.loop = loopOn;
-      const applyRate = () => {
-        audio.playbackRate = Number(pref.rate) || 1;
-      };
-      applyRate();
-      audio.onloadedmetadata = applyRate;
-      if (opts?.inline) $("nowText").textContent = label;
-      else markPlaying(sid, label);
-      const started = audio.play();
-      if (started && started.catch) {
-        started.catch(() => { if (token === playToken) toast("無法播放，請再點一次"); });
-      }
-      return new Promise((resolve) => {
-        finishPlay = resolve;
-        audio.onended = () => {
-          if (finishPlay !== resolve) return;
-          if (token !== playToken) {
-            finishPlay = null;
-            return resolve(false);
-          }
-          if (loopOn) return;
-          finishPlay = null;
-          if (!mode) clearHighlight();
-          resolve(true);
-        };
-      });
-    }
-
-    async function playAllFrom(startId) {
-      stop();
-      const token = playToken;
-      mode = { type: "all", id: startId };
-      const btn = document.querySelector('.sent[data-id="' + startId + '"] [data-a="all"]');
-      if (btn) btn.classList.add("on");
-      for (const s of lessonData.sentences) {
-        if (s.id < startId) continue;
+      audio.loop = button === $("loop");
+      audio.playbackRate = Number(pref.rate);
+      button?.classList.add("on");
+      $("stopBtn").disabled = false;
+      audio.onended = stopAudio;
+      try {
+        await audio.play();
+      } catch {
         if (token !== playToken) return;
-        const ok = await playSrc(s.movie, s.id, "連播 " + s.id + " / " + lessonData.sentences.length);
-        if (!ok || token !== playToken) return;
+        stopAudio();
+        toast("無法播放，請再點一次");
       }
-      if (token === playToken) stop();
     }
 
     function grammar(text) {
@@ -593,7 +525,7 @@
       return src ? ' role="button" tabindex="0" data-src="' + esc(src) + '"' : "";
     }
 
-    function sentenceHTML(s, sheet = false) {
+    function sentenceHTML(s) {
       const vocab = (s.vocab || [])
         .map(
           (v) =>
@@ -607,7 +539,7 @@
         )
         .join("");
       let card = "";
-      if (s.card && (sheet || !s.card.cues?.length || s.card.cues[0] === s.id)) {
+      if (s.card) {
         const items = (s.card.items || [])
           .map(
             (it) =>
@@ -636,122 +568,10 @@
           '<div class="exzh">' +
           esc(s.card.example.zh) +
           "</div>" +
-          '<button type="button" class="b" data-a="ex">🔊 例句標準發音</button></div>';
+          "</div>";
       }
-      return (
-        '<article class="sent" id="' +
-        (sheet ? "activeNote" : "s" + s.id) +
-        '" data-id="' +
-        s.id +
-        '">' +
-        (videoId ? '<div class="seek" role="button" tabindex="0">' : '<div>') +
-        '<div class="sh"><span class="num">第 ' +
-        s.id +
-        " 句</span><span class=\"time\">" +
-        fmtTime(s.start) +
-        " – " +
-        fmtTime(s.end) +
-        "</span></div>" +
-        '<div class="listen-ph">先聽原音，再決定要不要看英文。</div>' +
-        '<div class="en">' +
-        english(s) +
-        "</div>" +
-        '<div class="zh">' +
-        esc(s.zh) +
-        "</div>" +
-        '</div><div class="acts">' +
-        (videoId ? '<button class="b" data-a="video">▶ 影片</button>' : "") +
-        '<button type="button" class="b p" data-a="movie">▶ 原音</button>' +
-        '<button type="button" class="b" data-a="loop">🔁 循環</button>' +
-        '<button type="button" class="b" data-a="tts">Andrew 標準發音</button>' +
-        '<button type="button" class="b" data-a="all">▶ 從這句連播</button>' +
-        "</div>" +
-        '<div class="note"><h3>文法／句型</h3>' +
-        grammar(s.grammar) +
-        "<h3>單字</h3>" +
-        vocab +
-        (card || (s.card ? '<button class="more" data-a="notes">查看重點講解</button>' : "")) +
-        '<button type="button" class="mark" data-a="mark">標為已練</button></div></article>'
-      );
-    }
-
-    function bind() {
-      for (const event of ["wheel", "touchmove", "keydown"]) {
-        window.addEventListener(event, () => manualUntil = Date.now() + 3500, {passive:true});
-      }
-      document.addEventListener("keydown", ev => {
-        if (ev.target.matches(".seek,[data-src],.captions div") && ["Enter"," "].includes(ev.key)) {
-          ev.preventDefault();
-          ev.target.click();
-        }
-      });
-      document.addEventListener("click", (ev) => {
-        const btn = ev.target.closest("button,.seek,[data-src]");
-        if (!btn) return;
-        const card = btn.closest(".sent");
-        if (!card) return;
-        const sid = Number(card.dataset.id);
-        const s = lessonData.sentences.find((x) => x.id === sid);
-        if (!s) return;
-        const act = btn.dataset.a;
-        if (act === "notes") { select(s); showNotes(); }
-        else if (btn.dataset.src) {
-          stop();
-          playSrc(btn.dataset.src, sid, btn.matches(".ex") ? "例句" : "單字", {inline:true});
-        } else if (act === "video" || btn.matches(".seek")) { if ($("notes").open) $("notes").close(); seek(s); }
-        else if (act === "movie") {
-          stop();
-          playSrc(s.movie, s.id, "原音");
-        } else if (act === "loop") {
-          if (loopOn && mode && mode.type === "loop" && mode.id === sid) {
-            stop();
-            return;
-          }
-          stop();
-          mode = { type: "loop", id: sid };
-          btn.classList.add("on");
-          playSrc(s.movie, s.id, "循環跟讀", { loop: true });
-        } else if (act === "tts") {
-          stop();
-          playSrc(s.tts, s.id, "標準發音");
-        } else if (act === "all") {
-          playAllFrom(sid);
-        } else if (act === "ex" && s.card) {
-          stop();
-          playSrc(s.card.exampleTts, s.id, "例句");
-        } else if (act === "mark") {
-          const on = !practicedMap(lessonData.id)[sid];
-          setPracticed(lessonData.id, sid, on);
-          refreshProgress();
-        }
-      });
-
-      $("zhBtn").onclick = () => {
-        pref.hideZh = !pref.hideZh;
-        savePrefs(pref);
-        applyPref();
-      };
-      $("enBtn").onclick = () => {
-        pref.hideEn = !pref.hideEn;
-        savePrefs(pref);
-        applyPref();
-      };
-      $("rate").onclick = () => {
-        pref.rate = pref.rate === 1 ? 0.75 : 1;
-        savePrefs(pref);
-        applyPref();
-      };
-      $("stopBtn").onclick = stop;
-      $("nextBtn").onclick = () => {
-        const map = practicedMap(lessonData.id);
-        const lines = lessonData.sentences;
-        const i = lines.indexOf(selected) + 1;
-        const next = lines.slice(i).concat(lines.slice(0, i)).find(s => !map[s.id]);
-        if (!next) return toast("全部句子都練過了");
-        stop();
-        select(next);
-        if (!$("list").hidden) $("s" + next.id).scrollIntoView({block:"start"});
-      };
+      return '<h3>文法／句型</h3>' + grammar(s.grammar) +
+        (vocab ? '<h3>單字</h3>' + vocab : "") + card;
     }
 
     async function start() {
@@ -777,12 +597,8 @@
         setupControls();
         setupVideo();
         $("bar").hidden = false;
-        $("list").innerHTML = lessonData.sentences.map(s => sentenceHTML(s)).join("");
-        bind();
-        applyPref();
-        refreshProgress();
+        panel.hidden = false;
       } catch (err) {
-        $("list").innerHTML = "";
         $("err").hidden = false;
         $("err").textContent = err.message || "載入失敗";
       }

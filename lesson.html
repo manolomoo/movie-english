@@ -11,18 +11,13 @@
 </head>
 <body class="lesson">
 <main>
-  <header class="top">
-    <a href="index.html" aria-label="返回首頁">←</a>
-    <h1 id="title">載入中…</h1>
-    <button id="infoBtn" aria-label="課程資訊">⋯</button>
-  </header>
   <section id="bar" hidden>
     <div id="screen">
       <div class="frame">
         <div id="player"></div>
         <div class="captions">
-          <div role="button" tabindex="0" id="captionEn"></div>
-          <div role="button" tabindex="0" id="captionZh"></div>
+          <div id="captionEn"></div>
+          <div id="captionZh"></div>
         </div>
       </div>
       <button id="exitTheater">✕ 離開</button>
@@ -31,10 +26,8 @@
         <button id="replay" aria-label="重播單字">🔊</button>
         <button id="dismiss" aria-label="關閉快查">✕</button>
       </div>
-      <dialog id="notes" aria-label="當前句筆記">
-        <div class="sheetHead">文法筆記<button id="halt">■ 停止</button><button aria-label="關閉">✕</button></div>
-        <div id="detail"></div>
-      </dialog>
+      <a class="corner" href="index.html" aria-label="返回首頁">←</a>
+      <button class="corner" id="infoBtn" aria-label="課程資訊">⋯</button>
     </div>
     <div class="prog"><i id="progBar"></i></div>
     <div class="tools">
@@ -46,31 +39,26 @@
       <button id="rate"></button>
       <button id="theater" aria-label="劇院模式">⛶</button>
     </div>
-    <div class="seg">
-      <button id="watch">▶ 看片</button>
-      <button id="practice">☰ 逐句練習 <small id="progText"></small></button>
-    </div>
   </section>
-  <div id="shortcuts" hidden>
-    <div id="quick">
+  <section id="panel" hidden aria-label="聯動學習面板">
+    <div class="status">
       <span id="number"></span>
-      <button id="noteBtn">📝 文法筆記</button>
+      <button id="mark" aria-pressed="false">✓ 已練</button>
+      <button id="nextBtn">下一句未練 <small id="progText"></small></button>
+    </div>
+    <div id="quick">
       <button id="original">▶ 原音</button>
-      <button id="standard">🗣 標準</button>
+      <button id="loop">⟲ 循環</button>
+      <button id="standard" aria-label="Andrew 標準發音">🗣 標準</button>
+      <button id="stopBtn" disabled>■ 停止</button>
     </div>
-    <div id="options">
-      <button id="zhBtn"></button><button id="enBtn"></button>
-      <button id="collapse" aria-controls="screen"></button>
-    </div>
-    <button id="stopBtn">■ 停止</button>
-    <button id="nextBtn">下一句未練</button>
-  </div>
-  <span id="nowText" role="status"></span>
-  <div id="list" hidden></div>
+    <div id="detail"></div>
+  </section>
   <p class="err" id="err" hidden></p>
 </main>
 <dialog id="info" aria-label="課程資訊">
   <div class="sheetHead">課程資訊<button aria-label="關閉">✕</button></div>
+  <h1 id="title"></h1>
   <p id="sub"></p>
   <a hidden id="yt" target="_blank" rel="noopener">▶ 在 YouTube 看原片段</a>
   <a id="explained" hidden target="_blank" rel="noopener">🎓 中英講解版</a>

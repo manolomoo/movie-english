@@ -141,7 +141,8 @@
     let language = load(subtitleKey, "英中");
     let selected, inGap = false;
     let entries = [];
-    const english = s => highlight(s.en, [...(s.highlights || []), ...entries.map(v => v.name)]);
+    const simple = s => s.skip || (!s.grammar?.trim() && !s.vocab?.length && !s.card);
+    const english = s => simple(s) ? esc(s.en) : highlight(s.en, [...(s.highlights || []), ...entries.map(v => v.name)]);
 
     function vocabulary(s) {
       const words = new Map();
@@ -197,13 +198,19 @@
       if (!s || (selected === s && !inGap)) return;
       inGap = false;
       if (selected !== s) {
+        if (audio.hasAttribute("src")) stopAudio();
         selected = s;
+        const quiet = simple(s);
+        panel.classList.toggle("quiet", quiet);
+        const explain = $("explain");
+        explain.hidden = quiet || !s.explainAudio;
+        explain.textContent = explain.hidden ? "" : `🎧 語音講解 ${fmtTime(s.explainDuration)}`;
         entries = vocabulary(s);
         $("lookup").hidden = true;
         $("number").textContent = `${s.id} / ${lessonData.sentences.length} · ${fmtTime(s.start)}`;
         $("prev").disabled = s === lessonData.sentences[0];
         $("next").disabled = s === lessonData.sentences.at(-1);
-        $("detail").innerHTML = sentenceHTML(s);
+        $("detail").innerHTML = quiet ? "" : sentenceHTML(s);
         panel.scrollTop = 0;
       }
       captions();
@@ -236,8 +243,10 @@
           e.target.click();
         }
       });
-      const standard = $("standard");
-      standard.onclick = () => standard.classList.contains("on") ? stopAudio() : playSrc(selected.tts, standard);
+      for (const [id, field] of [["standard", "tts"], ["explain", "explainAudio"]]) {
+        const button = $(id);
+        button.onclick = () => button.classList.contains("on") ? stopAudio() : playSrc(selected[field], button);
+      }
       $("prev").onclick = () => seek(lessonData.sentences[lessonData.sentences.indexOf(selected)-1]);
       $("next").onclick = () => seek(lessonData.sentences[lessonData.sentences.indexOf(selected)+1]);
       $("rate").onclick = () => {

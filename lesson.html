@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101114">
+<title>課程｜電影英文</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="w">
+  <div class="top">
+    <a class="nav" href="index.html">← 電影英文首頁</a>
+    <h1 class="lesson-h" id="title">載入中…</h1>
+    <p class="lesson-sub" id="sub"></p>
+    <div class="links"><a class="yt" hidden id="yt" href="#" target="_blank" rel="noopener">▶ 在 YouTube 看原片段</a>
+      <a id="explained" hidden target="_blank" rel="noopener">🎓 中英講解版</a></div>
+  </div>
+  <div class="bar" id="bar" hidden>
+    <div id="video" hidden>
+      <div id="screen">
+        <div class="frame">
+          <div id="player"></div>
+          <div class="captions"><div id="captionEn"></div><div id="captionZh"></div></div>
+        </div>
+        <button id="exitTheater">✕ 離開劇院模式</button>
+      </div>
+      <div class="tools">
+        <button id="collapse" aria-controls="screen">收合影片</button>
+        <button id="repeat" aria-pressed="false">影片單句循環</button>
+        <button id="pauseEnd" aria-pressed="false">句尾暫停</button>
+        <button id="subtitles">字幕：英中</button>
+        <button id="theater">劇院模式</button>
+      </div>
+    </div>
+    <div class="row">
+      <button type="button" class="b" id="zhBtn">隱藏中文</button>
+      <button type="button" class="b" id="enBtn">隱藏英文</button>
+    </div>
+    <div class="seg" id="rate">
+      <button type="button" data-rate="0.75">0.75x</button>
+      <button type="button" class="on" data-rate="1">1x</button>
+    </div>
+    <div class="prog-t"><span id="progText">已練 0 / 0</span><span id="nowText"></span></div>
+    <div class="prog" aria-hidden="true"><i id="progBar"></i></div>
+  </div>
+  <div id="list"><p class="empty">載入句子中…</p></div>
+  <p class="err" id="err" hidden></p>
+</div>
+<div class="dock">
+  <div class="in">
+    <button type="button" class="b" id="stopBtn">⏹ 停止</button>
+    <button type="button" class="b p" id="nextBtn">下一句未練</button>
+  </div>
+</div>
+<div class="toast" role="status" id="toast"></div>
+<script src="app.js"></script>
+<script>MovieEnglish.lesson()</script>
+</body>
+</html>

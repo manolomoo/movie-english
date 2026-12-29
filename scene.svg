@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300">
+<defs>
+ <radialGradient id="sky" cx=".68" cy=".55" r=".7"><stop stop-color="#ffcf83"/><stop offset=".42" stop-color="#926040"/><stop offset=".78" stop-color="#383238"/><stop offset="1" stop-color="#181b21"/></radialGradient>
+ <pattern id="lights" width="19" height="36" patternUnits="userSpaceOnUse"><path fill="#eeb46a" d="M0 0h3v6H0zm9 12h3v6H9zm0 12h3v6H9z"/></pattern>
+ <pattern id="rain" width="63" height="90" patternUnits="userSpaceOnUse"><path stroke="#ffe4c3" opacity=".18" d="M25 0L10 49m49 10-8 26M32 46l-3 10"/></pattern>
+ <path id="city" d="M0 300V90h55V54h13V20h3v34h15v92h34V75h54v120h43v-43h31v40h54V91h17V68h12V32h4v36h13v23h14v129h29V120h41v72h33v-38h37v90h36v-38h42v-40h25V99h11V74h7V39h3v35h8v25h15v89h28V57h48v80h30V30h46v270Z"/>
+ <linearGradient id="fade" x2="0" y2="1"><stop stop-color="#101116" stop-opacity="0"/><stop offset="1" stop-color="#101116"/></linearGradient>
+</defs>
+<path fill="url(#sky)" d="M0 0h800v300H0z"/>
+<circle cx="541" cy="120" r="69" fill="#ffdda1"/>
+<use href="#city" transform="translate(780 84) scale(-1 .76)" opacity=".34"/>
+<use href="#city" fill="#1a1b22"/><use href="#city" fill="url(#lights)" opacity=".42"/>
+<path fill="url(#rain)" d="M0 0h800v300H0z"/>
+<path fill="url(#fade)" d="M0 157h800v143H0z"/>
+<g transform="translate(140 76) rotate(-16)">
+<rect width="152" height="227" rx="10" fill="#d5bb91" stroke="#201c1d" stroke-width="4"/>
+<rect x="8" y="8" width="136" height="211" rx="6" stroke="#584137" fill="none" stroke-width="2"/>
+<text x="14" y="37" font-family="serif" font-weight="bold" font-size="28" fill="#781f20">J</text>
+<path fill="#242026" d="M74 46Q68 64 35 97C2 142 54 165 69 139L58 170H96L82 139C103 164 145 131 115 98Z"/>
+<path d="M39 113Q74 149 117 108Q78 171 39 113" fill="#af3e30"/>
+</g>
+<g transform="translate(397 40) rotate(19)"><path fill="#17151a" d="M0 0l14 54v264h-28V54Z"/><path fill="#ffc668" d="M0 0l11 55H-11Z"/><path fill="#15151a" d="M0 0l5 24H-5Z"/><path fill="#c67824" d="M-11 55h22v264h-22Z"/><path fill="#ffce70" d="M-11 55h7v264h-7Z"/><path fill="#63361e" d="M5 55h6v264H5Z"/></g>
+</svg>

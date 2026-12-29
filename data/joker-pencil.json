@@ -1,0 +1,2079 @@
+{
+  "id": "joker-pencil",
+  "title": "小丑的鉛筆魔術",
+  "titleEn": "Joker's Pencil Trick",
+  "film": "黑暗騎士 The Dark Knight",
+  "year": 2008,
+  "duration": "3:19",
+  "youtube": "https://www.youtube.com/watch?v=votcOf5cYCM",
+  "youtubeId": "votcOf5cYCM",
+  "explainedYoutube": "https://youtu.be/wkSlhIJNUt8",
+  "youtubeShort": "https://youtu.be/votcOf5cYCM",
+  "sourceTitle": "Joker's Pencil Trick Scene - The Dark Knight (2008) Movie CLIP HD",
+  "channel": "TopMovieClips",
+  "sentenceCount": 49,
+  "sentences": [
+    {
+      "id": 1,
+      "start": 7.85,
+      "end": 10.05,
+      "clipStart": 7.73,
+      "clipEnd": 10.21,
+      "en": "And I thought my jokes were bad.",
+      "zh": "我還以為我的笑話已經夠爛了。",
+      "movie": "__cursor/assets/joker-pencil/movie/01.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/01.mp3",
+      "grammar": "And I thought + 子句＝「我還以為…」。常帶驚訝或自嘲。這裡是看到更誇張的場面，才說自己的笑話已經夠爛。",
+      "vocab": [
+        {
+          "w": "joke",
+          "type": "n.",
+          "zh": "笑話",
+          "audio": "__cursor/assets/joker-pencil/tts/w-001.mp3"
+        },
+        {
+          "w": "bad",
+          "type": "adj.",
+          "zh": "糟的、爛的",
+          "audio": "__cursor/assets/joker-pencil/tts/w-002.mp3"
+        }
+      ],
+      "highlights": [],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 2,
+      "start": 10.3,
+      "end": 13.15,
+      "clipStart": 10.18,
+      "clipEnd": 13.3,
+      "en": "Give me one reason why I shouldn't have my boy here pull your head off.",
+      "zh": "給我一個理由，我為什麼不該叫我這小弟把你的頭扯下來。",
+      "movie": "__cursor/assets/joker-pencil/movie/02.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/02.mp3",
+      "grammar": "Give me one reason why + 子句，用來質問或威脅，後面常接否定。have + 人 + 原形動詞＝叫某人做某事。shouldn't 是否定的「不該」。",
+      "vocab": [
+        {
+          "w": "give me one reason why",
+          "type": "句型",
+          "zh": "給我一個……的理由",
+          "audio": "__cursor/assets/joker-pencil/tts/w-003.mp3"
+        },
+        {
+          "w": "pull ... off",
+          "type": "片語動詞",
+          "zh": "扯下、拔掉；這裡是誇張的恐嚇",
+          "audio": "__cursor/assets/joker-pencil/tts/w-004.mp3"
+        },
+        {
+          "w": "my boy",
+          "type": "口語",
+          "zh": "我的小弟、手下",
+          "audio": "__cursor/assets/joker-pencil/tts/w-005.mp3"
+        }
+      ],
+      "highlights": [
+        "Give me one reason why"
+      ],
+      "cardId": 1,
+      "card": {
+        "id": 1,
+        "cues": [
+          2
+        ],
+        "highlights": [
+          "Give me one reason why"
+        ],
+        "items": [
+          {
+            "phrase": "give me one reason why ...",
+            "type": "句型",
+            "zh": "給我一個……的理由（後面常接否定，語氣是威脅或質問）",
+            "audio": "__cursor/assets/joker-pencil/tts/w-003.mp3"
+          },
+          {
+            "phrase": "pull off",
+            "type": "片語動詞",
+            "zh": "扯下、拔掉；這裡是誇張的恐嚇說法",
+            "audio": "__cursor/assets/joker-pencil/tts/w-004.mp3"
+          }
+        ],
+        "example": {
+          "en": "Give me one reason why I should trust you.",
+          "zh": "給我一個我應該相信你的理由。"
+        },
+        "exampleTts": "__cursor/assets/joker-pencil/tts/ex-01.mp3"
+      }
+    },
+    {
+      "id": 3,
+      "start": 13.3,
+      "end": 15.6,
+      "clipStart": 13.18,
+      "clipEnd": 15.76,
+      "en": "How about a magic trick?",
+      "zh": "看個魔術怎麼樣？",
+      "movie": "__cursor/assets/joker-pencil/movie/03.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/03.mp3",
+      "grammar": "How about + 名詞＝「……怎麼樣？」用來提議，語氣比直接命令輕。",
+      "vocab": [
+        {
+          "w": "How about ...?",
+          "type": "句型",
+          "zh": "……怎麼樣？",
+          "audio": "__cursor/assets/joker-pencil/tts/w-006.mp3"
+        },
+        {
+          "w": "magic trick",
+          "type": "n.",
+          "zh": "魔術",
+          "audio": "__cursor/assets/joker-pencil/tts/w-007.mp3"
+        }
+      ],
+      "highlights": [],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 4,
+      "start": 17.95,
+      "end": 20.6,
+      "clipStart": 17.83,
+      "clipEnd": 20.76,
+      "en": "I'm gonna make this pencil disappear.",
+      "zh": "我要讓這支鉛筆消失。",
+      "movie": "__cursor/assets/joker-pencil/movie/04.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/04.mp3",
+      "grammar": "gonna＝going to，口語「將要、打算」。make + 受詞 + 形容詞＝使……變成某種狀態，例如 make this pencil disappear。",
+      "vocab": [
+        {
+          "w": "gonna",
+          "type": "口語",
+          "zh": "＝ going to，將要",
+          "audio": "__cursor/assets/joker-pencil/tts/w-008.mp3"
+        },
+        {
+          "w": "disappear",
+          "type": "v.",
+          "zh": "消失",
+          "audio": "__cursor/assets/joker-pencil/tts/w-009.mp3"
+        },
+        {
+          "w": "pencil",
+          "type": "n.",
+          "zh": "鉛筆",
+          "audio": "__cursor/assets/joker-pencil/tts/w-010.mp3"
+        }
+      ],
+      "highlights": [],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 5,
+      "start": 22.7,
+      "end": 24.3,
+      "clipStart": 22.58,
+      "clipEnd": 24.4,
+      "en": "Ta-da!",
+      "zh": "鏘鏘！",
+      "movie": "__cursor/assets/joker-pencil/movie/05.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/05.mp3",
+      "grammar": "感嘆詞，變魔術成功或揭曉時說的「鏘鏘！」。不是完整句子，重點在語氣。",
+      "vocab": [
+        {
+          "w": "Ta-da",
+          "type": "感嘆",
+          "zh": "鏘鏘；變出東西時的喊聲",
+          "audio": "__cursor/assets/joker-pencil/tts/w-011.mp3"
+        }
+      ],
+      "highlights": [],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 6,
+      "start": 24.4,
+      "end": 27.9,
+      "clipStart": 24.3,
+      "clipEnd": 28.06,
+      "en": "It's... it's gone.",
+      "zh": "它……它不見了。",
+      "movie": "__cursor/assets/joker-pencil/movie/06.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/06.mp3",
+      "grammar": "重複 It's 表示結巴、不敢置信。gone 是 go 的過去分詞，這裡當形容詞，意思是「不見了」。",
+      "vocab": [
+        {
+          "w": "gone",
+          "type": "adj.",
+          "zh": "不見了、消失了",
+          "audio": "__cursor/assets/joker-pencil/tts/w-012.mp3"
+        }
+      ],
+      "highlights": [],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 7,
+      "start": 28.15,
+      "end": 30.5,
+      "clipStart": 28.03,
+      "clipEnd": 30.55,
+      "en": "Oh, and by the way, the suit, it wasn't cheap.",
+      "zh": "喔，對了，這套西裝可不便宜。",
+      "movie": "__cursor/assets/joker-pencil/movie/07.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/07.mp3",
+      "grammar": "by the way 用來插入補充或轉話題。the suit, it wasn't cheap 是口語重複：先點出西裝，再用 it 說明不便宜。",
+      "vocab": [
+        {
+          "w": "by the way",
+          "type": "片語",
+          "zh": "順便說一下、對了",
+          "audio": "__cursor/assets/joker-pencil/tts/w-013.mp3"
+        },
+        {
+          "w": "suit",
+          "type": "n.",
+          "zh": "西裝",
+          "audio": "__cursor/assets/joker-pencil/tts/w-014.mp3"
+        },
+        {
+          "w": "cheap",
+          "type": "adj.",
+          "zh": "便宜的",
+          "audio": "__cursor/assets/joker-pencil/tts/w-015.mp3"
+        }
+      ],
+      "highlights": [
+        "by the way",
+        "ought to"
+      ],
+      "cardId": 2,
+      "card": {
+        "id": 2,
+        "cues": [
+          7,
+          8
+        ],
+        "highlights": [
+          "by the way",
+          "ought to"
+        ],
+        "items": [
+          {
+            "phrase": "by the way",
+            "type": "片語",
+            "zh": "順便說一下、對了（用來補充或轉換話題）",
+            "audio": "__cursor/assets/joker-pencil/tts/w-013.mp3"
+          },
+          {
+            "phrase": "ought to",
+            "type": "情態動詞",
+            "zh": "應該（＝ should，語氣稍微正式一點）",
+            "audio": "__cursor/assets/joker-pencil/tts/w-016.mp3"
+          }
+        ],
+        "example": {
+          "en": "By the way, you ought to call your mom.",
+          "zh": "對了，你應該打個電話給你媽媽。"
+        },
+        "exampleTts": "__cursor/assets/joker-pencil/tts/ex-02.mp3"
+      }
+    },
+    {
+      "id": 8,
+      "start": 30.55,
+      "end": 32.35,
+      "clipStart": 30.5,
+      "clipEnd": 32.4,
+      "en": "You ought to know, you bought it.",
+      "zh": "你應該知道，是你買的。",
+      "movie": "__cursor/assets/joker-pencil/movie/08.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/08.mp3",
+      "grammar": "ought to＝should，表示「應該」，語氣稍微正式。後面 you bought it 補充原因：是你買的，所以你該知道價錢。",
+      "vocab": [
+        {
+          "w": "ought to",
+          "type": "情態動詞",
+          "zh": "應該（≈ should）",
+          "audio": "__cursor/assets/joker-pencil/tts/w-016.mp3"
+        },
+        {
+          "w": "bought",
+          "type": "v.",
+          "zh": "buy 的過去式，買了",
+          "audio": "__cursor/assets/joker-pencil/tts/w-017.mp3"
+        }
+      ],
+      "highlights": [
+        "by the way",
+        "ought to"
+      ],
+      "cardId": 2,
+      "card": {
+        "id": 2,
+        "cues": [
+          7,
+          8
+        ],
+        "highlights": [
+          "by the way",
+          "ought to"
+        ],
+        "items": [
+          {
+            "phrase": "by the way",
+            "type": "片語",
+            "zh": "順便說一下、對了（用來補充或轉換話題）",
+            "audio": "__cursor/assets/joker-pencil/tts/w-013.mp3"
+          },
+          {
+            "phrase": "ought to",
+            "type": "情態動詞",
+            "zh": "應該（＝ should，語氣稍微正式一點）",
+            "audio": "__cursor/assets/joker-pencil/tts/w-016.mp3"
+          }
+        ],
+        "example": {
+          "en": "By the way, you ought to call your mom.",
+          "zh": "對了，你應該打個電話給你媽媽。"
+        },
+        "exampleTts": "__cursor/assets/joker-pencil/tts/ex-02.mp3"
+      }
+    },
+    {
+      "id": 9,
+      "start": 32.4,
+      "end": 33.6,
+      "clipStart": 32.35,
+      "clipEnd": 33.76,
+      "en": "Sit.",
+      "zh": "坐下。",
+      "movie": "__cursor/assets/joker-pencil/movie/09.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/09.mp3",
+      "grammar": "祈使句，省略主詞 you，直接下命令：「坐下。」",
+      "vocab": [
+        {
+          "w": "sit",
+          "type": "v.",
+          "zh": "坐、坐下",
+          "audio": "__cursor/assets/joker-pencil/tts/w-018.mp3"
+        }
+      ],
+      "highlights": [],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 10,
+      "start": 34.3,
+      "end": 36.8,
+      "clipStart": 34.18,
+      "clipEnd": 36.96,
+      "en": "I want to hear proposition.",
+      "zh": "我想聽聽你的提議。",
+      "movie": "__cursor/assets/joker-pencil/movie/10.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/10.mp3",
+      "grammar": "說話的人省略了 your。完整說法是 I want to hear your proposition. want to + 原形＝想要做某事。",
+      "vocab": [
+        {
+          "w": "proposition",
+          "type": "n.",
+          "zh": "提議、提案",
+          "audio": "__cursor/assets/joker-pencil/tts/w-019.mp3"
+        },
+        {
+          "w": "hear",
+          "type": "v.",
+          "zh": "聽、聽取",
+          "audio": "__cursor/assets/joker-pencil/tts/w-020.mp3"
+        }
+      ],
+      "highlights": [],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 11,
+      "start": 40.15,
+      "end": 43.0,
+      "clipStart": 40.03,
+      "clipEnd": 43.0,
+      "en": "Let's wind the clocks back a year.",
+      "zh": "讓我們把時間倒回一年前。",
+      "movie": "__cursor/assets/joker-pencil/movie/11.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/11.mp3",
+      "grammar": "Let's + 原形＝我們來……吧。wind the clocks back 字面是把時鐘往回撥，這裡比喻回到一年前。",
+      "vocab": [
+        {
+          "w": "wind the clock back",
+          "type": "片語",
+          "zh": "把時鐘往回撥；回到過去",
+          "audio": "__cursor/assets/joker-pencil/tts/w-021.mp3"
+        },
+        {
+          "w": "a year",
+          "type": "時間",
+          "zh": "一年",
+          "audio": "__cursor/assets/joker-pencil/tts/w-022.mp3"
+        }
+      ],
+      "highlights": [
+        "wind the clocks back",
+        "cross"
+      ],
+      "cardId": 3,
+      "card": {
+        "id": 3,
+        "cues": [
+          11,
+          12
+        ],
+        "highlights": [
+          "wind the clocks back",
+          "cross"
+        ],
+        "items": [
+          {
+            "phrase": "wind the clock back",
+            "type": "片語",
+            "zh": "把時鐘往回撥；比喻回到過去、時光倒轉",
+            "audio": "__cursor/assets/joker-pencil/tts/w-021.mp3"
+          },
+          {
+            "phrase": "cross",
+            "type": "v.",
+            "zh": "（口語）惹、得罪、跟……作對；wouldn't dare cross＝不敢惹",
+            "audio": "__cursor/assets/joker-pencil/tts/w-023.mp3"
+          }
+        ],
+        "example": {
+          "en": "Don't cross him. He never forgets.",
+          "zh": "別惹他，他從不忘記。"
+        },
+        "exampleTts": "__cursor/assets/joker-pencil/tts/ex-03.mp3"
+      }
+    },
+    {
+      "id": 12,
+      "start": 43.0,
+      "end": 48.3,
+      "clipStart": 43.0,
+      "clipEnd": 48.46,
+      "en": "These cops and lawyers wouldn't dare cross any of you.",
+      "zh": "這些警察和律師，根本不敢惹你們任何一個人。",
+      "movie": "__cursor/assets/joker-pencil/movie/12.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/12.mp3",
+      "grammar": "wouldn't dare + 原形＝不敢做某事。any of you＝你們之中任何一個人。",
+      "vocab": [
+        {
+          "w": "cop",
+          "type": "n.",
+          "zh": "警察（口語）",
+          "audio": "__cursor/assets/joker-pencil/tts/w-024.mp3"
+        },
+        {
+          "w": "lawyer",
+          "type": "n.",
+          "zh": "律師",
+          "audio": "__cursor/assets/joker-pencil/tts/w-025.mp3"
+        },
+        {
+          "w": "cross",
+          "type": "v.",
+          "zh": "（口語）惹、得罪、跟……作對",
+          "audio": "__cursor/assets/joker-pencil/tts/w-023.mp3"
+        }
+      ],
+      "highlights": [
+        "wind the clocks back",
+        "cross"
+      ],
+      "cardId": 3,
+      "card": {
+        "id": 3,
+        "cues": [
+          11,
+          12
+        ],
+        "highlights": [
+          "wind the clocks back",
+          "cross"
+        ],
+        "items": [
+          {
+            "phrase": "wind the clock back",
+            "type": "片語",
+            "zh": "把時鐘往回撥；比喻回到過去、時光倒轉",
+            "audio": "__cursor/assets/joker-pencil/tts/w-021.mp3"
+          },
+          {
+            "phrase": "cross",
+            "type": "v.",
+            "zh": "（口語）惹、得罪、跟……作對；wouldn't dare cross＝不敢惹",
+            "audio": "__cursor/assets/joker-pencil/tts/w-023.mp3"
+          }
+        ],
+        "example": {
+          "en": "Don't cross him. He never forgets.",
+          "zh": "別惹他，他從不忘記。"
+        },
+        "exampleTts": "__cursor/assets/joker-pencil/tts/ex-03.mp3"
+      }
+    },
+    {
+      "id": 13,
+      "start": 50.0,
+      "end": 52.4,
+      "clipStart": 49.88,
+      "clipEnd": 52.45,
+      "en": "I mean, what happened?",
+      "zh": "我是說，到底怎麼了？",
+      "movie": "__cursor/assets/joker-pencil/movie/13.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/13.mp3",
+      "grammar": "I mean 用來補充或重講，意思是「我是說」。what happened 問發生了什麼事。",
+      "vocab": [
+        {
+          "w": "I mean",
+          "type": "口語",
+          "zh": "我是說",
+          "audio": "__cursor/assets/joker-pencil/tts/w-026.mp3"
+        },
+        {
+          "w": "happen",
+          "type": "v.",
+          "zh": "發生",
+          "audio": "__cursor/assets/joker-pencil/tts/w-027.mp3"
+        }
+      ],
+      "highlights": [],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 14,
+      "start": 52.45,
+      "end": 54.35,
+      "clipStart": 52.4,
+      "clipEnd": 54.5,
+      "en": "Did your balls drop off?",
+      "zh": "你們的膽子都掉了嗎？",
+      "movie": "__cursor/assets/joker-pencil/movie/14.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/14.mp3",
+      "grammar": "過去式問句：Did + 主詞 + 原形。這是粗俗說法，字面在問膽子是不是沒了，實際是嘲諷對方懦弱。正式場合不要這樣說。",
+      "vocab": [
+        {
+          "w": "balls",
+          "type": "粗俗口語",
+          "zh": "這裡指膽量；字面很粗，知道意思即可",
+          "audio": "__cursor/assets/joker-pencil/tts/w-028.mp3"
+        },
+        {
+          "w": "drop off",
+          "type": "片語動詞",
+          "zh": "掉落、掉下來",
+          "audio": "__cursor/assets/joker-pencil/tts/w-029.mp3"
+        }
+      ],
+      "highlights": [],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 15,
+      "start": 54.5,
+      "end": 55.9,
+      "clipStart": 54.38,
+      "clipEnd": 56.06,
+      "en": "Hmm?",
+      "zh": "嗯？",
+      "movie": "__cursor/assets/joker-pencil/movie/15.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/15.mp3",
+      "grammar": "不是完整句子，是追問的語氣詞，等對方回答，接近「嗯？怎樣？」",
+      "vocab": [
+        {
+          "w": "Hmm?",
+          "type": "語氣詞",
+          "zh": "嗯？用來追問或施壓",
+          "audio": "__cursor/assets/joker-pencil/tts/w-030.mp3"
+        }
+      ],
+      "highlights": [],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 16,
+      "start": 56.2,
+      "end": 58.75,
+      "clipStart": 56.08,
+      "clipEnd": 58.91,
+      "en": "You see, a guy like me...",
+      "zh": "你看，像我這種人……",
+      "movie": "__cursor/assets/joker-pencil/movie/16.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/16.mp3",
+      "grammar": "You see 用來引起注意，「你看、你知道」。a guy like me＝像我這種人。這句沒說完，後面被打斷。",
+      "vocab": [
+        {
+          "w": "You see",
+          "type": "口語",
+          "zh": "你看、你知道",
+          "audio": "__cursor/assets/joker-pencil/tts/w-031.mp3"
+        },
+        {
+          "w": "a guy like me",
+          "type": "片語",
+          "zh": "像我這種人",
+          "audio": "__cursor/assets/joker-pencil/tts/w-032.mp3"
+        },
+        {
+          "w": "guy",
+          "type": "n.",
+          "zh": "人、傢伙（口語）",
+          "audio": "__cursor/assets/joker-pencil/tts/w-033.mp3"
+        }
+      ],
+      "highlights": [],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 17,
+      "start": 58.95,
+      "end": 60.5,
+      "clipStart": 58.83,
+      "clipEnd": 60.66,
+      "en": "A freak.",
+      "zh": "怪胎。",
+      "movie": "__cursor/assets/joker-pencil/movie/17.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/17.mp3",
+      "grammar": "名詞片語，用來補述自己：「一個怪胎。」前面省略了 I'm。",
+      "vocab": [
+        {
+          "w": "freak",
+          "type": "n.",
+          "zh": "怪胎、異類",
+          "audio": "__cursor/assets/joker-pencil/tts/w-034.mp3"
+        }
+      ],
+      "highlights": [],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 18,
+      "start": 60.8,
+      "end": 63.2,
+      "clipStart": 60.68,
+      "clipEnd": 63.2,
+      "en": "A guy like me...",
+      "zh": "像我這種人……",
+      "movie": "__cursor/assets/joker-pencil/movie/18.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/18.mp3",
+      "grammar": "重複第 16 句，想把話講完，但又再次被打斷。電影對白裡常用重複表示對方不讓人把話說完。",
+      "vocab": [
+        {
+          "w": "a guy like me",
+          "type": "片語",
+          "zh": "像我這種人",
+          "audio": "__cursor/assets/joker-pencil/tts/w-032.mp3"
+        }
+      ],
+      "highlights": [],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 19,
+      "start": 63.2,
+      "end": 64.6,
+      "clipStart": 63.2,
+      "clipEnd": 64.76,
+      "en": "Look, listen.",
+      "zh": "聽著，聽好了。",
+      "movie": "__cursor/assets/joker-pencil/movie/19.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/19.mp3",
+      "grammar": "兩個祈使動詞連用，叫對方把注意力拉回來：「看著，聽著。」",
+      "vocab": [
+        {
+          "w": "look",
+          "type": "v.",
+          "zh": "看",
+          "audio": "__cursor/assets/joker-pencil/tts/w-035.mp3"
+        },
+        {
+          "w": "listen",
+          "type": "v.",
+          "zh": "聽、聽好",
+          "audio": "__cursor/assets/joker-pencil/tts/w-036.mp3"
+        }
+      ],
+      "highlights": [],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 20,
+      "start": 64.85,
+      "end": 72.7,
+      "clipStart": 64.73,
+      "clipEnd": 72.86,
+      "en": "I know why you choose to have your little group therapy sessions in broad daylight.",
+      "zh": "我知道你們為什麼選在大白天，開這種小型的「團體治療」聚會。",
+      "movie": "__cursor/assets/joker-pencil/movie/20.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/20.mp3",
+      "grammar": "I know why + 子句＝我知道為什麼……。choose to + 原形＝選擇做某事。have a session＝舉行一場聚會。little 在這裡帶嘲諷，不是真的在說「小」。",
+      "vocab": [
+        {
+          "w": "group therapy",
+          "type": "n.",
+          "zh": "團體治療；小丑用來嘲笑黑幫",
+          "audio": "__cursor/assets/joker-pencil/tts/w-037.mp3"
+        },
+        {
+          "w": "in broad daylight",
+          "type": "片語",
+          "zh": "在大白天、光天化日之下",
+          "audio": "__cursor/assets/joker-pencil/tts/w-038.mp3"
+        },
+        {
+          "w": "session",
+          "type": "n.",
+          "zh": "一場聚會、一次療程",
+          "audio": "__cursor/assets/joker-pencil/tts/w-039.mp3"
+        }
+      ],
+      "highlights": [
+        "in broad daylight"
+      ],
+      "cardId": 4,
+      "card": {
+        "id": 4,
+        "cues": [
+          20
+        ],
+        "highlights": [
+          "in broad daylight"
+        ],
+        "items": [
+          {
+            "phrase": "in broad daylight",
+            "type": "片語",
+            "zh": "在大白天、光天化日之下",
+            "audio": "__cursor/assets/joker-pencil/tts/w-038.mp3"
+          },
+          {
+            "phrase": "group therapy",
+            "type": "n.",
+            "zh": "團體治療；小丑用來嘲笑黑幫只能白天聚在一起",
+            "audio": "__cursor/assets/joker-pencil/tts/w-037.mp3"
+          }
+        ],
+        "example": {
+          "en": "The store was robbed in broad daylight.",
+          "zh": "那家店在光天化日之下被搶了。"
+        },
+        "exampleTts": "__cursor/assets/joker-pencil/tts/ex-04.mp3"
+      }
+    },
+    {
+      "id": 21,
+      "start": 73.05,
+      "end": 76.4,
+      "clipStart": 72.93,
+      "clipEnd": 76.56,
+      "en": "I know why you're afraid to go out at night.",
+      "zh": "我知道你們為什麼不敢晚上出門。",
+      "movie": "__cursor/assets/joker-pencil/movie/21.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/21.mp3",
+      "grammar": "be afraid to + 原形＝不敢做某事、害怕去做。at night＝在晚上。",
+      "vocab": [
+        {
+          "w": "be afraid to",
+          "type": "句型",
+          "zh": "不敢……、害怕去做……",
+          "audio": "__cursor/assets/joker-pencil/tts/w-040.mp3"
+        },
+        {
+          "w": "go out",
+          "type": "片語動詞",
+          "zh": "出門",
+          "audio": "__cursor/assets/joker-pencil/tts/w-041.mp3"
+        },
+        {
+          "w": "at night",
+          "type": "片語",
+          "zh": "在晚上、夜裡",
+          "audio": "__cursor/assets/joker-pencil/tts/w-042.mp3"
+        }
+      ],
+      "highlights": [],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 22,
+      "start": 77.4,
+      "end": 79.3,
+      "clipStart": 77.28,
+      "clipEnd": 79.4,
+      "en": "The Batman.",
+      "zh": "因為蝙蝠俠。",
+      "movie": "__cursor/assets/joker-pencil/movie/22.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/22.mp3",
+      "grammar": "省略句，回答前面「為什麼不敢晚上出門」。完整意思是「因為蝙蝠俠」。口語常只講關鍵名詞。",
+      "vocab": [
+        {
+          "w": "The Batman",
+          "type": "n.",
+          "zh": "蝙蝠俠；這裡前面省略了 because of",
+          "audio": "__cursor/assets/joker-pencil/tts/w-043.mp3"
+        }
+      ],
+      "highlights": [],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 23,
+      "start": 79.4,
+      "end": 84.3,
+      "clipStart": 79.3,
+      "clipEnd": 84.46,
+      "en": "See, Batman has shown Gotham your true colors, unfortunately.",
+      "zh": "你看，蝙蝠俠已經讓高譚市看清了你們的真面目，真不幸啊。",
+      "movie": "__cursor/assets/joker-pencil/movie/23.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/23.mp3",
+      "grammar": "See 用來帶出說明。現在完成式 has shown＝已經讓……看見。show one's true colors＝露出真面目。unfortunately 放在句尾，故意輕描淡寫地挖苦。",
+      "vocab": [
+        {
+          "w": "show one's true colors",
+          "type": "慣用語",
+          "zh": "露出真面目、現出本性",
+          "audio": "__cursor/assets/joker-pencil/tts/w-044.mp3"
+        },
+        {
+          "w": "unfortunately",
+          "type": "adv.",
+          "zh": "不幸地、可惜",
+          "audio": "__cursor/assets/joker-pencil/tts/w-045.mp3"
+        },
+        {
+          "w": "Gotham",
+          "type": "n.",
+          "zh": "高譚市",
+          "audio": "__cursor/assets/joker-pencil/tts/w-046.mp3"
+        }
+      ],
+      "highlights": [
+        "true colors"
+      ],
+      "cardId": 5,
+      "card": {
+        "id": 5,
+        "cues": [
+          23
+        ],
+        "highlights": [
+          "true colors"
+        ],
+        "items": [
+          {
+            "phrase": "show one's true colors",
+            "type": "慣用語",
+            "zh": "露出真面目、現出本性",
+            "audio": "__cursor/assets/joker-pencil/tts/w-044.mp3"
+          },
+          {
+            "phrase": "unfortunately",
+            "type": "adv.",
+            "zh": "不幸地、可惜；小丑故意用輕描淡寫的語氣挖苦",
+            "audio": "__cursor/assets/joker-pencil/tts/w-045.mp3"
+          }
+        ],
+        "example": {
+          "en": "He finally showed his true colors.",
+          "zh": "他終於露出了真面目。"
+        },
+        "exampleTts": "__cursor/assets/joker-pencil/tts/ex-05.mp3"
+      }
+    },
+    {
+      "id": 24,
+      "start": 84.9,
+      "end": 88.1,
+      "clipStart": 84.78,
+      "clipEnd": 88.26,
+      "en": "Dent, he's just the beginning.",
+      "zh": "丹特，他只是個開始。",
+      "movie": "__cursor/assets/joker-pencil/movie/24.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/24.mp3",
+      "grammar": "Dent, he's... 是口語重複主詞：先點名，再用 he 接下去。just＝只是。the beginning＝開始、起頭。",
+      "vocab": [
+        {
+          "w": "just",
+          "type": "adv.",
+          "zh": "只是、僅僅",
+          "audio": "__cursor/assets/joker-pencil/tts/w-047.mp3"
+        },
+        {
+          "w": "beginning",
+          "type": "n.",
+          "zh": "開始、起頭",
+          "audio": "__cursor/assets/joker-pencil/tts/w-048.mp3"
+        }
+      ],
+      "highlights": [],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 25,
+      "start": 88.7,
+      "end": 94.0,
+      "clipStart": 88.58,
+      "clipEnd": 94.1,
+      "en": "And as for, uh, the television's so-called plan,",
+      "zh": "至於，呃，電視上那個所謂的計畫，",
+      "movie": "__cursor/assets/joker-pencil/movie/25.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/25.mp3",
+      "grammar": "as for＝至於。so-called＝所謂的，常帶不以為然。uh 是猶豫的填充詞。這句還沒講完，意思接到下一句。",
+      "vocab": [
+        {
+          "w": "as for",
+          "type": "片語",
+          "zh": "至於",
+          "audio": "__cursor/assets/joker-pencil/tts/w-049.mp3"
+        },
+        {
+          "w": "so-called",
+          "type": "adj.",
+          "zh": "所謂的",
+          "audio": "__cursor/assets/joker-pencil/tts/w-050.mp3"
+        },
+        {
+          "w": "plan",
+          "type": "n.",
+          "zh": "計畫",
+          "audio": "__cursor/assets/joker-pencil/tts/w-051.mp3"
+        }
+      ],
+      "highlights": [],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 26,
+      "start": 94.1,
+      "end": 96.45,
+      "clipStart": 94.0,
+      "clipEnd": 96.55,
+      "en": "Batman has no jurisdiction.",
+      "zh": "蝙蝠俠根本不受管轄。",
+      "movie": "__cursor/assets/joker-pencil/movie/26.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/26.mp3",
+      "grammar": "has no + 名詞＝沒有……。jurisdiction 在這裡當不可數名詞，前面不加 a。",
+      "vocab": [
+        {
+          "w": "jurisdiction",
+          "type": "n.",
+          "zh": "管轄權、司法管轄權",
+          "audio": "__cursor/assets/joker-pencil/tts/w-052.mp3"
+        },
+        {
+          "w": "have no jurisdiction",
+          "type": "片語",
+          "zh": "不受管轄、沒有管轄權",
+          "audio": "__cursor/assets/joker-pencil/tts/w-053.mp3"
+        }
+      ],
+      "highlights": [
+        "jurisdiction",
+        "squeal",
+        "squealers"
+      ],
+      "cardId": 6,
+      "card": {
+        "id": 6,
+        "cues": [
+          26,
+          27,
+          28
+        ],
+        "highlights": [
+          "jurisdiction",
+          "squeal",
+          "squealers"
+        ],
+        "items": [
+          {
+            "phrase": "jurisdiction",
+            "type": "/ˌdʒʊrɪsˈdɪkʃən/　n.",
+            "zh": "管轄權、司法管轄權",
+            "audio": "__cursor/assets/joker-pencil/tts/w-052.mp3"
+          },
+          {
+            "phrase": "squeal",
+            "type": "/skwiːl/　v.",
+            "zh": "（俚語）告密、招供；squealer＝告密者、抓耙仔",
+            "audio": "__cursor/assets/joker-pencil/tts/w-054.mp3"
+          }
+        ],
+        "example": {
+          "en": "This case is outside our jurisdiction.",
+          "zh": "這個案子不在我們的管轄範圍內。"
+        },
+        "exampleTts": "__cursor/assets/joker-pencil/tts/ex-06.mp3"
+      }
+    },
+    {
+      "id": 27,
+      "start": 96.55,
+      "end": 99.0,
+      "clipStart": 96.45,
+      "clipEnd": 99.0,
+      "en": "He'll find him and make him squeal.",
+      "zh": "他會找到他，逼他招供。",
+      "movie": "__cursor/assets/joker-pencil/movie/27.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/27.mp3",
+      "grammar": "He'll＝He will。make + 人 + 原形＝迫使某人做某事。find him 的 him 指前面提到的那個人。",
+      "vocab": [
+        {
+          "w": "squeal",
+          "type": "v.",
+          "zh": "（俚語）告密、招供",
+          "audio": "__cursor/assets/joker-pencil/tts/w-054.mp3"
+        },
+        {
+          "w": "make someone do",
+          "type": "句型",
+          "zh": "迫使某人做某事",
+          "audio": "__cursor/assets/joker-pencil/tts/w-055.mp3"
+        }
+      ],
+      "highlights": [
+        "jurisdiction",
+        "squeal",
+        "squealers"
+      ],
+      "cardId": 6,
+      "card": {
+        "id": 6,
+        "cues": [
+          26,
+          27,
+          28
+        ],
+        "highlights": [
+          "jurisdiction",
+          "squeal",
+          "squealers"
+        ],
+        "items": [
+          {
+            "phrase": "jurisdiction",
+            "type": "/ˌdʒʊrɪsˈdɪkʃən/　n.",
+            "zh": "管轄權、司法管轄權",
+            "audio": "__cursor/assets/joker-pencil/tts/w-052.mp3"
+          },
+          {
+            "phrase": "squeal",
+            "type": "/skwiːl/　v.",
+            "zh": "（俚語）告密、招供；squealer＝告密者、抓耙仔",
+            "audio": "__cursor/assets/joker-pencil/tts/w-054.mp3"
+          }
+        ],
+        "example": {
+          "en": "This case is outside our jurisdiction.",
+          "zh": "這個案子不在我們的管轄範圍內。"
+        },
+        "exampleTts": "__cursor/assets/joker-pencil/tts/ex-06.mp3"
+      }
+    },
+    {
+      "id": 28,
+      "start": 99.0,
+      "end": 103.3,
+      "clipStart": 99.0,
+      "clipEnd": 103.46,
+      "en": "I know the squealers when I see them, and...",
+      "zh": "我一看就知道誰是會告密的人，而且……",
+      "movie": "__cursor/assets/joker-pencil/movie/28.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/28.mp3",
+      "grammar": "when I see them 表示「我一看就知道」。句子用 and 收住，話沒說完。",
+      "vocab": [
+        {
+          "w": "squealer",
+          "type": "n.",
+          "zh": "告密者、抓耙仔",
+          "audio": "__cursor/assets/joker-pencil/tts/w-056.mp3"
+        },
+        {
+          "w": "I know ... when I see ...",
+          "type": "句型",
+          "zh": "我一看就知道……",
+          "audio": "__cursor/assets/joker-pencil/tts/w-057.mp3"
+        }
+      ],
+      "highlights": [
+        "jurisdiction",
+        "squeal",
+        "squealers"
+      ],
+      "cardId": 6,
+      "card": {
+        "id": 6,
+        "cues": [
+          26,
+          27,
+          28
+        ],
+        "highlights": [
+          "jurisdiction",
+          "squeal",
+          "squealers"
+        ],
+        "items": [
+          {
+            "phrase": "jurisdiction",
+            "type": "/ˌdʒʊrɪsˈdɪkʃən/　n.",
+            "zh": "管轄權、司法管轄權",
+            "audio": "__cursor/assets/joker-pencil/tts/w-052.mp3"
+          },
+          {
+            "phrase": "squeal",
+            "type": "/skwiːl/　v.",
+            "zh": "（俚語）告密、招供；squealer＝告密者、抓耙仔",
+            "audio": "__cursor/assets/joker-pencil/tts/w-054.mp3"
+          }
+        ],
+        "example": {
+          "en": "This case is outside our jurisdiction.",
+          "zh": "這個案子不在我們的管轄範圍內。"
+        },
+        "exampleTts": "__cursor/assets/joker-pencil/tts/ex-06.mp3"
+      }
+    },
+    {
+      "id": 29,
+      "start": 104.8,
+      "end": 106.5,
+      "clipStart": 104.68,
+      "clipEnd": 106.66,
+      "en": "What do you propose?",
+      "zh": "那你有什麼提議？",
+      "movie": "__cursor/assets/joker-pencil/movie/29.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/29.mp3",
+      "grammar": "What do you + 原形＝你……什麼？propose 在這裡是「提議、提出條件」。",
+      "vocab": [
+        {
+          "w": "propose",
+          "type": "v.",
+          "zh": "提議、建議",
+          "audio": "__cursor/assets/joker-pencil/tts/w-058.mp3"
+        },
+        {
+          "w": "What do you propose?",
+          "type": "句型",
+          "zh": "你有什麼提議？",
+          "audio": "__cursor/assets/joker-pencil/tts/w-059.mp3"
+        }
+      ],
+      "highlights": [],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 30,
+      "start": 106.7,
+      "end": 109.7,
+      "clipStart": 106.58,
+      "clipEnd": 109.86,
+      "en": "It's simple. We, uh, kill the Batman.",
+      "zh": "很簡單。我們……呃，殺了蝙蝠俠。",
+      "movie": "__cursor/assets/joker-pencil/movie/30.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/30.mp3",
+      "grammar": "It's simple 先下結論：「很簡單。」後面用現在式講打算做的事，語氣很直接。uh 是猶豫。",
+      "vocab": [
+        {
+          "w": "simple",
+          "type": "adj.",
+          "zh": "簡單的",
+          "audio": "__cursor/assets/joker-pencil/tts/w-060.mp3"
+        },
+        {
+          "w": "kill",
+          "type": "v.",
+          "zh": "殺",
+          "audio": "__cursor/assets/joker-pencil/tts/w-061.mp3"
+        }
+      ],
+      "highlights": [],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 31,
+      "start": 110.5,
+      "end": 113.5,
+      "clipStart": 110.38,
+      "clipEnd": 113.65,
+      "en": "If it's so simple, why haven't you done it already?",
+      "zh": "如果這麼簡單，你怎麼還沒動手？",
+      "movie": "__cursor/assets/joker-pencil/movie/31.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/31.mp3",
+      "grammar": "If + 現在式，後面再接問句。現在完成式 haven't done＝到現在還沒做。already 用在疑問句，帶「怎麼還沒」的語氣。",
+      "vocab": [
+        {
+          "w": "already",
+          "type": "adv.",
+          "zh": "已經",
+          "audio": "__cursor/assets/joker-pencil/tts/w-062.mp3"
+        },
+        {
+          "w": "so simple",
+          "type": "片語",
+          "zh": "這麼簡單",
+          "audio": "__cursor/assets/joker-pencil/tts/w-063.mp3"
+        }
+      ],
+      "highlights": [],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 32,
+      "start": 113.65,
+      "end": 116.4,
+      "clipStart": 113.53,
+      "clipEnd": 116.56,
+      "en": "If you're good at something, never do it for free.",
+      "zh": "如果你擅長某件事，就絕對不要免費做。",
+      "movie": "__cursor/assets/joker-pencil/movie/32.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/32.mp3",
+      "grammar": "If 條件句。be good at + 名詞或動名詞＝擅長……。never + 原形＝絕對不要。for free＝免費地。",
+      "vocab": [
+        {
+          "w": "be good at",
+          "type": "句型",
+          "zh": "擅長……",
+          "audio": "__cursor/assets/joker-pencil/tts/w-064.mp3"
+        },
+        {
+          "w": "for free",
+          "type": "片語",
+          "zh": "免費地",
+          "audio": "__cursor/assets/joker-pencil/tts/w-065.mp3"
+        }
+      ],
+      "highlights": [
+        "good at",
+        "for free"
+      ],
+      "cardId": 7,
+      "card": {
+        "id": 7,
+        "cues": [
+          32
+        ],
+        "highlights": [
+          "good at",
+          "for free"
+        ],
+        "items": [
+          {
+            "phrase": "be good at ...",
+            "type": "句型",
+            "zh": "擅長……（at 後面加名詞或動名詞）",
+            "audio": "__cursor/assets/joker-pencil/tts/w-064.mp3"
+          },
+          {
+            "phrase": "for free",
+            "type": "片語",
+            "zh": "免費地",
+            "audio": "__cursor/assets/joker-pencil/tts/w-065.mp3"
+          }
+        ],
+        "example": {
+          "en": "She's good at cooking, but she never cooks for free.",
+          "zh": "她很會做菜，但她從不免費下廚。"
+        },
+        "exampleTts": "__cursor/assets/joker-pencil/tts/ex-07.mp3"
+      }
+    },
+    {
+      "id": 33,
+      "start": 116.9,
+      "end": 118.7,
+      "clipStart": 116.78,
+      "clipEnd": 118.86,
+      "en": "How much you want?",
+      "zh": "你要多少錢？",
+      "movie": "__cursor/assets/joker-pencil/movie/33.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/33.mp3",
+      "grammar": "口語省略助動詞 do。完整說法是 How much do you want? How much 用來問金額。",
+      "vocab": [
+        {
+          "w": "How much ...?",
+          "type": "句型",
+          "zh": "多少（錢）？",
+          "audio": "__cursor/assets/joker-pencil/tts/w-066.mp3"
+        },
+        {
+          "w": "want",
+          "type": "v.",
+          "zh": "想要",
+          "audio": "__cursor/assets/joker-pencil/tts/w-067.mp3"
+        }
+      ],
+      "highlights": [],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 34,
+      "start": 119.0,
+      "end": 121.6,
+      "clipStart": 118.88,
+      "clipEnd": 121.76,
+      "en": "Uh, half.",
+      "zh": "呃，一半。",
+      "movie": "__cursor/assets/joker-pencil/movie/34.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/34.mp3",
+      "grammar": "省略句，只回答價錢。half＝一半，依上下文是對方所得或財產的一半。",
+      "vocab": [
+        {
+          "w": "half",
+          "type": "n.",
+          "zh": "一半",
+          "audio": "__cursor/assets/joker-pencil/tts/w-068.mp3"
+        }
+      ],
+      "highlights": [],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 35,
+      "start": 122.7,
+      "end": 123.95,
+      "clipStart": 122.58,
+      "clipEnd": 123.95,
+      "en": "You're crazy.",
+      "zh": "你瘋了。",
+      "movie": "__cursor/assets/joker-pencil/movie/35.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/35.mp3",
+      "grammar": "You're＝You are。crazy 形容人瘋了、不可理喻。",
+      "vocab": [
+        {
+          "w": "crazy",
+          "type": "adj.",
+          "zh": "瘋的、荒唐的",
+          "audio": "__cursor/assets/joker-pencil/tts/w-069.mp3"
+        }
+      ],
+      "highlights": [],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 36,
+      "start": 123.95,
+      "end": 125.5,
+      "clipStart": 123.95,
+      "clipEnd": 125.66,
+      "en": "I'm not.",
+      "zh": "我沒瘋。",
+      "movie": "__cursor/assets/joker-pencil/movie/36.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/36.mp3",
+      "grammar": "省略句，完整是 I'm not crazy. 用 not 否定對方剛說的話。",
+      "vocab": [
+        {
+          "w": "I'm not",
+          "type": "省略",
+          "zh": "我不是（後面的形容詞省略了）",
+          "audio": "__cursor/assets/joker-pencil/tts/w-070.mp3"
+        }
+      ],
+      "highlights": [],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 37,
+      "start": 125.7,
+      "end": 127.4,
+      "clipStart": 125.58,
+      "clipEnd": 127.56,
+      "en": "No, I'm not.",
+      "zh": "不，我沒瘋。",
+      "movie": "__cursor/assets/joker-pencil/movie/37.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/37.mp3",
+      "grammar": "再否定一次。句首 No 加強語氣。I'm not 後面仍然省略 crazy。",
+      "vocab": [
+        {
+          "w": "No, I'm not",
+          "type": "口語",
+          "zh": "不，我不是",
+          "audio": "__cursor/assets/joker-pencil/tts/w-071.mp3"
+        }
+      ],
+      "highlights": [],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 38,
+      "start": 129.1,
+      "end": 133.6,
+      "clipStart": 128.98,
+      "clipEnd": 133.6,
+      "en": "If we don't deal with this now, soon",
+      "zh": "如果我們現在不處理這件事，很快",
+      "movie": "__cursor/assets/joker-pencil/movie/38.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/38.mp3",
+      "grammar": "If we don't + 原形＝如果我們不……。deal with＝處理。soon 預告後果很快會發生。這句要接到後面兩句才講完。",
+      "vocab": [
+        {
+          "w": "deal with",
+          "type": "片語動詞",
+          "zh": "處理、應付",
+          "audio": "__cursor/assets/joker-pencil/tts/w-072.mp3"
+        },
+        {
+          "w": "soon",
+          "type": "adv.",
+          "zh": "很快、不久",
+          "audio": "__cursor/assets/joker-pencil/tts/w-073.mp3"
+        }
+      ],
+      "highlights": [
+        "deal with"
+      ],
+      "cardId": 8,
+      "card": {
+        "id": 8,
+        "cues": [
+          38,
+          39,
+          40
+        ],
+        "highlights": [
+          "deal with"
+        ],
+        "items": [
+          {
+            "phrase": "deal with",
+            "type": "片語動詞",
+            "zh": "處理、應付",
+            "audio": "__cursor/assets/joker-pencil/tts/w-072.mp3"
+          },
+          {
+            "phrase": "not get a nickel",
+            "type": "口語",
+            "zh": "一毛錢也拿不到（nickel＝五美分硬幣）",
+            "audio": "__cursor/assets/joker-pencil/tts/w-074.mp3"
+          }
+        ],
+        "example": {
+          "en": "Let me deal with this problem.",
+          "zh": "讓我來處理這個問題。"
+        },
+        "exampleTts": "__cursor/assets/joker-pencil/tts/ex-08.mp3"
+      }
+    },
+    {
+      "id": 39,
+      "start": 133.6,
+      "end": 137.2,
+      "clipStart": 133.6,
+      "clipEnd": 137.2,
+      "en": "little, uh, Gambol here won't be able to",
+      "zh": "這位小……呃，甘博先生就沒辦法",
+      "movie": "__cursor/assets/joker-pencil/movie/39.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/39.mp3",
+      "grammar": "won't be able to + 原形＝將沒辦法……。here 用來指眼前這個人。little 帶輕蔑，不是單純說年紀小。",
+      "vocab": [
+        {
+          "w": "be able to",
+          "type": "句型",
+          "zh": "能夠、有辦法",
+          "audio": "__cursor/assets/joker-pencil/tts/w-075.mp3"
+        },
+        {
+          "w": "here",
+          "type": "adv.",
+          "zh": "這裡；口語裡可指「這位」",
+          "audio": "__cursor/assets/joker-pencil/tts/w-076.mp3"
+        }
+      ],
+      "highlights": [
+        "deal with"
+      ],
+      "cardId": 8,
+      "card": {
+        "id": 8,
+        "cues": [
+          38,
+          39,
+          40
+        ],
+        "highlights": [
+          "deal with"
+        ],
+        "items": [
+          {
+            "phrase": "deal with",
+            "type": "片語動詞",
+            "zh": "處理、應付",
+            "audio": "__cursor/assets/joker-pencil/tts/w-072.mp3"
+          },
+          {
+            "phrase": "not get a nickel",
+            "type": "口語",
+            "zh": "一毛錢也拿不到（nickel＝五美分硬幣）",
+            "audio": "__cursor/assets/joker-pencil/tts/w-074.mp3"
+          }
+        ],
+        "example": {
+          "en": "Let me deal with this problem.",
+          "zh": "讓我來處理這個問題。"
+        },
+        "exampleTts": "__cursor/assets/joker-pencil/tts/ex-08.mp3"
+      }
+    },
+    {
+      "id": 40,
+      "start": 137.2,
+      "end": 140.4,
+      "clipStart": 137.2,
+      "clipEnd": 140.56,
+      "en": "get a nickel for his grandma.",
+      "zh": "從他奶奶身上撈到半毛錢了。",
+      "movie": "__cursor/assets/joker-pencil/movie/40.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/40.mp3",
+      "grammar": "接上一句：won't be able to get a nickel...。not get a nickel＝一毛錢也拿不到。nickel 是五美分硬幣，用來形容金額極小。",
+      "vocab": [
+        {
+          "w": "nickel",
+          "type": "n.",
+          "zh": "五美分硬幣",
+          "audio": "__cursor/assets/joker-pencil/tts/w-077.mp3"
+        },
+        {
+          "w": "not get a nickel",
+          "type": "口語",
+          "zh": "一毛錢也拿不到",
+          "audio": "__cursor/assets/joker-pencil/tts/w-074.mp3"
+        },
+        {
+          "w": "grandma",
+          "type": "n.",
+          "zh": "奶奶、外婆",
+          "audio": "__cursor/assets/joker-pencil/tts/w-078.mp3"
+        }
+      ],
+      "highlights": [
+        "deal with"
+      ],
+      "cardId": 8,
+      "card": {
+        "id": 8,
+        "cues": [
+          38,
+          39,
+          40
+        ],
+        "highlights": [
+          "deal with"
+        ],
+        "items": [
+          {
+            "phrase": "deal with",
+            "type": "片語動詞",
+            "zh": "處理、應付",
+            "audio": "__cursor/assets/joker-pencil/tts/w-072.mp3"
+          },
+          {
+            "phrase": "not get a nickel",
+            "type": "口語",
+            "zh": "一毛錢也拿不到（nickel＝五美分硬幣）",
+            "audio": "__cursor/assets/joker-pencil/tts/w-074.mp3"
+          }
+        ],
+        "example": {
+          "en": "Let me deal with this problem.",
+          "zh": "讓我來處理這個問題。"
+        },
+        "exampleTts": "__cursor/assets/joker-pencil/tts/ex-08.mp3"
+      }
+    },
+    {
+      "id": 41,
+      "start": 140.9,
+      "end": 142.5,
+      "clipStart": 140.78,
+      "clipEnd": 142.5,
+      "en": "Enough from the clown!",
+      "zh": "這個小丑說夠了沒！",
+      "movie": "__cursor/assets/joker-pencil/movie/41.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/41.mp3",
+      "grammar": "Enough from + 人＝某人說夠了、別再講了。這是感嘆，前面可理解成 I've had enough。",
+      "vocab": [
+        {
+          "w": "enough",
+          "type": "adv.",
+          "zh": "夠了",
+          "audio": "__cursor/assets/joker-pencil/tts/w-079.mp3"
+        },
+        {
+          "w": "clown",
+          "type": "n.",
+          "zh": "小丑",
+          "audio": "__cursor/assets/joker-pencil/tts/w-080.mp3"
+        }
+      ],
+      "highlights": [],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 42,
+      "start": 142.5,
+      "end": 147.8,
+      "clipStart": 142.5,
+      "clipEnd": 147.96,
+      "en": "Ah, ta-ta-ta. Let's not blow this out of proportion.",
+      "zh": "唉，別這樣、別這樣。我們別把事情搞得太誇張了。",
+      "movie": "__cursor/assets/joker-pencil/movie/42.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/42.mp3",
+      "grammar": "Let's not + 原形＝我們別……。blow something out of proportion＝把事情誇大、小題大作。ta-ta-ta 是制止對方的聲音。",
+      "vocab": [
+        {
+          "w": "blow ... out of proportion",
+          "type": "慣用語",
+          "zh": "把……誇大、把事情鬧大",
+          "audio": "__cursor/assets/joker-pencil/tts/w-081.mp3"
+        },
+        {
+          "w": "ta-ta-ta",
+          "type": "感嘆",
+          "zh": "欸欸欸、別這樣",
+          "audio": "__cursor/assets/joker-pencil/tts/w-082.mp3"
+        },
+        {
+          "w": "proportion",
+          "type": "n.",
+          "zh": "比例",
+          "audio": "__cursor/assets/joker-pencil/tts/w-083.mp3"
+        }
+      ],
+      "highlights": [
+        "blow",
+        "out of proportion"
+      ],
+      "cardId": 9,
+      "card": {
+        "id": 9,
+        "cues": [
+          42
+        ],
+        "highlights": [
+          "blow",
+          "out of proportion"
+        ],
+        "items": [
+          {
+            "phrase": "blow ... out of proportion",
+            "type": "慣用語",
+            "zh": "把……誇大、把事情鬧大、小題大作",
+            "audio": "__cursor/assets/joker-pencil/tts/w-081.mp3"
+          },
+          {
+            "phrase": "ta-ta-ta",
+            "type": "感嘆",
+            "zh": "像在說「欸欸欸、別這樣」，用來制止對方",
+            "audio": "__cursor/assets/joker-pencil/tts/w-082.mp3"
+          }
+        ],
+        "example": {
+          "en": "The media blew the story out of proportion.",
+          "zh": "媒體把這件事誇大了。"
+        },
+        "exampleTts": "__cursor/assets/joker-pencil/tts/ex-09.mp3"
+      }
+    },
+    {
+      "id": 43,
+      "start": 148.05,
+      "end": 150.7,
+      "clipStart": 147.93,
+      "clipEnd": 150.7,
+      "en": "You think you can steal from us and just walk away?",
+      "zh": "你以為你能偷了我們的錢，就這樣一走了之？",
+      "movie": "__cursor/assets/joker-pencil/movie/43.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/43.mp3",
+      "grammar": "You think + 子句，用問句語氣質問。steal from＝從……偷。walk away＝一走了之。just 加強「就這樣」。",
+      "vocab": [
+        {
+          "w": "steal from",
+          "type": "片語",
+          "zh": "從……偷走",
+          "audio": "__cursor/assets/joker-pencil/tts/w-084.mp3"
+        },
+        {
+          "w": "walk away",
+          "type": "片語動詞",
+          "zh": "走開、一走了之",
+          "audio": "__cursor/assets/joker-pencil/tts/w-085.mp3"
+        }
+      ],
+      "highlights": [],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 44,
+      "start": 150.7,
+      "end": 151.55,
+      "clipStart": 150.7,
+      "clipEnd": 151.55,
+      "en": "Yeah.",
+      "zh": "對啊。",
+      "movie": "__cursor/assets/joker-pencil/movie/44.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/44.mp3",
+      "grammar": "口語肯定，等於 yes。這裡是小丑故意承認，語氣挑釁。",
+      "vocab": [
+        {
+          "w": "Yeah",
+          "type": "口語",
+          "zh": "對、是啊（＝ yes）",
+          "audio": "__cursor/assets/joker-pencil/tts/w-086.mp3"
+        }
+      ],
+      "highlights": [],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 45,
+      "start": 151.55,
+      "end": 153.8,
+      "clipStart": 151.55,
+      "clipEnd": 153.8,
+      "en": "I'm putting the word out. 500 grand for this clown dead,",
+      "zh": "我要放出消息：這個小丑，死的五十萬，",
+      "movie": "__cursor/assets/joker-pencil/movie/45.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/45.mp3",
+      "grammar": "現在進行式 I'm putting 表示正在放出消息。put the word out＝放出消息、對外放話。500 grand＝五十萬美元。for this clown dead＝這個小丑「死的」價錢。",
+      "vocab": [
+        {
+          "w": "put the word out",
+          "type": "片語",
+          "zh": "放出消息、對外放話",
+          "audio": "__cursor/assets/joker-pencil/tts/w-087.mp3"
+        },
+        {
+          "w": "grand",
+          "type": "n.",
+          "zh": "（俚語）一千美元；500 grand＝五十萬美元",
+          "audio": "__cursor/assets/joker-pencil/tts/w-088.mp3"
+        },
+        {
+          "w": "dead",
+          "type": "adj.",
+          "zh": "死的",
+          "audio": "__cursor/assets/joker-pencil/tts/w-089.mp3"
+        }
+      ],
+      "highlights": [
+        "putting the word out",
+        "grand",
+        "teach him some manners"
+      ],
+      "cardId": 10,
+      "card": {
+        "id": 10,
+        "cues": [
+          45,
+          46
+        ],
+        "highlights": [
+          "putting the word out",
+          "grand",
+          "teach him some manners"
+        ],
+        "items": [
+          {
+            "phrase": "put the word out",
+            "type": "片語",
+            "zh": "放出消息、對外放話",
+            "audio": "__cursor/assets/joker-pencil/tts/w-087.mp3"
+          },
+          {
+            "phrase": "grand",
+            "type": "n.",
+            "zh": "（俚語）一千美元；500 grand＝五十萬美元",
+            "audio": "__cursor/assets/joker-pencil/tts/w-088.mp3"
+          },
+          {
+            "phrase": "teach someone some manners",
+            "type": "片語",
+            "zh": "教訓某人、教某人懂規矩",
+            "audio": "__cursor/assets/joker-pencil/tts/w-090.mp3"
+          }
+        ],
+        "example": {
+          "en": "I'll put the word out that we're hiring.",
+          "zh": "我會放出我們在徵人的消息。"
+        },
+        "exampleTts": "__cursor/assets/joker-pencil/tts/ex-10.mp3"
+      }
+    },
+    {
+      "id": 46,
+      "start": 153.8,
+      "end": 158.4,
+      "clipStart": 153.8,
+      "clipEnd": 158.56,
+      "en": "a million alive, so I can teach him some manners first.",
+      "zh": "活的一百萬，這樣我才能先好好教訓他。",
+      "movie": "__cursor/assets/joker-pencil/movie/46.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/46.mp3",
+      "grammar": "接上一句：a million alive＝活的一百萬。so I can + 原形＝這樣我才能……。teach someone some manners＝教訓某人、教他懂規矩。",
+      "vocab": [
+        {
+          "w": "alive",
+          "type": "adj.",
+          "zh": "活著的",
+          "audio": "__cursor/assets/joker-pencil/tts/w-091.mp3"
+        },
+        {
+          "w": "teach someone some manners",
+          "type": "片語",
+          "zh": "教訓某人、教某人懂規矩",
+          "audio": "__cursor/assets/joker-pencil/tts/w-090.mp3"
+        },
+        {
+          "w": "manners",
+          "type": "n.",
+          "zh": "規矩、禮貌",
+          "audio": "__cursor/assets/joker-pencil/tts/w-092.mp3"
+        }
+      ],
+      "highlights": [
+        "putting the word out",
+        "grand",
+        "teach him some manners"
+      ],
+      "cardId": 10,
+      "card": {
+        "id": 10,
+        "cues": [
+          45,
+          46
+        ],
+        "highlights": [
+          "putting the word out",
+          "grand",
+          "teach him some manners"
+        ],
+        "items": [
+          {
+            "phrase": "put the word out",
+            "type": "片語",
+            "zh": "放出消息、對外放話",
+            "audio": "__cursor/assets/joker-pencil/tts/w-087.mp3"
+          },
+          {
+            "phrase": "grand",
+            "type": "n.",
+            "zh": "（俚語）一千美元；500 grand＝五十萬美元",
+            "audio": "__cursor/assets/joker-pencil/tts/w-088.mp3"
+          },
+          {
+            "phrase": "teach someone some manners",
+            "type": "片語",
+            "zh": "教訓某人、教某人懂規矩",
+            "audio": "__cursor/assets/joker-pencil/tts/w-090.mp3"
+          }
+        ],
+        "example": {
+          "en": "I'll put the word out that we're hiring.",
+          "zh": "我會放出我們在徵人的消息。"
+        },
+        "exampleTts": "__cursor/assets/joker-pencil/tts/ex-10.mp3"
+      }
+    },
+    {
+      "id": 47,
+      "start": 159.0,
+      "end": 162.3,
+      "clipStart": 158.88,
+      "clipEnd": 162.3,
+      "en": "All right, so listen, why don't you give me a call",
+      "zh": "好吧，聽著，你們何不打給我，",
+      "movie": "__cursor/assets/joker-pencil/movie/47.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/47.mp3",
+      "grammar": "All right 用來收束話題。why don't you + 原形＝你何不……，用來提出建議。give me a call＝打給我。這句接到下一句才完整。",
+      "vocab": [
+        {
+          "w": "why don't you ...?",
+          "type": "句型",
+          "zh": "你何不……？（提出建議）",
+          "audio": "__cursor/assets/joker-pencil/tts/w-093.mp3"
+        },
+        {
+          "w": "give me a call",
+          "type": "片語",
+          "zh": "打給我、打電話給我",
+          "audio": "__cursor/assets/joker-pencil/tts/w-094.mp3"
+        },
+        {
+          "w": "All right",
+          "type": "口語",
+          "zh": "好吧",
+          "audio": "__cursor/assets/joker-pencil/tts/w-095.mp3"
+        }
+      ],
+      "highlights": [
+        "why don't you",
+        "taking things",
+        "seriously"
+      ],
+      "cardId": 11,
+      "card": {
+        "id": 11,
+        "cues": [
+          47,
+          48
+        ],
+        "highlights": [
+          "why don't you",
+          "taking things",
+          "seriously"
+        ],
+        "items": [
+          {
+            "phrase": "why don't you ...?",
+            "type": "句型",
+            "zh": "你何不……？（提出建議）",
+            "audio": "__cursor/assets/joker-pencil/tts/w-093.mp3"
+          },
+          {
+            "phrase": "take ... seriously",
+            "type": "片語",
+            "zh": "認真看待……",
+            "audio": "__cursor/assets/joker-pencil/tts/w-096.mp3"
+          }
+        ],
+        "example": {
+          "en": "Why don't you take a break?",
+          "zh": "你何不休息一下？"
+        },
+        "exampleTts": "__cursor/assets/joker-pencil/tts/ex-11.mp3"
+      }
+    },
+    {
+      "id": 48,
+      "start": 162.3,
+      "end": 165.8,
+      "clipStart": 162.3,
+      "clipEnd": 165.96,
+      "en": "when you want to start taking things a little more seriously?",
+      "zh": "等你們想開始把事情看得認真一點的時候？",
+      "movie": "__cursor/assets/joker-pencil/movie/48.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/48.mp3",
+      "grammar": "when + 子句＝當……的時候。start + 動名詞＝開始做某事。take things seriously＝認真看待事情。a little more＝再多一點。",
+      "vocab": [
+        {
+          "w": "take ... seriously",
+          "type": "片語",
+          "zh": "認真看待……",
+          "audio": "__cursor/assets/joker-pencil/tts/w-096.mp3"
+        },
+        {
+          "w": "seriously",
+          "type": "adv.",
+          "zh": "認真地",
+          "audio": "__cursor/assets/joker-pencil/tts/w-097.mp3"
+        },
+        {
+          "w": "a little more",
+          "type": "片語",
+          "zh": "再多一點、稍微更……",
+          "audio": "__cursor/assets/joker-pencil/tts/w-098.mp3"
+        }
+      ],
+      "highlights": [
+        "why don't you",
+        "taking things",
+        "seriously"
+      ],
+      "cardId": 11,
+      "card": {
+        "id": 11,
+        "cues": [
+          47,
+          48
+        ],
+        "highlights": [
+          "why don't you",
+          "taking things",
+          "seriously"
+        ],
+        "items": [
+          {
+            "phrase": "why don't you ...?",
+            "type": "句型",
+            "zh": "你何不……？（提出建議）",
+            "audio": "__cursor/assets/joker-pencil/tts/w-093.mp3"
+          },
+          {
+            "phrase": "take ... seriously",
+            "type": "片語",
+            "zh": "認真看待……",
+            "audio": "__cursor/assets/joker-pencil/tts/w-096.mp3"
+          }
+        ],
+        "example": {
+          "en": "Why don't you take a break?",
+          "zh": "你何不休息一下？"
+        },
+        "exampleTts": "__cursor/assets/joker-pencil/tts/ex-11.mp3"
+      }
+    },
+    {
+      "id": 49,
+      "start": 166.0,
+      "end": 168.4,
+      "clipStart": 165.88,
+      "clipEnd": 168.56,
+      "en": "Here's my card.",
+      "zh": "這是我的名片。",
+      "movie": "__cursor/assets/joker-pencil/movie/49.mp3",
+      "tts": "__cursor/assets/joker-pencil/tts/49.mp3",
+      "grammar": "Here's＝Here is。把東西遞給對方時說「這是……」。",
+      "vocab": [
+        {
+          "w": "card",
+          "type": "n.",
+          "zh": "名片；這裡不是撲克牌",
+          "audio": "__cursor/assets/joker-pencil/tts/w-099.mp3"
+        },
+        {
+          "w": "Here's ...",
+          "type": "句型",
+          "zh": "這是……（遞東西時）",
+          "audio": "__cursor/assets/joker-pencil/tts/w-100.mp3"
+        }
+      ],
+      "highlights": [],
+      "cardId": null,
+      "card": null
+    }
+  ]
+}

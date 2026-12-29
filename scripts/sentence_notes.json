@@ -1,0 +1,348 @@
+{
+  "1": {
+    "grammar": "And I thought + 子句＝「我還以為…」。常帶驚訝或自嘲。這裡是看到更誇張的場面，才說自己的笑話已經夠爛。",
+    "vocab": [
+      {"w": "joke", "type": "n.", "zh": "笑話"},
+      {"w": "bad", "type": "adj.", "zh": "糟的、爛的"}
+    ]
+  },
+  "2": {
+    "grammar": "Give me one reason why + 子句，用來質問或威脅，後面常接否定。have + 人 + 原形動詞＝叫某人做某事。shouldn't 是否定的「不該」。",
+    "vocab": [
+      {"w": "give me one reason why", "type": "句型", "zh": "給我一個……的理由"},
+      {"w": "pull ... off", "type": "片語動詞", "zh": "扯下、拔掉；這裡是誇張的恐嚇"},
+      {"w": "my boy", "type": "口語", "zh": "我的小弟、手下"}
+    ]
+  },
+  "3": {
+    "grammar": "How about + 名詞＝「……怎麼樣？」用來提議，語氣比直接命令輕。",
+    "vocab": [
+      {"w": "How about ...?", "type": "句型", "zh": "……怎麼樣？"},
+      {"w": "magic trick", "type": "n.", "zh": "魔術"}
+    ]
+  },
+  "4": {
+    "grammar": "gonna＝going to，口語「將要、打算」。make + 受詞 + 形容詞＝使……變成某種狀態，例如 make this pencil disappear。",
+    "vocab": [
+      {"w": "gonna", "type": "口語", "zh": "＝ going to，將要"},
+      {"w": "disappear", "type": "v.", "zh": "消失"},
+      {"w": "pencil", "type": "n.", "zh": "鉛筆"}
+    ]
+  },
+  "5": {
+    "grammar": "感嘆詞，變魔術成功或揭曉時說的「鏘鏘！」。不是完整句子，重點在語氣。",
+    "vocab": [
+      {"w": "Ta-da", "type": "感嘆", "zh": "鏘鏘；變出東西時的喊聲"}
+    ]
+  },
+  "6": {
+    "grammar": "重複 It's 表示結巴、不敢置信。gone 是 go 的過去分詞，這裡當形容詞，意思是「不見了」。",
+    "vocab": [
+      {"w": "gone", "type": "adj.", "zh": "不見了、消失了"}
+    ]
+  },
+  "7": {
+    "grammar": "by the way 用來插入補充或轉話題。the suit, it wasn't cheap 是口語重複：先點出西裝，再用 it 說明不便宜。",
+    "vocab": [
+      {"w": "by the way", "type": "片語", "zh": "順便說一下、對了"},
+      {"w": "suit", "type": "n.", "zh": "西裝"},
+      {"w": "cheap", "type": "adj.", "zh": "便宜的"}
+    ]
+  },
+  "8": {
+    "grammar": "ought to＝should，表示「應該」，語氣稍微正式。後面 you bought it 補充原因：是你買的，所以你該知道價錢。",
+    "vocab": [
+      {"w": "ought to", "type": "情態動詞", "zh": "應該（≈ should）"},
+      {"w": "bought", "type": "v.", "zh": "buy 的過去式，買了"}
+    ]
+  },
+  "9": {
+    "grammar": "祈使句，省略主詞 you，直接下命令：「坐下。」",
+    "vocab": [
+      {"w": "sit", "type": "v.", "zh": "坐、坐下"}
+    ]
+  },
+  "10": {
+    "grammar": "說話的人省略了 your。完整說法是 I want to hear your proposition. want to + 原形＝想要做某事。",
+    "vocab": [
+      {"w": "proposition", "type": "n.", "zh": "提議、提案"},
+      {"w": "hear", "type": "v.", "zh": "聽、聽取"}
+    ]
+  },
+  "11": {
+    "grammar": "Let's + 原形＝我們來……吧。wind the clocks back 字面是把時鐘往回撥，這裡比喻回到一年前。",
+    "vocab": [
+      {"w": "wind the clock back", "type": "片語", "zh": "把時鐘往回撥；回到過去"},
+      {"w": "a year", "type": "時間", "zh": "一年"}
+    ]
+  },
+  "12": {
+    "grammar": "wouldn't dare + 原形＝不敢做某事。any of you＝你們之中任何一個人。",
+    "vocab": [
+      {"w": "cop", "type": "n.", "zh": "警察（口語）"},
+      {"w": "lawyer", "type": "n.", "zh": "律師"},
+      {"w": "cross", "type": "v.", "zh": "（口語）惹、得罪、跟……作對"}
+    ]
+  },
+  "13": {
+    "grammar": "I mean 用來補充或重講，意思是「我是說」。what happened 問發生了什麼事。",
+    "vocab": [
+      {"w": "I mean", "type": "口語", "zh": "我是說"},
+      {"w": "happen", "type": "v.", "zh": "發生"}
+    ]
+  },
+  "14": {
+    "grammar": "過去式問句：Did + 主詞 + 原形。這是粗俗說法，字面在問膽子是不是沒了，實際是嘲諷對方懦弱。正式場合不要這樣說。",
+    "vocab": [
+      {"w": "balls", "type": "粗俗口語", "zh": "這裡指膽量；字面很粗，知道意思即可"},
+      {"w": "drop off", "type": "片語動詞", "zh": "掉落、掉下來"}
+    ]
+  },
+  "15": {
+    "grammar": "不是完整句子，是追問的語氣詞，等對方回答，接近「嗯？怎樣？」",
+    "vocab": [
+      {"w": "Hmm?", "type": "語氣詞", "zh": "嗯？用來追問或施壓"}
+    ]
+  },
+  "16": {
+    "grammar": "You see 用來引起注意，「你看、你知道」。a guy like me＝像我這種人。這句沒說完，後面被打斷。",
+    "vocab": [
+      {"w": "You see", "type": "口語", "zh": "你看、你知道"},
+      {"w": "a guy like me", "type": "片語", "zh": "像我這種人"},
+      {"w": "guy", "type": "n.", "zh": "人、傢伙（口語）"}
+    ]
+  },
+  "17": {
+    "grammar": "名詞片語，用來補述自己：「一個怪胎。」前面省略了 I'm。",
+    "vocab": [
+      {"w": "freak", "type": "n.", "zh": "怪胎、異類"}
+    ]
+  },
+  "18": {
+    "grammar": "重複第 16 句，想把話講完，但又再次被打斷。電影對白裡常用重複表示對方不讓人把話說完。",
+    "vocab": [
+      {"w": "a guy like me", "type": "片語", "zh": "像我這種人"}
+    ]
+  },
+  "19": {
+    "grammar": "兩個祈使動詞連用，叫對方把注意力拉回來：「看著，聽著。」",
+    "vocab": [
+      {"w": "look", "type": "v.", "zh": "看"},
+      {"w": "listen", "type": "v.", "zh": "聽、聽好"}
+    ]
+  },
+  "20": {
+    "grammar": "I know why + 子句＝我知道為什麼……。choose to + 原形＝選擇做某事。have a session＝舉行一場聚會。little 在這裡帶嘲諷，不是真的在說「小」。",
+    "vocab": [
+      {"w": "group therapy", "type": "n.", "zh": "團體治療；小丑用來嘲笑黑幫"},
+      {"w": "in broad daylight", "type": "片語", "zh": "在大白天、光天化日之下"},
+      {"w": "session", "type": "n.", "zh": "一場聚會、一次療程"}
+    ]
+  },
+  "21": {
+    "grammar": "be afraid to + 原形＝不敢做某事、害怕去做。at night＝在晚上。",
+    "vocab": [
+      {"w": "be afraid to", "type": "句型", "zh": "不敢……、害怕去做……"},
+      {"w": "go out", "type": "片語動詞", "zh": "出門"},
+      {"w": "at night", "type": "片語", "zh": "在晚上、夜裡"}
+    ]
+  },
+  "22": {
+    "grammar": "省略句，回答前面「為什麼不敢晚上出門」。完整意思是「因為蝙蝠俠」。口語常只講關鍵名詞。",
+    "vocab": [
+      {"w": "The Batman", "type": "n.", "zh": "蝙蝠俠；這裡前面省略了 because of"}
+    ]
+  },
+  "23": {
+    "grammar": "See 用來帶出說明。現在完成式 has shown＝已經讓……看見。show one's true colors＝露出真面目。unfortunately 放在句尾，故意輕描淡寫地挖苦。",
+    "vocab": [
+      {"w": "show one's true colors", "type": "慣用語", "zh": "露出真面目、現出本性"},
+      {"w": "unfortunately", "type": "adv.", "zh": "不幸地、可惜"},
+      {"w": "Gotham", "type": "n.", "zh": "高譚市"}
+    ]
+  },
+  "24": {
+    "grammar": "Dent, he's... 是口語重複主詞：先點名，再用 he 接下去。just＝只是。the beginning＝開始、起頭。",
+    "vocab": [
+      {"w": "just", "type": "adv.", "zh": "只是、僅僅"},
+      {"w": "beginning", "type": "n.", "zh": "開始、起頭"}
+    ]
+  },
+  "25": {
+    "grammar": "as for＝至於。so-called＝所謂的，常帶不以為然。uh 是猶豫的填充詞。這句還沒講完，意思接到下一句。",
+    "vocab": [
+      {"w": "as for", "type": "片語", "zh": "至於"},
+      {"w": "so-called", "type": "adj.", "zh": "所謂的"},
+      {"w": "plan", "type": "n.", "zh": "計畫"}
+    ]
+  },
+  "26": {
+    "grammar": "has no + 名詞＝沒有……。jurisdiction 在這裡當不可數名詞，前面不加 a。",
+    "vocab": [
+      {"w": "jurisdiction", "type": "n.", "zh": "管轄權、司法管轄權"},
+      {"w": "have no jurisdiction", "type": "片語", "zh": "不受管轄、沒有管轄權"}
+    ]
+  },
+  "27": {
+    "grammar": "He'll＝He will。make + 人 + 原形＝迫使某人做某事。find him 的 him 指前面提到的那個人。",
+    "vocab": [
+      {"w": "squeal", "type": "v.", "zh": "（俚語）告密、招供"},
+      {"w": "make someone do", "type": "句型", "zh": "迫使某人做某事"}
+    ]
+  },
+  "28": {
+    "grammar": "when I see them 表示「我一看就知道」。句子用 and 收住，話沒說完。",
+    "vocab": [
+      {"w": "squealer", "type": "n.", "zh": "告密者、抓耙仔"},
+      {"w": "I know ... when I see ...", "type": "句型", "zh": "我一看就知道……"}
+    ]
+  },
+  "29": {
+    "grammar": "What do you + 原形＝你……什麼？propose 在這裡是「提議、提出條件」。",
+    "vocab": [
+      {"w": "propose", "type": "v.", "zh": "提議、建議"},
+      {"w": "What do you propose?", "type": "句型", "zh": "你有什麼提議？"}
+    ]
+  },
+  "30": {
+    "grammar": "It's simple 先下結論：「很簡單。」後面用現在式講打算做的事，語氣很直接。uh 是猶豫。",
+    "vocab": [
+      {"w": "simple", "type": "adj.", "zh": "簡單的"},
+      {"w": "kill", "type": "v.", "zh": "殺"}
+    ]
+  },
+  "31": {
+    "grammar": "If + 現在式，後面再接問句。現在完成式 haven't done＝到現在還沒做。already 用在疑問句，帶「怎麼還沒」的語氣。",
+    "vocab": [
+      {"w": "already", "type": "adv.", "zh": "已經"},
+      {"w": "so simple", "type": "片語", "zh": "這麼簡單"}
+    ]
+  },
+  "32": {
+    "grammar": "If 條件句。be good at + 名詞或動名詞＝擅長……。never + 原形＝絕對不要。for free＝免費地。",
+    "vocab": [
+      {"w": "be good at", "type": "句型", "zh": "擅長……"},
+      {"w": "for free", "type": "片語", "zh": "免費地"}
+    ]
+  },
+  "33": {
+    "grammar": "口語省略助動詞 do。完整說法是 How much do you want? How much 用來問金額。",
+    "vocab": [
+      {"w": "How much ...?", "type": "句型", "zh": "多少（錢）？"},
+      {"w": "want", "type": "v.", "zh": "想要"}
+    ]
+  },
+  "34": {
+    "grammar": "省略句，只回答價錢。half＝一半，依上下文是對方所得或財產的一半。",
+    "vocab": [
+      {"w": "half", "type": "n.", "zh": "一半"}
+    ]
+  },
+  "35": {
+    "grammar": "You're＝You are。crazy 形容人瘋了、不可理喻。",
+    "vocab": [
+      {"w": "crazy", "type": "adj.", "zh": "瘋的、荒唐的"}
+    ]
+  },
+  "36": {
+    "grammar": "省略句，完整是 I'm not crazy. 用 not 否定對方剛說的話。",
+    "vocab": [
+      {"w": "I'm not", "type": "省略", "zh": "我不是（後面的形容詞省略了）"}
+    ]
+  },
+  "37": {
+    "grammar": "再否定一次。句首 No 加強語氣。I'm not 後面仍然省略 crazy。",
+    "vocab": [
+      {"w": "No, I'm not", "type": "口語", "zh": "不，我不是"}
+    ]
+  },
+  "38": {
+    "grammar": "If we don't + 原形＝如果我們不……。deal with＝處理。soon 預告後果很快會發生。這句要接到後面兩句才講完。",
+    "vocab": [
+      {"w": "deal with", "type": "片語動詞", "zh": "處理、應付"},
+      {"w": "soon", "type": "adv.", "zh": "很快、不久"}
+    ]
+  },
+  "39": {
+    "grammar": "won't be able to + 原形＝將沒辦法……。here 用來指眼前這個人。little 帶輕蔑，不是單純說年紀小。",
+    "vocab": [
+      {"w": "be able to", "type": "句型", "zh": "能夠、有辦法"},
+      {"w": "here", "type": "adv.", "zh": "這裡；口語裡可指「這位」"}
+    ]
+  },
+  "40": {
+    "grammar": "接上一句：won't be able to get a nickel...。not get a nickel＝一毛錢也拿不到。nickel 是五美分硬幣，用來形容金額極小。",
+    "vocab": [
+      {"w": "nickel", "type": "n.", "zh": "五美分硬幣"},
+      {"w": "not get a nickel", "type": "口語", "zh": "一毛錢也拿不到"},
+      {"w": "grandma", "type": "n.", "zh": "奶奶、外婆"}
+    ]
+  },
+  "41": {
+    "grammar": "Enough from + 人＝某人說夠了、別再講了。這是感嘆，前面可理解成 I've had enough。",
+    "vocab": [
+      {"w": "enough", "type": "adv.", "zh": "夠了"},
+      {"w": "clown", "type": "n.", "zh": "小丑"}
+    ]
+  },
+  "42": {
+    "grammar": "Let's not + 原形＝我們別……。blow something out of proportion＝把事情誇大、小題大作。ta-ta-ta 是制止對方的聲音。",
+    "vocab": [
+      {"w": "blow ... out of proportion", "type": "慣用語", "zh": "把……誇大、把事情鬧大"},
+      {"w": "ta-ta-ta", "type": "感嘆", "zh": "欸欸欸、別這樣"},
+      {"w": "proportion", "type": "n.", "zh": "比例"}
+    ]
+  },
+  "43": {
+    "grammar": "You think + 子句，用問句語氣質問。steal from＝從……偷。walk away＝一走了之。just 加強「就這樣」。",
+    "vocab": [
+      {"w": "steal from", "type": "片語", "zh": "從……偷走"},
+      {"w": "walk away", "type": "片語動詞", "zh": "走開、一走了之"}
+    ]
+  },
+  "44": {
+    "grammar": "口語肯定，等於 yes。這裡是小丑故意承認，語氣挑釁。",
+    "vocab": [
+      {"w": "Yeah", "type": "口語", "zh": "對、是啊（＝ yes）"}
+    ]
+  },
+  "45": {
+    "grammar": "現在進行式 I'm putting 表示正在放出消息。put the word out＝放出消息、對外放話。500 grand＝五十萬美元。for this clown dead＝這個小丑「死的」價錢。",
+    "vocab": [
+      {"w": "put the word out", "type": "片語", "zh": "放出消息、對外放話"},
+      {"w": "grand", "type": "n.", "zh": "（俚語）一千美元；500 grand＝五十萬美元"},
+      {"w": "dead", "type": "adj.", "zh": "死的"}
+    ]
+  },
+  "46": {
+    "grammar": "接上一句：a million alive＝活的一百萬。so I can + 原形＝這樣我才能……。teach someone some manners＝教訓某人、教他懂規矩。",
+    "vocab": [
+      {"w": "alive", "type": "adj.", "zh": "活著的"},
+      {"w": "teach someone some manners", "type": "片語", "zh": "教訓某人、教某人懂規矩"},
+      {"w": "manners", "type": "n.", "zh": "規矩、禮貌"}
+    ]
+  },
+  "47": {
+    "grammar": "All right 用來收束話題。why don't you + 原形＝你何不……，用來提出建議。give me a call＝打給我。這句接到下一句才完整。",
+    "vocab": [
+      {"w": "why don't you ...?", "type": "句型", "zh": "你何不……？（提出建議）"},
+      {"w": "give me a call", "type": "片語", "zh": "打給我、打電話給我"},
+      {"w": "All right", "type": "口語", "zh": "好吧"}
+    ]
+  },
+  "48": {
+    "grammar": "when + 子句＝當……的時候。start + 動名詞＝開始做某事。take things seriously＝認真看待事情。a little more＝再多一點。",
+    "vocab": [
+      {"w": "take ... seriously", "type": "片語", "zh": "認真看待……"},
+      {"w": "seriously", "type": "adv.", "zh": "認真地"},
+      {"w": "a little more", "type": "片語", "zh": "再多一點、稍微更……"}
+    ]
+  },
+  "49": {
+    "grammar": "Here's＝Here is。把東西遞給對方時說「這是……」。",
+    "vocab": [
+      {"w": "card", "type": "n.", "zh": "名片；這裡不是撲克牌"},
+      {"w": "Here's ...", "type": "句型", "zh": "這是……（遞東西時）"}
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "site": "電影英文",
+  "lessons": [
+    {
+      "id": "joker-pencil",
+      "file": "data/joker-pencil.json",
+      "title": "小丑的鉛筆魔術",
+      "titleEn": "Joker's Pencil Trick",
+      "film": "黑暗騎士 The Dark Knight",
+      "year": 2008,
+      "duration": "3:19",
+      "sentences": 49,
+      "blurb": "黑幫會議上，小丑用鉛筆魔術開場，再跟老大們談條件。逐句聽原音、對中文、看文法。"
+    }
+  ]
+}

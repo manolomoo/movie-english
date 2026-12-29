@@ -1,0 +1,1126 @@
+{
+  "id": "breaking-bad-meth",
+  "title": "這不是冰毒",
+  "titleEn": "This Is Not Meth",
+  "film": "絕命毒師 Breaking Bad (S1E6)",
+  "year": 2008,
+  "duration": "2:56",
+  "youtube": "https://www.youtube.com/watch?v=T3x1tzOuXbQ",
+  "youtubeId": "T3x1tzOuXbQ",
+  "youtubeShort": "https://youtu.be/T3x1tzOuXbQ",
+  "sourceTitle": "Breaking Bad - This Is Not Meth (S1E6) | Rotten Tomatoes TV",
+  "channel": "Rotten Tomatoes TV",
+  "sentenceCount": 30,
+  "sentences": [
+    {
+      "id": 1,
+      "start": 0.96,
+      "end": 2.05,
+      "clipStart": 0.8,
+      "clipEnd": 2.25,
+      "en": "It's your meeting.",
+      "zh": "是你約我見面的。",
+      "movie": "__cursor/assets/breaking-bad-meth/movie/01.mp3",
+      "tts": "__cursor/assets/breaking-bad-meth/tts/01.mp3",
+      "grammar": "It's your + 名詞＝「這是你的…」，把主導權或責任丟回給對方。這裡暗示「是你約的會面，你先說」。",
+      "vocab": [
+        {
+          "w": "meeting",
+          "type": "n.",
+          "zh": "會面；會議",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-001.mp3"
+        },
+        {
+          "w": "It's your call.",
+          "type": "口語",
+          "zh": "你決定吧（同類說法）",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-002.mp3"
+        }
+      ],
+      "highlights": [
+        "It's your meeting"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 2,
+      "start": 2.75,
+      "end": 5.76,
+      "clipStart": 2.6,
+      "clipEnd": 5.95,
+      "en": "Why don't you start talking and tell me what you want?",
+      "zh": "你何不先開口，說說你想要什麼？",
+      "movie": "__cursor/assets/breaking-bad-meth/movie/02.mp3",
+      "tts": "__cursor/assets/breaking-bad-meth/tts/02.mp3",
+      "grammar": "Why don't you + 原形動詞？不是真的問原因，而是語氣較強的建議或催促：「你何不…」。",
+      "vocab": [
+        {
+          "w": "Why don't you ...?",
+          "type": "句型",
+          "zh": "你何不…？（建議、催促）",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-003.mp3"
+        },
+        {
+          "w": "start talking",
+          "type": "片語",
+          "zh": "開始說；把話講清楚",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-004.mp3"
+        }
+      ],
+      "highlights": [
+        "Why don't you start talking",
+        "Why don't you"
+      ],
+      "cardId": 1,
+      "card": {
+        "id": 1,
+        "cues": [
+          2
+        ],
+        "highlights": [
+          "Why don't you"
+        ],
+        "items": [
+          {
+            "phrase": "Why don't you ...?",
+            "type": "建議句型",
+            "zh": "你要不要……？"
+          }
+        ],
+        "example": {
+          "en": "Why don't you take a break and let me finish this?",
+          "zh": "你要不要先休息一下，剩下的讓我來做？"
+        },
+        "exampleTts": "__cursor/assets/breaking-bad-meth/tts/ex-01.mp3"
+      },
+      "explainAudio": "__cursor/assets/breaking-bad-meth/explain/card-01.mp3",
+      "explainDuration": 12
+    },
+    {
+      "id": 3,
+      "start": 7.36,
+      "end": 8.7,
+      "clipStart": 7.2,
+      "clipEnd": 8.9,
+      "en": "Fifty thousand dollars.",
+      "zh": "五萬美金。",
+      "movie": "__cursor/assets/breaking-bad-meth/movie/03.mp3",
+      "tts": "__cursor/assets/breaking-bad-meth/tts/03.mp3",
+      "grammar": "談判開價時常直接只說金額，省略主詞與動詞，聽起來更乾脆、強勢。",
+      "vocab": [
+        {
+          "w": "thousand",
+          "type": "n.",
+          "zh": "千",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-005.mp3"
+        }
+      ],
+      "highlights": [
+        "Fifty thousand dollars"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 4,
+      "start": 11.06,
+      "end": 13.35,
+      "clipStart": 10.9,
+      "clipEnd": 13.55,
+      "en": "Oh, fifty G's.",
+      "zh": "喔，五萬塊啊。",
+      "movie": "__cursor/assets/breaking-bad-meth/movie/04.mp3",
+      "tts": "__cursor/assets/breaking-bad-meth/tts/04.mp3",
+      "grammar": "G 是 grand 的縮寫，口語中指「一千美元」，fifty G's＝五萬美元。Oh 帶出不以為然的語氣。",
+      "vocab": [
+        {
+          "w": "G / grand",
+          "type": "口語",
+          "zh": "一千美元",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-006.mp3"
+        }
+      ],
+      "highlights": [
+        "fifty G's"
+      ],
+      "cardId": 2,
+      "card": {
+        "id": 2,
+        "cues": [
+          4,
+          5
+        ],
+        "highlights": [
+          "fifty G's",
+          "How you figure that?"
+        ],
+        "items": [
+          {
+            "phrase": "G's",
+            "type": "金額俚語",
+            "zh": "千美元"
+          },
+          {
+            "phrase": "How you figure that?",
+            "type": "口語問句",
+            "zh": "你怎麼算出來的？"
+          }
+        ],
+        "example": {
+          "en": "Ten G's for repairs? How you figure that?",
+          "zh": "修理費要一萬美元？你是怎麼算出來的？"
+        },
+        "exampleTts": "__cursor/assets/breaking-bad-meth/tts/ex-02.mp3"
+      },
+      "explainAudio": "__cursor/assets/breaking-bad-meth/explain/card-02.mp3",
+      "explainDuration": 17
+    },
+    {
+      "id": 5,
+      "start": 13.84,
+      "end": 14.94,
+      "clipStart": 13.7,
+      "clipEnd": 15.08,
+      "en": "How you figure that?",
+      "zh": "這數字怎麼算出來的？",
+      "movie": "__cursor/assets/breaking-bad-meth/movie/05.mp3",
+      "tts": "__cursor/assets/breaking-bad-meth/tts/05.mp3",
+      "grammar": "口語省略了助動詞 do，完整句是 How do you figure that?，意思是「你怎麼算出來的？」，常帶質疑語氣。",
+      "vocab": [
+        {
+          "w": "figure",
+          "type": "v.",
+          "zh": "計算；推斷",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-007.mp3"
+        },
+        {
+          "w": "How do you figure (that)?",
+          "type": "口語",
+          "zh": "你憑什麼這樣認為／怎麼算的？",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-008.mp3"
+        }
+      ],
+      "highlights": [
+        "How you figure that",
+        "How you figure that?"
+      ],
+      "cardId": 2,
+      "card": {
+        "id": 2,
+        "cues": [
+          4,
+          5
+        ],
+        "highlights": [
+          "fifty G's",
+          "How you figure that?"
+        ],
+        "items": [
+          {
+            "phrase": "G's",
+            "type": "金額俚語",
+            "zh": "千美元"
+          },
+          {
+            "phrase": "How you figure that?",
+            "type": "口語問句",
+            "zh": "你怎麼算出來的？"
+          }
+        ],
+        "example": {
+          "en": "Ten G's for repairs? How you figure that?",
+          "zh": "修理費要一萬美元？你是怎麼算出來的？"
+        },
+        "exampleTts": "__cursor/assets/breaking-bad-meth/tts/ex-02.mp3"
+      },
+      "explainAudio": "__cursor/assets/breaking-bad-meth/explain/card-02.mp3",
+      "explainDuration": 17
+    },
+    {
+      "id": 6,
+      "start": 15.12,
+      "end": 17.5,
+      "clipStart": 15,
+      "clipEnd": 17.66,
+      "en": "Thirty-five for the pound of meth you stole,",
+      "zh": "你搶走的那一磅冰毒算三萬五，",
+      "movie": "__cursor/assets/breaking-bad-meth/movie/06.mp3",
+      "tts": "__cursor/assets/breaking-bad-meth/tts/06.mp3",
+      "grammar": "數字 + for + 項目，用來逐項列出費用。you stole 是省略 that 的關係子句，修飾 the pound of meth。",
+      "vocab": [
+        {
+          "w": "pound",
+          "type": "n.",
+          "zh": "磅（約 0.45 公斤）",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-009.mp3"
+        },
+        {
+          "w": "steal (stole)",
+          "type": "v.",
+          "zh": "偷（過去式）",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-010.mp3"
+        }
+      ],
+      "highlights": [
+        "Thirty-five for the pound"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 7,
+      "start": 17.8,
+      "end": 20.8,
+      "clipStart": 17.66,
+      "clipEnd": 21.05,
+      "en": "and another fifteen for my partner's pain and suffering.",
+      "zh": "再加一萬五，賠我搭檔的醫藥費和精神損失。",
+      "movie": "__cursor/assets/breaking-bad-meth/movie/07.mp3",
+      "tts": "__cursor/assets/breaking-bad-meth/tts/07.mp3",
+      "grammar": "another + 數字＝「再加…」。pain and suffering 是法律用語「精神與身體損害」，這裡用來向對方索賠。",
+      "vocab": [
+        {
+          "w": "another",
+          "type": "adj.",
+          "zh": "再一個；額外的",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-011.mp3"
+        },
+        {
+          "w": "partner",
+          "type": "n.",
+          "zh": "夥伴；合夥人",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-012.mp3"
+        },
+        {
+          "w": "pain and suffering",
+          "type": "片語",
+          "zh": "（索賠用）精神與身體痛苦",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-013.mp3"
+        }
+      ],
+      "highlights": [
+        "another fifteen",
+        "pain and suffering"
+      ],
+      "cardId": 3,
+      "card": {
+        "id": 3,
+        "cues": [
+          7
+        ],
+        "highlights": [
+          "pain and suffering"
+        ],
+        "items": [
+          {
+            "phrase": "pain and suffering",
+            "type": "名詞片語",
+            "zh": "身心上的痛苦"
+          }
+        ],
+        "example": {
+          "en": "She asked for compensation for her pain and suffering.",
+          "zh": "她要求對方賠償她所承受的身心痛苦。"
+        },
+        "exampleTts": "__cursor/assets/breaking-bad-meth/tts/ex-03.mp3"
+      },
+      "explainAudio": "__cursor/assets/breaking-bad-meth/explain/card-03.mp3",
+      "explainDuration": 12
+    },
+    {
+      "id": 8,
+      "start": 26.2,
+      "end": 27.15,
+      "clipStart": 26,
+      "clipEnd": 27.4,
+      "en": "Partner?",
+      "zh": "搭檔？",
+      "movie": "__cursor/assets/breaking-bad-meth/movie/08.mp3",
+      "tts": "__cursor/assets/breaking-bad-meth/tts/08.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 9,
+      "start": 34,
+      "end": 35.75,
+      "clipStart": 33.85,
+      "clipEnd": 35.95,
+      "en": "Oh, yeah.",
+      "zh": "喔，對啦。",
+      "movie": "__cursor/assets/breaking-bad-meth/movie/09.mp3",
+      "tts": "__cursor/assets/breaking-bad-meth/tts/09.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 10,
+      "start": 36.32,
+      "end": 38,
+      "clipStart": 36.15,
+      "clipEnd": 38.2,
+      "en": "I remember that little bitch.",
+      "zh": "我記得那個小賤貨。",
+      "movie": "__cursor/assets/breaking-bad-meth/movie/10.mp3",
+      "tts": "__cursor/assets/breaking-bad-meth/tts/10.mp3",
+      "grammar": "remember + 人／事＝記得某人或某事。這裡用 that 指先前見過的人，帶有輕蔑口氣。",
+      "vocab": [
+        {
+          "w": "remember",
+          "type": "v.",
+          "zh": "記得",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-014.mp3"
+        }
+      ],
+      "highlights": [
+        "I remember"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 11,
+      "start": 39.18,
+      "end": 40.95,
+      "clipStart": 39,
+      "clipEnd": 41.2,
+      "en": "So you must be Daddy.",
+      "zh": "所以你就是他老爸囉。",
+      "movie": "__cursor/assets/breaking-bad-meth/movie/11.mp3",
+      "tts": "__cursor/assets/breaking-bad-meth/tts/11.mp3",
+      "grammar": "must be 表示根據線索做出的肯定推測：「你一定就是…」。So 開頭表示「這麼說來」。",
+      "vocab": [
+        {
+          "w": "must be",
+          "type": "句型",
+          "zh": "一定是（推測）",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-015.mp3"
+        }
+      ],
+      "highlights": [
+        "you must be"
+      ],
+      "cardId": 4,
+      "card": {
+        "id": 4,
+        "cues": [
+          11
+        ],
+        "highlights": [
+          "you must be"
+        ],
+        "items": [
+          {
+            "phrase": "You must be ...",
+            "type": "推測句型",
+            "zh": "你一定就是……"
+          }
+        ],
+        "example": {
+          "en": "You must be the new neighbor my mom told me about.",
+          "zh": "你一定就是我媽跟我提過的那位新鄰居吧。"
+        },
+        "exampleTts": "__cursor/assets/breaking-bad-meth/tts/ex-04.mp3"
+      },
+      "explainAudio": "__cursor/assets/breaking-bad-meth/explain/card-04.mp3",
+      "explainDuration": 12
+    },
+    {
+      "id": 12,
+      "start": 49.24,
+      "end": 51.05,
+      "clipStart": 49.05,
+      "clipEnd": 51.3,
+      "en": "Let me get this straight.",
+      "zh": "我搞清楚一下。",
+      "movie": "__cursor/assets/breaking-bad-meth/movie/12.mp3",
+      "tts": "__cursor/assets/breaking-bad-meth/tts/12.mp3",
+      "grammar": "Let me get this straight. 是很常用的口語，意思是「讓我把話弄清楚」，常在覺得對方說法荒謬時使用。",
+      "vocab": [
+        {
+          "w": "get ... straight",
+          "type": "片語",
+          "zh": "把…弄清楚",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-016.mp3"
+        },
+        {
+          "w": "Let me get this straight.",
+          "type": "口語",
+          "zh": "我確認一下（你的意思是…）",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-017.mp3"
+        }
+      ],
+      "highlights": [
+        "Let me get this straight"
+      ],
+      "cardId": 5,
+      "card": {
+        "id": 5,
+        "cues": [
+          12
+        ],
+        "highlights": [
+          "Let me get this straight"
+        ],
+        "items": [
+          {
+            "phrase": "Let me get this straight.",
+            "type": "慣用語",
+            "zh": "讓我確認一下。"
+          }
+        ],
+        "example": {
+          "en": "Let me get this straight. We have to pay to park here?",
+          "zh": "讓我確認一下，我們在這裡停車還要付費嗎？"
+        },
+        "exampleTts": "__cursor/assets/breaking-bad-meth/tts/ex-05.mp3"
+      },
+      "explainAudio": "__cursor/assets/breaking-bad-meth/explain/card-05.mp3",
+      "explainDuration": 12
+    },
+    {
+      "id": 13,
+      "start": 53.4,
+      "end": 55.2,
+      "clipStart": 53.2,
+      "clipEnd": 55.45,
+      "en": "I steal your dope,",
+      "zh": "我搶了你的貨，",
+      "movie": "__cursor/assets/breaking-bad-meth/movie/13.mp3",
+      "tts": "__cursor/assets/breaking-bad-meth/tts/13.mp3",
+      "grammar": "用簡單現在式依序重述事情經過，是口語中整理事件的常見方式，語氣更生動。",
+      "vocab": [
+        {
+          "w": "steal",
+          "type": "v.",
+          "zh": "偷",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-018.mp3"
+        },
+        {
+          "w": "dope",
+          "type": "n.",
+          "zh": "（俚）毒品",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-019.mp3"
+        }
+      ],
+      "highlights": [
+        "I steal"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 14,
+      "start": 57.2,
+      "end": 60.25,
+      "clipStart": 57,
+      "clipEnd": 60.5,
+      "en": "I beat the piss out of your mule boy,",
+      "zh": "把你的運毒小弟打到屁滾尿流，",
+      "movie": "__cursor/assets/breaking-bad-meth/movie/14.mp3",
+      "tts": "__cursor/assets/breaking-bad-meth/tts/14.mp3",
+      "grammar": "beat the ... out of someone＝把某人狠狠揍一頓，中間的名詞只是加強語氣。mule 在毒品圈指「運毒的人」。",
+      "vocab": [
+        {
+          "w": "beat ... out of sb",
+          "type": "片語",
+          "zh": "把某人痛打一頓",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-020.mp3"
+        },
+        {
+          "w": "mule",
+          "type": "n.",
+          "zh": "（俚）運毒者；原意為騾子",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-021.mp3"
+        }
+      ],
+      "highlights": [
+        "mule boy"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 15,
+      "start": 61.18,
+      "end": 64.25,
+      "clipStart": 61,
+      "clipEnd": 64.5,
+      "en": "and then you walk in here and you bring me more meth?",
+      "zh": "結果你自己走進來，還帶更多冰毒給我？",
+      "movie": "__cursor/assets/breaking-bad-meth/movie/15.mp3",
+      "tts": "__cursor/assets/breaking-bad-meth/tts/15.mp3",
+      "grammar": "and then 接續事件順序。用直述句加問號上揚語調，表示難以置信的反問。",
+      "vocab": [
+        {
+          "w": "walk in",
+          "type": "片語動詞",
+          "zh": "走進來",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-022.mp3"
+        },
+        {
+          "w": "bring sb sth",
+          "type": "句型",
+          "zh": "帶某物給某人",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-023.mp3"
+        }
+      ],
+      "highlights": [
+        "you walk in here",
+        "bring me more meth"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 16,
+      "start": 68.2,
+      "end": 71.05,
+      "clipStart": 68,
+      "clipEnd": 71.2,
+      "en": "That's a brilliant plan, ese.",
+      "zh": "這計畫真是高明啊，兄弟。",
+      "movie": "__cursor/assets/breaking-bad-meth/movie/16.mp3",
+      "tts": "__cursor/assets/breaking-bad-meth/tts/16.mp3",
+      "grammar": "That's a brilliant plan 在這裡是反諷，表面稱讚、實則嘲笑對方愚蠢。ese 是墨裔美國人的西語俚語「老兄」。",
+      "vocab": [
+        {
+          "w": "brilliant",
+          "type": "adj.",
+          "zh": "聰明的；絕妙的（此處反諷）",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-024.mp3"
+        },
+        {
+          "w": "ese",
+          "type": "口語",
+          "zh": "（西語俚語）老兄",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-025.mp3"
+        }
+      ],
+      "highlights": [
+        "brilliant plan"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 17,
+      "start": 71.25,
+      "end": 72.15,
+      "clipStart": 71.15,
+      "clipEnd": 72.35,
+      "en": "Brilliant.",
+      "zh": "太高明了。",
+      "movie": "__cursor/assets/breaking-bad-meth/movie/17.mp3",
+      "tts": "__cursor/assets/breaking-bad-meth/tts/17.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 18,
+      "start": 74.14,
+      "end": 76.1,
+      "clipStart": 73.95,
+      "clipEnd": 76.35,
+      "en": "You got one part of that wrong.",
+      "zh": "你有一點搞錯了。",
+      "movie": "__cursor/assets/breaking-bad-meth/movie/18.mp3",
+      "tts": "__cursor/assets/breaking-bad-meth/tts/18.mp3",
+      "grammar": "get + 某事 + wrong＝把某事搞錯。one part of that 指「你剛說的其中一部分」。",
+      "vocab": [
+        {
+          "w": "get ... wrong",
+          "type": "片語",
+          "zh": "把…弄錯",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-026.mp3"
+        }
+      ],
+      "highlights": [
+        "got one part of that wrong"
+      ],
+      "cardId": 6,
+      "card": {
+        "id": 6,
+        "cues": [
+          18
+        ],
+        "highlights": [
+          "got one part of that wrong"
+        ],
+        "items": [
+          {
+            "phrase": "get ... wrong",
+            "type": "動詞片語",
+            "zh": "把……搞錯"
+          }
+        ],
+        "example": {
+          "en": "I got the date wrong and showed up a day early.",
+          "zh": "我把日期記錯了，結果提早一天就跑來了。"
+        },
+        "exampleTts": "__cursor/assets/breaking-bad-meth/tts/ex-06.mp3"
+      },
+      "explainAudio": "__cursor/assets/breaking-bad-meth/explain/card-06.mp3",
+      "explainDuration": 12
+    },
+    {
+      "id": 19,
+      "start": 81.7,
+      "end": 83.55,
+      "clipStart": 81.5,
+      "clipEnd": 83.85,
+      "en": "This is not meth.",
+      "zh": "這不是冰毒。",
+      "movie": "__cursor/assets/breaking-bad-meth/movie/19.mp3",
+      "tts": "__cursor/assets/breaking-bad-meth/tts/19.mp3",
+      "grammar": "This is not ... 是直接否定的簡單句，配合停頓與重音，帶出劇情反轉的效果。",
+      "vocab": [
+        {
+          "w": "This is not ...",
+          "type": "句型",
+          "zh": "這不是…",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-027.mp3"
+        }
+      ],
+      "highlights": [
+        "This is not"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 20,
+      "start": 110.58,
+      "end": 112.35,
+      "clipStart": 110.4,
+      "clipEnd": 112.55,
+      "en": "Are you fucking nuts?",
+      "zh": "你他媽瘋了嗎？",
+      "movie": "__cursor/assets/breaking-bad-meth/movie/20.mp3",
+      "tts": "__cursor/assets/breaking-bad-meth/tts/20.mp3",
+      "grammar": "Are you nuts? 是口語「你瘋了嗎？」，nuts 當形容詞表示「瘋狂的」。中間的粗話只是加強語氣。",
+      "vocab": [
+        {
+          "w": "nuts",
+          "type": "adj.",
+          "zh": "（口）瘋了的",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-028.mp3"
+        },
+        {
+          "w": "Are you nuts?",
+          "type": "口語",
+          "zh": "你瘋了嗎？",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-029.mp3"
+        }
+      ],
+      "highlights": [
+        "nuts"
+      ],
+      "cardId": 7,
+      "card": {
+        "id": 7,
+        "cues": [
+          20,
+          21
+        ],
+        "highlights": [
+          "nuts",
+          "find out"
+        ],
+        "items": [
+          {
+            "phrase": "nuts",
+            "type": "口語形容詞",
+            "zh": "瘋了的"
+          },
+          {
+            "phrase": "find out",
+            "type": "片語動詞",
+            "zh": "弄清楚、得知"
+          }
+        ],
+        "example": {
+          "en": "Are you nuts? Let's find out how deep the water is first.",
+          "zh": "你瘋了嗎？我們先弄清楚水有多深再說吧。"
+        },
+        "exampleTts": "__cursor/assets/breaking-bad-meth/tts/ex-07.mp3"
+      },
+      "explainAudio": "__cursor/assets/breaking-bad-meth/explain/card-07.mp3",
+      "explainDuration": 18
+    },
+    {
+      "id": 21,
+      "start": 112.8,
+      "end": 114.35,
+      "clipStart": 112.65,
+      "clipEnd": 114.6,
+      "en": "You wanna find out?",
+      "zh": "你要不要試試看？",
+      "movie": "__cursor/assets/breaking-bad-meth/movie/21.mp3",
+      "tts": "__cursor/assets/breaking-bad-meth/tts/21.mp3",
+      "grammar": "wanna 是 want to 的口語縮寫。You wanna find out? 意思是「你想試試看嗎？」，帶有挑釁與威脅。",
+      "vocab": [
+        {
+          "w": "wanna",
+          "type": "口語",
+          "zh": "= want to，想要",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-030.mp3"
+        },
+        {
+          "w": "find out",
+          "type": "片語動詞",
+          "zh": "查明；弄清楚",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-031.mp3"
+        }
+      ],
+      "highlights": [
+        "wanna find out",
+        "find out"
+      ],
+      "cardId": 7,
+      "card": {
+        "id": 7,
+        "cues": [
+          20,
+          21
+        ],
+        "highlights": [
+          "nuts",
+          "find out"
+        ],
+        "items": [
+          {
+            "phrase": "nuts",
+            "type": "口語形容詞",
+            "zh": "瘋了的"
+          },
+          {
+            "phrase": "find out",
+            "type": "片語動詞",
+            "zh": "弄清楚、得知"
+          }
+        ],
+        "example": {
+          "en": "Are you nuts? Let's find out how deep the water is first.",
+          "zh": "你瘋了嗎？我們先弄清楚水有多深再說吧。"
+        },
+        "exampleTts": "__cursor/assets/breaking-bad-meth/tts/ex-07.mp3"
+      },
+      "explainAudio": "__cursor/assets/breaking-bad-meth/explain/card-07.mp3",
+      "explainDuration": 18
+    },
+    {
+      "id": 22,
+      "start": 115.3,
+      "end": 119.7,
+      "clipStart": 115.1,
+      "clipEnd": 119.95,
+      "en": "No-Doze! Gonzo! Calma! Calma, calma!",
+      "zh": "諾多茲！岡佐！冷靜！冷靜、冷靜！",
+      "movie": "__cursor/assets/breaking-bad-meth/movie/22.mp3",
+      "tts": "__cursor/assets/breaking-bad-meth/tts/22.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 23,
+      "start": 121.86,
+      "end": 125.35,
+      "clipStart": 121.65,
+      "clipEnd": 125.6,
+      "en": "You got balls, I'll give you that.",
+      "zh": "你夠帶種，這點我服你。",
+      "movie": "__cursor/assets/breaking-bad-meth/movie/23.mp3",
+      "tts": "__cursor/assets/breaking-bad-meth/tts/23.mp3",
+      "grammar": "I'll give you that. 是「這點我承認」，表示雖然立場不同，仍認可對方某個優點。",
+      "vocab": [
+        {
+          "w": "I'll give you that.",
+          "type": "口語",
+          "zh": "這點我承認／算你厲害",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-032.mp3"
+        }
+      ],
+      "highlights": [
+        "I'll give you that"
+      ],
+      "cardId": 8,
+      "card": {
+        "id": 8,
+        "cues": [
+          23
+        ],
+        "highlights": [
+          "I'll give you that"
+        ],
+        "items": [
+          {
+            "phrase": "I'll give you that.",
+            "type": "慣用語",
+            "zh": "這點我承認。"
+          }
+        ],
+        "example": {
+          "en": "Your plan is cheaper, I'll give you that.",
+          "zh": "你這個方案確實比較省錢，這點我承認。"
+        },
+        "exampleTts": "__cursor/assets/breaking-bad-meth/tts/ex-08.mp3"
+      },
+      "explainAudio": "__cursor/assets/breaking-bad-meth/explain/card-08.mp3",
+      "explainDuration": 11
+    },
+    {
+      "id": 24,
+      "start": 126,
+      "end": 129.05,
+      "clipStart": 125.8,
+      "clipEnd": 129.3,
+      "en": "All right, all right, I'll give you your money.",
+      "zh": "好啦好啦，錢我給你。",
+      "movie": "__cursor/assets/breaking-bad-meth/movie/24.mp3",
+      "tts": "__cursor/assets/breaking-bad-meth/tts/24.mp3",
+      "grammar": "All right, all right 重複使用，表示不情願地讓步。I'll 表示當下臨時做出的決定。",
+      "vocab": [
+        {
+          "w": "All right, all right.",
+          "type": "口語",
+          "zh": "好啦好啦（讓步）",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-033.mp3"
+        },
+        {
+          "w": "give sb sth",
+          "type": "句型",
+          "zh": "給某人某物",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-034.mp3"
+        }
+      ],
+      "highlights": [
+        "I'll give you your money"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 25,
+      "start": 133.5,
+      "end": 138.3,
+      "clipStart": 133.3,
+      "clipEnd": 138.5,
+      "en": "Ah, that crystal that your partner brought me,",
+      "zh": "啊，你搭檔帶來的那批貨，",
+      "movie": "__cursor/assets/breaking-bad-meth/movie/25.mp3",
+      "tts": "__cursor/assets/breaking-bad-meth/tts/25.mp3",
+      "grammar": "that your partner brought me 是關係子句，修飾 crystal；先提出主題，下一句再用 it 接續說明。",
+      "vocab": [
+        {
+          "w": "crystal",
+          "type": "n.",
+          "zh": "結晶；（俚）冰毒",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-035.mp3"
+        },
+        {
+          "w": "bring (brought)",
+          "type": "v.",
+          "zh": "帶來（過去式）",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-036.mp3"
+        }
+      ],
+      "highlights": [
+        "your partner brought me"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 26,
+      "start": 138.55,
+      "end": 143.4,
+      "clipStart": 138.4,
+      "clipEnd": 143.7,
+      "en": "it sold faster than ten-dollar ass in TJ.",
+      "zh": "賣得比提華納十塊錢的妓女還快。",
+      "movie": "__cursor/assets/breaking-bad-meth/movie/26.mp3",
+      "tts": "__cursor/assets/breaking-bad-meth/tts/26.mp3",
+      "grammar": "sell faster than ...＝賣得比…還快，用誇張比較形容商品非常搶手。sold 是 sell 的過去式。",
+      "vocab": [
+        {
+          "w": "sell faster than ...",
+          "type": "句型",
+          "zh": "賣得比…還快",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-037.mp3"
+        },
+        {
+          "w": "sell like hotcakes",
+          "type": "片語",
+          "zh": "非常暢銷（同義常用說法）",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-038.mp3"
+        }
+      ],
+      "highlights": [
+        "sold faster than"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 27,
+      "start": 147.15,
+      "end": 150.95,
+      "clipStart": 146.95,
+      "clipEnd": 151.2,
+      "en": "What say you bring me another pound next week?",
+      "zh": "下禮拜再幫我弄一磅來，怎麼樣？",
+      "movie": "__cursor/assets/breaking-bad-meth/movie/27.mp3",
+      "tts": "__cursor/assets/breaking-bad-meth/tts/27.mp3",
+      "grammar": "What say you ...? 是 What do you say (if) you ...? 的口語省略，意思是「你覺得…怎麼樣？」，用來提出提議。",
+      "vocab": [
+        {
+          "w": "What do you say ...?",
+          "type": "句型",
+          "zh": "你覺得…如何？（提議）",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-039.mp3"
+        },
+        {
+          "w": "next week",
+          "type": "片語",
+          "zh": "下週",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-040.mp3"
+        }
+      ],
+      "highlights": [
+        "What say you",
+        "another pound",
+        "What say"
+      ],
+      "cardId": 9,
+      "card": {
+        "id": 9,
+        "cues": [
+          27
+        ],
+        "highlights": [
+          "What say"
+        ],
+        "items": [
+          {
+            "phrase": "What say ...?",
+            "type": "提議句型",
+            "zh": "……怎麼樣？"
+          }
+        ],
+        "example": {
+          "en": "What say we grab a bite after work?",
+          "zh": "我們下班後一起去吃點東西，怎麼樣？"
+        },
+        "exampleTts": "__cursor/assets/breaking-bad-meth/tts/ex-09.mp3"
+      },
+      "explainAudio": "__cursor/assets/breaking-bad-meth/explain/card-09.mp3",
+      "explainDuration": 11
+    },
+    {
+      "id": 28,
+      "start": 154.4,
+      "end": 155.7,
+      "clipStart": 154.2,
+      "clipEnd": 155.95,
+      "en": "Money up front.",
+      "zh": "先付錢。",
+      "movie": "__cursor/assets/breaking-bad-meth/movie/28.mp3",
+      "tts": "__cursor/assets/breaking-bad-meth/tts/28.mp3",
+      "grammar": "up front 表示「預先、事前」。Money up front 是談判時的條件：先付錢才交貨。",
+      "vocab": [
+        {
+          "w": "up front",
+          "type": "片語",
+          "zh": "預先；事前（付款）",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-041.mp3"
+        },
+        {
+          "w": "pay up front",
+          "type": "片語",
+          "zh": "預付；先付款",
+          "audio": "__cursor/assets/breaking-bad-meth/tts/w-042.mp3"
+        }
+      ],
+      "highlights": [
+        "up front",
+        "Money up front"
+      ],
+      "cardId": 10,
+      "card": {
+        "id": 10,
+        "cues": [
+          28
+        ],
+        "highlights": [
+          "Money up front"
+        ],
+        "items": [
+          {
+            "phrase": "up front",
+            "type": "副詞片語",
+            "zh": "預先付款"
+          }
+        ],
+        "example": {
+          "en": "We ask for half the money up front and the rest on delivery.",
+          "zh": "我們會先收一半的款項，交貨時再收尾款。"
+        },
+        "exampleTts": "__cursor/assets/breaking-bad-meth/tts/ex-10.mp3"
+      },
+      "explainAudio": "__cursor/assets/breaking-bad-meth/explain/card-10.mp3",
+      "explainDuration": 12
+    },
+    {
+      "id": 29,
+      "start": 156.4,
+      "end": 157.45,
+      "clipStart": 156.25,
+      "clipEnd": 157.65,
+      "en": "All right.",
+      "zh": "好啊。",
+      "movie": "__cursor/assets/breaking-bad-meth/movie/29.mp3",
+      "tts": "__cursor/assets/breaking-bad-meth/tts/29.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 30,
+      "start": 158.85,
+      "end": 160.05,
+      "clipStart": 158.7,
+      "clipEnd": 160.3,
+      "en": "Money up front.",
+      "zh": "先付錢。",
+      "movie": "__cursor/assets/breaking-bad-meth/movie/30.mp3",
+      "tts": "__cursor/assets/breaking-bad-meth/tts/30.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    }
+  ]
+}

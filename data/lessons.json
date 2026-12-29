@@ -33,6 +33,17 @@
       "duration": "1:05",
       "sentences": 14,
       "blurb": "惡搞《蜘蛛人》董事會名場面：黃仁勳才剛炫耀 NVIDIA 股價創新高，下一秒就被董事會逼退。逐句聽原音、對中文、學商務簡報與職場談判英文。"
+    },
+    {
+      "id": "breaking-bad-meth",
+      "file": "data/breaking-bad-meth.json",
+      "title": "這不是冰毒",
+      "titleEn": "This Is Not Meth",
+      "film": "絕命毒師 Breaking Bad (S1E6)",
+      "year": 2008,
+      "duration": "2:56",
+      "sentences": 30,
+      "blurb": "老白單槍匹馬闖進毒梟圖可的據點討五萬美金，亮出「這不是冰毒」瞬間反客為主。逐句聽原音、對中文、學道地美式談判與口語。"
     }
   ]
 }

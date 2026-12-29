@@ -2,6 +2,12 @@
 (function () {
   const PREF = "movie-english:prefs";
 
+  function fetchData(path) {
+    const url = new URL(path, document.baseURI);
+    url.searchParams.set("v", "9");
+    return fetch(url.href, { cache: "no-cache" });
+  }
+
   const esc = (s) =>
     String(s)
       .replace(/&/g, "&amp;")
@@ -79,7 +85,7 @@
   async function home() {
     const box = document.getElementById("list");
     try {
-      const res = await fetch("data/lessons.json", { cache: "no-cache" });
+      const res = await fetchData("data/lessons.json");
       if (!res.ok) throw new Error("課程列表讀取失敗");
       const data = await res.json();
       if (!data.lessons || !data.lessons.length) {
@@ -519,11 +525,11 @@
 
     async function start() {
       try {
-        const indexRes = await fetch("data/lessons.json", { cache: "no-cache" });
+        const indexRes = await fetchData("data/lessons.json");
         const index = await indexRes.json();
         const meta = (index.lessons || []).find((x) => x.id === lessonId);
         const file = (meta && meta.file) || "data/" + lessonId + ".json";
-        const res = await fetch(file, { cache: "no-cache" });
+        const res = await fetchData(file);
         if (!res.ok) throw new Error("找不到這堂課");
         lessonData = await res.json();
         document.title = lessonData.title + "｜電影英文";

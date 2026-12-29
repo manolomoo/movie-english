@@ -92,28 +92,31 @@ html:has(.theater,dialog[open]){overflow:hidden}
   background:linear-gradient(180deg,#0e1526,#090e1a);border:1.5px solid #e6b85c;
   border-radius:16px;padding:clamp(12px,3vw,22px);color:#eef2f8;
 }
-.teaching header{display:flex;align-items:center;gap:8px;white-space:nowrap;font-size:13px;color:var(--gold);margin-bottom:10px}
-.teaching strong{background:var(--gold);color:#14120c;font-weight:700;border-radius:999px;padding:3px 12px}
+.teaching header{
+  display:flex;align-items:center;gap:6px;white-space:nowrap;
+  font-size:13px;color:var(--gold);margin-bottom:10px;-webkit-text-size-adjust:100%;
+}
+.teaching header>*{flex:none}
+.teaching strong{background:var(--gold);color:#14120c;font-weight:700;border-radius:999px;padding:3px 9px}
 #number{margin-left:auto;font-variant-numeric:tabular-nums}
-#explain,#standard{font-size:13px;border-color:#e6b85c;background:transparent;padding-inline:9px}
+.teaching header button{
+  appearance:none;-webkit-appearance:none;height:36px;min-height:36px;
+  border:1px solid #e6b85c;border-radius:9px;padding:0 8px;
+  background:transparent;color:var(--gold);font-size:inherit;font-weight:600;
+}
 .simpleHint,.quiet .teaching strong{display:none}
 .quiet .simpleHint{display:inline}
 .quiet .teaching{background:var(--panel);border:0;border-radius:12px;padding:6px 10px}
-.quiet .teaching header{margin:0;color:var(--muted);flex-wrap:wrap}
+.quiet .teaching header{margin:0;color:var(--muted)}
 .quiet #standard{border-color:#555a65;color:#d4d7de}
 #standard.on,#explain.on{background:var(--gold);color:#14120c}
-@media(max-width:359px){
-  .teaching header{gap:4px;font-size:12px}
-  .teaching strong,#standard{padding-inline:5px}
-}
 @media(max-width:429px){
-  header:has(#explain:not([hidden])){gap:4px;font-size:12px}
-  header:has(#explain:not([hidden])) :is(strong,button){padding-inline:5px;font-size:inherit}
+  .teaching header{font-size:12px}
+  .teaching strong,.teaching header button{padding-inline:5px}
 }
-@media(max-width:359px){
-  header:has(#explain:not([hidden])){margin-inline:-6px;gap:3px}
-  header:has(#explain:not([hidden])) :is(strong,button){padding-inline:3px}
-  header:has(#explain:not([hidden])) #number{font-size:11px}
+@media(max-width:374px){
+  .teaching header{font-size:11px;margin-inline:-6px}
+  .teaching strong,.teaching header button{padding-inline:3px}
 }
 #detail hr{height:1px;background:rgba(240,196,93,.35);border:0;margin:12px 0 5px}
 .vw{position:relative;min-height:44px;border:1px solid transparent;border-radius:10px;padding:7px 24px 7px 20px;line-height:1.5}

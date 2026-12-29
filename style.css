@@ -95,8 +95,7 @@ html:has(.theater,dialog[open]){overflow:hidden}
 .teaching header{display:flex;align-items:center;gap:8px;white-space:nowrap;font-size:13px;color:var(--gold);margin-bottom:10px}
 .teaching strong{background:var(--gold);color:#14120c;font-weight:700;border-radius:999px;padding:3px 12px}
 #number{margin-left:auto;font-variant-numeric:tabular-nums}
-#standard{font-size:13px;border-color:#e6b85c;background:transparent;padding-inline:9px}
-#explain{border:1px solid var(--gold);border-radius:999px;background:#172944;color:var(--gold);padding:0 16px;min-height:44px;margin-bottom:12px;font-size:15px;font-weight:700}
+#explain,#standard{font-size:13px;border-color:#e6b85c;background:transparent;padding-inline:9px}
 .simpleHint,.quiet .teaching strong{display:none}
 .quiet .simpleHint{display:inline}
 .quiet .teaching{background:var(--panel);border:0;border-radius:12px;padding:6px 10px}
@@ -106,6 +105,15 @@ html:has(.theater,dialog[open]){overflow:hidden}
 @media(max-width:359px){
   .teaching header{gap:4px;font-size:12px}
   .teaching strong,#standard{padding-inline:5px}
+}
+@media(max-width:429px){
+  header:has(#explain:not([hidden])){gap:4px;font-size:12px}
+  header:has(#explain:not([hidden])) :is(strong,button){padding-inline:5px;font-size:inherit}
+}
+@media(max-width:359px){
+  header:has(#explain:not([hidden])){margin-inline:-6px;gap:3px}
+  header:has(#explain:not([hidden])) :is(strong,button){padding-inline:3px}
+  header:has(#explain:not([hidden])) #number{font-size:11px}
 }
 #detail hr{height:1px;background:rgba(240,196,93,.35);border:0;margin:12px 0 5px}
 .vw{position:relative;min-height:44px;border:1px solid transparent;border-radius:10px;padding:7px 24px 7px 20px;line-height:1.5}

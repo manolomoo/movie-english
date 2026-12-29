@@ -204,7 +204,7 @@
         panel.classList.toggle("quiet", quiet);
         const explain = $("explain");
         explain.hidden = quiet || !s.explainAudio;
-        explain.textContent = explain.hidden ? "" : `🎧 語音講解 ${fmtTime(s.explainDuration)}`;
+        explain.textContent = explain.hidden ? "" : `🎧 ${fmtTime(s.explainDuration)}`;
         entries = vocabulary(s);
         $("lookup").hidden = true;
         $("number").textContent = `${s.id} / ${lessonData.sentences.length} · ${fmtTime(s.start)}`;

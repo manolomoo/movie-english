@@ -1,0 +1,677 @@
+{
+  "id": "jensen-fired",
+  "title": "黃仁勳被董事會開除",
+  "titleEn": "Jensen Huang Gets Fired",
+  "film": "蜘蛛人迷因改配 Spider-Man Parody",
+  "year": 2026,
+  "duration": "1:05",
+  "youtube": "https://www.youtube.com/watch?v=6Iw5njVMdwQ",
+  "youtubeId": "6Iw5njVMdwQ",
+  "youtubeShort": "https://youtu.be/6Iw5njVMdwQ",
+  "sourceTitle": "Leaked footage of Jensen Huang getting Fired",
+  "channel": "Dr Phoxotic",
+  "sentenceCount": 14,
+  "sentences": [
+    {
+      "id": 1,
+      "start": 2.86,
+      "end": 9.34,
+      "clipStart": 2.74,
+      "clipEnd": 9.5,
+      "en": "As of today, NVIDIA has surpassed AMD as the principal supplier to OpenAI and Anthropic.",
+      "zh": "截至今天，NVIDIA 已經超越 AMD，成為 OpenAI 和 Anthropic 的主要供應商。",
+      "movie": "__cursor/assets/jensen-fired/movie/01.mp3",
+      "tts": "__cursor/assets/jensen-fired/tts/01.mp3",
+      "grammar": "As of today＝「從今天起、截至今天」，用來說明某個狀態的時間點。surpass A as B＝超越 A，成為 B。",
+      "vocab": [
+        {
+          "w": "as of today",
+          "type": "片語",
+          "zh": "從今天起；截至今天",
+          "audio": "__cursor/assets/jensen-fired/tts/w-001.mp3"
+        },
+        {
+          "w": "surpass",
+          "type": "v.",
+          "zh": "超越、勝過",
+          "audio": "__cursor/assets/jensen-fired/tts/w-002.mp3"
+        },
+        {
+          "w": "principal supplier",
+          "type": "片語",
+          "zh": "主要供應商",
+          "audio": "__cursor/assets/jensen-fired/tts/w-003.mp3"
+        }
+      ],
+      "highlights": [
+        "As of today",
+        "surpassed",
+        "principal supplier"
+      ],
+      "cardId": 1,
+      "card": {
+        "id": 1,
+        "cues": [
+          1
+        ],
+        "highlights": [
+          "As of today",
+          "surpassed",
+          "principal supplier"
+        ],
+        "items": [
+          {
+            "phrase": "As of today",
+            "type": "時間片語",
+            "zh": "截至今天",
+            "audio": "__cursor/assets/jensen-fired/tts/w-001.mp3"
+          },
+          {
+            "phrase": "surpass",
+            "type": "動詞",
+            "zh": "超過、超越",
+            "audio": "__cursor/assets/jensen-fired/tts/w-002.mp3"
+          },
+          {
+            "phrase": "principal supplier",
+            "type": "名詞片語",
+            "zh": "主要供應商",
+            "audio": "__cursor/assets/jensen-fired/tts/w-003.mp3"
+          }
+        ],
+        "example": {
+          "en": "As of today, our online sales have surpassed our in-store sales.",
+          "zh": "截至今天，我們的網路銷售額已經超過門市銷售額了。"
+        },
+        "exampleTts": "__cursor/assets/jensen-fired/tts/ex-01.mp3"
+      },
+      "explainAudio": "__cursor/assets/jensen-fired/explain/card-01.mp3",
+      "explainDuration": 25
+    },
+    {
+      "id": 2,
+      "start": 9.66,
+      "end": 15.4,
+      "clipStart": 9.54,
+      "clipEnd": 15.56,
+      "en": "In short, ladies and gentlemen, costs are down, revenues are up, and our stock price has never been higher.",
+      "zh": "簡而言之，各位先生女士，成本下降、營收上升，我們的股價更是創下歷史新高。",
+      "movie": "__cursor/assets/jensen-fired/movie/02.mp3",
+      "tts": "__cursor/assets/jensen-fired/tts/02.mp3",
+      "grammar": "In short＝「簡單來說」，用來總結前面的內容。has never been higher＝「從來沒這麼高過」，用現在完成式否定來表達「創新高」。",
+      "vocab": [
+        {
+          "w": "in short",
+          "type": "片語",
+          "zh": "簡而言之",
+          "audio": "__cursor/assets/jensen-fired/tts/w-004.mp3"
+        },
+        {
+          "w": "revenue",
+          "type": "n.",
+          "zh": "營收、收入",
+          "audio": "__cursor/assets/jensen-fired/tts/w-005.mp3"
+        },
+        {
+          "w": "has never been higher",
+          "type": "句型",
+          "zh": "從沒這麼高過；創歷史新高",
+          "audio": "__cursor/assets/jensen-fired/tts/w-006.mp3"
+        }
+      ],
+      "highlights": [
+        "In short",
+        "has never been higher"
+      ],
+      "cardId": 2,
+      "card": {
+        "id": 2,
+        "cues": [
+          2
+        ],
+        "highlights": [
+          "In short",
+          "has never been higher"
+        ],
+        "items": [
+          {
+            "phrase": "In short",
+            "type": "片語",
+            "zh": "簡單來說",
+            "audio": "__cursor/assets/jensen-fired/tts/w-004.mp3"
+          },
+          {
+            "phrase": "has never been higher",
+            "type": "句型",
+            "zh": "從來沒這麼高過",
+            "audio": "__cursor/assets/jensen-fired/tts/w-006.mp3"
+          }
+        ],
+        "example": {
+          "en": "In short, demand for our products has never been higher.",
+          "zh": "簡單來說，市場對我們產品的需求從來沒這麼高過。"
+        },
+        "exampleTts": "__cursor/assets/jensen-fired/tts/ex-02.mp3"
+      },
+      "explainAudio": "__cursor/assets/jensen-fired/explain/card-02.mp3",
+      "explainDuration": 19
+    },
+    {
+      "id": 3,
+      "start": 15.64,
+      "end": 19.14,
+      "clipStart": 15.52,
+      "clipEnd": 19.3,
+      "en": "Wonderful news, Jensen, but unfortunately, you've been banging half the company.",
+      "zh": "真是好消息，仁勳，但遺憾的是，你把半間公司的人都睡遍了。",
+      "movie": "__cursor/assets/jensen-fired/movie/03.mp3",
+      "tts": "__cursor/assets/jensen-fired/tts/03.mp3",
+      "grammar": "先說好消息再接 but unfortunately，是委婉帶出壞消息的常見說法。half the company＝「公司一半的人」，half 後面可以直接接 the，不用 of。",
+      "vocab": [
+        {
+          "w": "unfortunately",
+          "type": "adv.",
+          "zh": "不幸的是、可惜的是",
+          "audio": "__cursor/assets/jensen-fired/tts/w-007.mp3"
+        },
+        {
+          "w": "half the company",
+          "type": "片語",
+          "zh": "公司一半的人",
+          "audio": "__cursor/assets/jensen-fired/tts/w-008.mp3"
+        }
+      ],
+      "highlights": [
+        "unfortunately",
+        "half the company"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 4,
+      "start": 19.96,
+      "end": 20.52,
+      "clipStart": 19.84,
+      "clipEnd": 20.68,
+      "en": "What?",
+      "zh": "什麼？",
+      "movie": "__cursor/assets/jensen-fired/movie/04.mp3",
+      "tts": "__cursor/assets/jensen-fired/tts/04.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 5,
+      "start": 20.78,
+      "end": 23.1,
+      "clipStart": 20.66,
+      "clipEnd": 23.26,
+      "en": "Yes, NVIDIA is restructuring in the wake of the affairs.",
+      "zh": "是的，針對這些醜聞，NVIDIA 正在進行重組。",
+      "movie": "__cursor/assets/jensen-fired/movie/05.mp3",
+      "tts": "__cursor/assets/jensen-fired/tts/05.mp3",
+      "grammar": "in the wake of＝「在…之後、因為…的影響」，通常接負面事件。is restructuring 用現在進行式，表示正在進行的改組。",
+      "vocab": [
+        {
+          "w": "restructure",
+          "type": "v.",
+          "zh": "改組、重整（公司）",
+          "audio": "__cursor/assets/jensen-fired/tts/w-009.mp3"
+        },
+        {
+          "w": "in the wake of",
+          "type": "片語",
+          "zh": "在…之後；由於…的餘波",
+          "audio": "__cursor/assets/jensen-fired/tts/w-010.mp3"
+        },
+        {
+          "w": "affair",
+          "type": "n.",
+          "zh": "婚外情、私情；事件",
+          "audio": "__cursor/assets/jensen-fired/tts/w-011.mp3"
+        }
+      ],
+      "highlights": [
+        "in the wake of",
+        "restructuring"
+      ],
+      "cardId": 3,
+      "card": {
+        "id": 3,
+        "cues": [
+          5
+        ],
+        "highlights": [
+          "restructuring",
+          "in the wake of"
+        ],
+        "items": [
+          {
+            "phrase": "restructuring",
+            "type": "動詞",
+            "zh": "改組、重整",
+            "audio": "__cursor/assets/jensen-fired/tts/w-023.mp3"
+          },
+          {
+            "phrase": "in the wake of",
+            "type": "介系詞片語",
+            "zh": "在某事發生後，受其影響",
+            "audio": "__cursor/assets/jensen-fired/tts/w-010.mp3"
+          }
+        ],
+        "example": {
+          "en": "We're restructuring the team in the wake of the merger.",
+          "zh": "公司合併後，我們正在調整團隊的分工。"
+        },
+        "exampleTts": "__cursor/assets/jensen-fired/tts/ex-03.mp3"
+      },
+      "explainAudio": "__cursor/assets/jensen-fired/explain/card-03.mp3",
+      "explainDuration": 18
+    },
+    {
+      "id": 6,
+      "start": 23.5,
+      "end": 26.16,
+      "clipStart": 23.38,
+      "clipEnd": 26.32,
+      "en": "The CIA made a tender offer we can't ignore.",
+      "zh": "CIA 提出了一項我們無法忽視的收購要約。",
+      "movie": "__cursor/assets/jensen-fired/movie/06.mp3",
+      "tts": "__cursor/assets/jensen-fired/tts/06.mp3",
+      "grammar": "we can't ignore 是省略 that 的關係子句，修飾 a tender offer。make an offer＝提出報價或提議。",
+      "vocab": [
+        {
+          "w": "tender offer",
+          "type": "n.",
+          "zh": "公開收購（要約）",
+          "audio": "__cursor/assets/jensen-fired/tts/w-012.mp3"
+        },
+        {
+          "w": "ignore",
+          "type": "v.",
+          "zh": "忽視、不理會",
+          "audio": "__cursor/assets/jensen-fired/tts/w-013.mp3"
+        }
+      ],
+      "highlights": [
+        "tender offer",
+        "can't ignore"
+      ],
+      "cardId": 4,
+      "card": {
+        "id": 4,
+        "cues": [
+          6
+        ],
+        "highlights": [
+          "tender offer",
+          "can't ignore"
+        ],
+        "items": [
+          {
+            "phrase": "tender offer",
+            "type": "名詞片語",
+            "zh": "公開收購要約",
+            "audio": "__cursor/assets/jensen-fired/tts/w-012.mp3"
+          },
+          {
+            "phrase": "can't ignore",
+            "type": "動詞片語",
+            "zh": "無法忽視",
+            "audio": "__cursor/assets/jensen-fired/tts/w-024.mp3"
+          }
+        ],
+        "example": {
+          "en": "They've made a tender offer our shareholders can't ignore.",
+          "zh": "他們提出的公開收購條件，讓我們的股東很難不心動。"
+        },
+        "exampleTts": "__cursor/assets/jensen-fired/tts/ex-04.mp3"
+      },
+      "explainAudio": "__cursor/assets/jensen-fired/explain/card-04.mp3",
+      "explainDuration": 20
+    },
+    {
+      "id": 7,
+      "start": 26.48,
+      "end": 27.66,
+      "clipStart": 26.36,
+      "clipEnd": 27.82,
+      "en": "Why wasn't I told?",
+      "zh": "為什麼沒人告訴我？",
+      "movie": "__cursor/assets/jensen-fired/movie/07.mp3",
+      "tts": "__cursor/assets/jensen-fired/tts/07.mp3",
+      "grammar": "Why wasn't I told? 是被動語態的否定疑問句，意思是「為什麼沒人告訴我？」，語氣帶著不滿。",
+      "vocab": [
+        {
+          "w": "be told",
+          "type": "片語",
+          "zh": "被告知",
+          "audio": "__cursor/assets/jensen-fired/tts/w-014.mp3"
+        }
+      ],
+      "highlights": [
+        "wasn't I told",
+        "Why wasn't I told?"
+      ],
+      "cardId": 5,
+      "card": {
+        "id": 5,
+        "cues": [
+          7
+        ],
+        "highlights": [
+          "Why wasn't I told?"
+        ],
+        "items": [
+          {
+            "phrase": "Why wasn't I told?",
+            "type": "問句",
+            "zh": "怎麼沒人告訴我？",
+            "audio": "__cursor/assets/jensen-fired/tts/w-025.mp3"
+          }
+        ],
+        "example": {
+          "en": "Why wasn't I told about the change in plans?",
+          "zh": "計畫改了，怎麼沒人跟我說？"
+        },
+        "exampleTts": "__cursor/assets/jensen-fired/tts/ex-05.mp3"
+      },
+      "explainAudio": "__cursor/assets/jensen-fired/explain/card-05.mp3",
+      "explainDuration": 11
+    },
+    {
+      "id": 8,
+      "start": 27.94,
+      "end": 30.74,
+      "clipStart": 27.82,
+      "clipEnd": 30.9,
+      "en": "The last thing we'd want is for it to leak to the Chinese.",
+      "zh": "我們最不希望的就是這件事洩漏給中國。",
+      "movie": "__cursor/assets/jensen-fired/movie/08.mp3",
+      "tts": "__cursor/assets/jensen-fired/tts/08.mp3",
+      "grammar": "The last thing we'd want is…＝「我們最不想要的就是…」。for it to leak 是 for + 受詞 + to V 的結構。",
+      "vocab": [
+        {
+          "w": "the last thing ... want",
+          "type": "句型",
+          "zh": "最不想要的事",
+          "audio": "__cursor/assets/jensen-fired/tts/w-015.mp3"
+        },
+        {
+          "w": "leak",
+          "type": "v.",
+          "zh": "（消息）走漏、外洩",
+          "audio": "__cursor/assets/jensen-fired/tts/w-016.mp3"
+        }
+      ],
+      "highlights": [
+        "The last thing we'd want",
+        "leak",
+        "The last thing we'd want is",
+        "leak to"
+      ],
+      "cardId": 6,
+      "card": {
+        "id": 6,
+        "cues": [
+          8
+        ],
+        "highlights": [
+          "The last thing we'd want is",
+          "leak to"
+        ],
+        "items": [
+          {
+            "phrase": "The last thing we'd want is",
+            "type": "句型",
+            "zh": "我們最不希望的就是…",
+            "audio": "__cursor/assets/jensen-fired/tts/w-026.mp3"
+          },
+          {
+            "phrase": "leak to",
+            "type": "動詞片語",
+            "zh": "外洩給…",
+            "audio": "__cursor/assets/jensen-fired/tts/w-027.mp3"
+          }
+        ],
+        "example": {
+          "en": "The last thing we'd want is for the news to leak to the press.",
+          "zh": "我們最不希望的，就是消息傳到媒體那邊去。"
+        },
+        "exampleTts": "__cursor/assets/jensen-fired/tts/ex-06.mp3"
+      },
+      "explainAudio": "__cursor/assets/jensen-fired/explain/card-06.mp3",
+      "explainDuration": 19
+    },
+    {
+      "id": 9,
+      "start": 31.12,
+      "end": 34.08,
+      "clipStart": 31,
+      "clipEnd": 34.24,
+      "en": "The board expects your resignation in 30 days.",
+      "zh": "董事會希望你在 30 天內提出辭呈。",
+      "movie": "__cursor/assets/jensen-fired/movie/09.mp3",
+      "tts": "__cursor/assets/jensen-fired/tts/09.mp3",
+      "grammar": "expect + 名詞＝「期待、要求某事」，在職場上常帶命令意味。in 30 days＝「30 天內」或「30 天後」。",
+      "vocab": [
+        {
+          "w": "board",
+          "type": "n.",
+          "zh": "董事會",
+          "audio": "__cursor/assets/jensen-fired/tts/w-017.mp3"
+        },
+        {
+          "w": "resignation",
+          "type": "n.",
+          "zh": "辭職、辭呈",
+          "audio": "__cursor/assets/jensen-fired/tts/w-018.mp3"
+        }
+      ],
+      "highlights": [
+        "expects your resignation",
+        "in 30 days"
+      ],
+      "cardId": 7,
+      "card": {
+        "id": 7,
+        "cues": [
+          9
+        ],
+        "highlights": [
+          "expects your resignation",
+          "in 30 days"
+        ],
+        "items": [
+          {
+            "phrase": "expects your resignation",
+            "type": "動詞片語",
+            "zh": "要求你辭職",
+            "audio": "__cursor/assets/jensen-fired/tts/w-028.mp3"
+          },
+          {
+            "phrase": "in 30 days",
+            "type": "時間片語",
+            "zh": "三十天後",
+            "audio": "__cursor/assets/jensen-fired/tts/w-029.mp3"
+          }
+        ],
+        "example": {
+          "en": "The board expects your resignation in 30 days, and mine in 60.",
+          "zh": "董事會要你三十天後辭職，我則是六十天後。"
+        },
+        "exampleTts": "__cursor/assets/jensen-fired/tts/ex-07.mp3"
+      },
+      "explainAudio": "__cursor/assets/jensen-fired/explain/card-07.mp3",
+      "explainDuration": 20
+    },
+    {
+      "id": 10,
+      "start": 34.38,
+      "end": 36.42,
+      "clipStart": 34.26,
+      "clipEnd": 36.58,
+      "en": "Oh, you can't do this to me.",
+      "zh": "噢，你們不能這樣對我。",
+      "movie": "__cursor/assets/jensen-fired/movie/10.mp3",
+      "tts": "__cursor/assets/jensen-fired/tts/10.mp3",
+      "grammar": "You can't do this to me＝「你們不能這樣對我」，表達震驚與抗議。do sth to sb＝對某人做某事，多半是不好的事。",
+      "vocab": [
+        {
+          "w": "do this to sb",
+          "type": "片語",
+          "zh": "這樣對待某人",
+          "audio": "__cursor/assets/jensen-fired/tts/w-019.mp3"
+        }
+      ],
+      "highlights": [
+        "can't do this to me",
+        "you can't do this to me"
+      ],
+      "cardId": 8,
+      "card": {
+        "id": 8,
+        "cues": [
+          10
+        ],
+        "highlights": [
+          "you can't do this to me"
+        ],
+        "items": [
+          {
+            "phrase": "you can't do this to me",
+            "type": "口語句型",
+            "zh": "你不能這樣對我",
+            "audio": "__cursor/assets/jensen-fired/tts/w-030.mp3"
+          }
+        ],
+        "example": {
+          "en": "You can't do this to me. We had a deal!",
+          "zh": "你不能這樣對我，我們明明說好了！"
+        },
+        "exampleTts": "__cursor/assets/jensen-fired/tts/ex-08.mp3"
+      },
+      "explainAudio": "__cursor/assets/jensen-fired/explain/card-08.mp3",
+      "explainDuration": 12
+    },
+    {
+      "id": 11,
+      "start": 39.08,
+      "end": 40.98,
+      "clipStart": 38.96,
+      "clipEnd": 41.14,
+      "en": "I started this company.",
+      "zh": "這間公司是我創立的。",
+      "movie": "__cursor/assets/jensen-fired/movie/11.mp3",
+      "tts": "__cursor/assets/jensen-fired/tts/11.mp3",
+      "grammar": "start a company＝「創立公司」，口語上比 found 更常用。這裡強調「這公司是我一手創立的」。",
+      "vocab": [
+        {
+          "w": "start a company",
+          "type": "片語",
+          "zh": "創立公司、創業",
+          "audio": "__cursor/assets/jensen-fired/tts/w-020.mp3"
+        }
+      ],
+      "highlights": [
+        "started this company"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 12,
+      "start": 42.5,
+      "end": 44.48,
+      "clipStart": 42.38,
+      "clipEnd": 44.64,
+      "en": "You know how much I sacrificed?",
+      "zh": "你知道我犧牲了多少嗎？",
+      "movie": "__cursor/assets/jensen-fired/movie/12.mp3",
+      "tts": "__cursor/assets/jensen-fired/tts/12.mp3",
+      "grammar": "You know how much I sacrificed? 是口語省略了 Do 的問句，how much 引導名詞子句，語氣是「你知道我犧牲了多少嗎？」。",
+      "vocab": [
+        {
+          "w": "sacrifice",
+          "type": "v.",
+          "zh": "犧牲",
+          "audio": "__cursor/assets/jensen-fired/tts/w-021.mp3"
+        },
+        {
+          "w": "You know how much...?",
+          "type": "口語",
+          "zh": "你知道我…了多少嗎？",
+          "audio": "__cursor/assets/jensen-fired/tts/w-022.mp3"
+        }
+      ],
+      "highlights": [
+        "how much I sacrificed",
+        "You know how much I sacrificed?"
+      ],
+      "cardId": 9,
+      "card": {
+        "id": 9,
+        "cues": [
+          12
+        ],
+        "highlights": [
+          "You know how much I sacrificed?"
+        ],
+        "items": [
+          {
+            "phrase": "You know how much I sacrificed?",
+            "type": "口語問句",
+            "zh": "你知道我犧牲了多少嗎？",
+            "audio": "__cursor/assets/jensen-fired/tts/w-031.mp3"
+          }
+        ],
+        "example": {
+          "en": "You know how much I sacrificed to keep this business going?",
+          "zh": "你知道為了讓這家公司撐下去，我犧牲了多少嗎？"
+        },
+        "exampleTts": "__cursor/assets/jensen-fired/tts/ex-09.mp3"
+      },
+      "explainAudio": "__cursor/assets/jensen-fired/explain/card-09.mp3",
+      "explainDuration": 14
+    },
+    {
+      "id": 13,
+      "start": 47.92,
+      "end": 49.26,
+      "clipStart": 47.8,
+      "clipEnd": 49.42,
+      "en": "You're out, Jensen.",
+      "zh": "你出局了，仁勳。",
+      "movie": "__cursor/assets/jensen-fired/movie/13.mp3",
+      "tts": "__cursor/assets/jensen-fired/tts/13.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 14,
+      "start": 59.06,
+      "end": 59.74,
+      "clipStart": 58.9,
+      "clipEnd": 59.95,
+      "en": "Am I?",
+      "zh": "是嗎？",
+      "movie": "__cursor/assets/jensen-fired/movie/14.mp3",
+      "tts": "__cursor/assets/jensen-fired/tts/14.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    }
+  ]
+}

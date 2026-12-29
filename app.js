@@ -4,7 +4,7 @@
 
   function fetchData(path) {
     const url = new URL(path, document.baseURI);
-    url.searchParams.set("v", "9");
+    url.searchParams.set("v", "10");
     return fetch(url.href, { cache: "no-cache" });
   }
 
@@ -94,29 +94,16 @@
       }
       box.innerHTML = data.lessons
         .map((lesson) => {
-          const total = lesson.sentences || 0;
-          return (
-            '<a class="card" href="lesson.html?id=' +
-            encodeURIComponent(lesson.id) +
-            '">' +
-            '<div class="poster">' +
-            (lesson.duration ? '<span>▶ ' + esc(lesson.duration) + '</span>' : "") +
-            '</div>' +
-            '<div class="wk">' +
-            esc(lesson.title) +
-            "</div>" +
-            '<div class="s">' +
-            esc(lesson.film || "") +
-            (lesson.year ? "（" + esc(lesson.year) + "）" : "") +
-            "</div>" +
-            '<div class="s">' +
-            esc(lesson.blurb || "") +
-            "</div>" +
-            '<div class="meta"><span class="pill">' +
-            total +
-            " 句</span></div>" +
-            '<div class="go">開始練習 →</div></a>'
-          );
+          const tagline = lesson.tagline?.trim();
+          const detail = tagline
+            ? `<span>${esc(tagline)}</span>`
+            : `<span>${esc(lesson.film || "")}</span>` +
+              (lesson.year ? `（${esc(lesson.year)}）` : "") +
+              (lesson.duration ? ` · ${esc(lesson.duration)}` : "");
+          return `<a class="lesson-row" href="lesson.html?id=${encodeURIComponent(lesson.id)}">
+            <strong>${esc(lesson.title)}</strong>
+            <span class="detail">${detail}</span>
+          </a>`;
         })
         .join("");
     } catch (err) {

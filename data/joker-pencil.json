@@ -106,7 +106,7 @@
         "exampleTts": "__cursor/assets/joker-pencil/tts/ex-01.mp3"
       },
       "explainAudio": "__cursor/assets/joker-pencil/explain/card-01.mp3",
-      "explainDuration": 15
+      "explainDuration": 14
     },
     {
       "id": 3,
@@ -243,7 +243,7 @@
         "exampleTts": "__cursor/assets/joker-pencil/tts/ex-02.mp3"
       },
       "explainAudio": "__cursor/assets/joker-pencil/explain/card-02.mp3",
-      "explainDuration": 19
+      "explainDuration": 17
     },
     {
       "id": 8,
@@ -306,7 +306,7 @@
         "exampleTts": "__cursor/assets/joker-pencil/tts/ex-02.mp3"
       },
       "explainAudio": "__cursor/assets/joker-pencil/explain/card-02.mp3",
-      "explainDuration": 19
+      "explainDuration": 17
     },
     {
       "id": 9,
@@ -415,7 +415,7 @@
         "exampleTts": "__cursor/assets/joker-pencil/tts/ex-03.mp3"
       },
       "explainAudio": "__cursor/assets/joker-pencil/explain/card-03.mp3",
-      "explainDuration": 20
+      "explainDuration": 17
     },
     {
       "id": 12,
@@ -484,7 +484,7 @@
         "exampleTts": "__cursor/assets/joker-pencil/tts/ex-03.mp3"
       },
       "explainAudio": "__cursor/assets/joker-pencil/explain/card-03.mp3",
-      "explainDuration": 20
+      "explainDuration": 17
     },
     {
       "id": 13,
@@ -687,7 +687,7 @@
         "exampleTts": "__cursor/assets/joker-pencil/tts/ex-04.mp3"
       },
       "explainAudio": "__cursor/assets/joker-pencil/explain/card-04.mp3",
-      "explainDuration": 10
+      "explainDuration": 9
     },
     {
       "id": 21,
@@ -787,7 +787,7 @@
         "exampleTts": "__cursor/assets/joker-pencil/tts/ex-05.mp3"
       },
       "explainAudio": "__cursor/assets/joker-pencil/explain/card-05.mp3",
-      "explainDuration": 14
+      "explainDuration": 13
     },
     {
       "id": 24,
@@ -905,7 +905,7 @@
         "exampleTts": "__cursor/assets/joker-pencil/tts/ex-06.mp3"
       },
       "explainAudio": "__cursor/assets/joker-pencil/explain/card-06.mp3",
-      "explainDuration": 20
+      "explainDuration": 17
     },
     {
       "id": 27,
@@ -971,7 +971,7 @@
         "exampleTts": "__cursor/assets/joker-pencil/tts/ex-06.mp3"
       },
       "explainAudio": "__cursor/assets/joker-pencil/explain/card-06.mp3",
-      "explainDuration": 20
+      "explainDuration": 17
     },
     {
       "id": 28,
@@ -1037,7 +1037,7 @@
         "exampleTts": "__cursor/assets/joker-pencil/tts/ex-06.mp3"
       },
       "explainAudio": "__cursor/assets/joker-pencil/explain/card-06.mp3",
-      "explainDuration": 20
+      "explainDuration": 17
     },
     {
       "id": 29,
@@ -1162,7 +1162,7 @@
         "exampleTts": "__cursor/assets/joker-pencil/tts/ex-07.mp3"
       },
       "explainAudio": "__cursor/assets/joker-pencil/explain/card-07.mp3",
-      "explainDuration": 21
+      "explainDuration": 17
     },
     {
       "id": 33,
@@ -1309,7 +1309,7 @@
         "exampleTts": "__cursor/assets/joker-pencil/tts/ex-08.mp3"
       },
       "explainAudio": "__cursor/assets/joker-pencil/explain/card-08.mp3",
-      "explainDuration": 17
+      "explainDuration": 15
     },
     {
       "id": 39,
@@ -1371,7 +1371,7 @@
         "exampleTts": "__cursor/assets/joker-pencil/tts/ex-08.mp3"
       },
       "explainAudio": "__cursor/assets/joker-pencil/explain/card-08.mp3",
-      "explainDuration": 17
+      "explainDuration": 15
     },
     {
       "id": 40,
@@ -1439,7 +1439,7 @@
         "exampleTts": "__cursor/assets/joker-pencil/tts/ex-08.mp3"
       },
       "explainAudio": "__cursor/assets/joker-pencil/explain/card-08.mp3",
-      "explainDuration": 17
+      "explainDuration": 15
     },
     {
       "id": 41,
@@ -1524,7 +1524,7 @@
         "exampleTts": "__cursor/assets/joker-pencil/tts/ex-09.mp3"
       },
       "explainAudio": "__cursor/assets/joker-pencil/explain/card-09.mp3",
-      "explainDuration": 13
+      "explainDuration": 11
     },
     {
       "id": 43,
@@ -1647,7 +1647,7 @@
         "exampleTts": "__cursor/assets/joker-pencil/tts/ex-10.mp3"
       },
       "explainAudio": "__cursor/assets/joker-pencil/explain/card-10.mp3",
-      "explainDuration": 20
+      "explainDuration": 18
     },
     {
       "id": 46,
@@ -1724,7 +1724,7 @@
         "exampleTts": "__cursor/assets/joker-pencil/tts/ex-10.mp3"
       },
       "explainAudio": "__cursor/assets/joker-pencil/explain/card-10.mp3",
-      "explainDuration": 20
+      "explainDuration": 18
     },
     {
       "id": 47,

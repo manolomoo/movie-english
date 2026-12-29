@@ -9,52 +9,72 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<div class="w">
-  <div class="top">
-    <a class="nav" href="index.html">← 電影英文首頁</a>
-    <h1 class="lesson-h" id="title">載入中…</h1>
-    <p class="lesson-sub" id="sub"></p>
-    <div class="links"><a class="yt" hidden id="yt" href="#" target="_blank" rel="noopener">▶ 在 YouTube 看原片段</a>
-      <a id="explained" hidden target="_blank" rel="noopener">🎓 中英講解版</a></div>
-  </div>
-  <div class="bar" id="bar" hidden>
-    <div id="video" hidden>
-      <div id="screen">
-        <div class="frame">
-          <div id="player"></div>
-          <div class="captions"><div id="captionEn"></div><div id="captionZh"></div></div>
+<body class="lesson">
+<main>
+  <header class="top">
+    <a href="index.html" aria-label="返回首頁">←</a>
+    <h1 id="title">載入中…</h1>
+    <button id="infoBtn" aria-label="課程資訊">⋯</button>
+  </header>
+  <section id="bar" hidden>
+    <div id="screen">
+      <div class="frame">
+        <div id="player"></div>
+        <div class="captions">
+          <div role="button" tabindex="0" id="captionEn"></div>
+          <div role="button" tabindex="0" id="captionZh"></div>
         </div>
-        <button id="exitTheater">✕ 離開劇院模式</button>
       </div>
-      <div class="tools">
-        <button id="collapse" aria-controls="screen">收合影片</button>
-        <button id="repeat" aria-pressed="false">影片單句循環</button>
-        <button id="pauseEnd" aria-pressed="false">句尾暫停</button>
-        <button id="subtitles">字幕：英中</button>
-        <button id="theater">劇院模式</button>
+      <button id="exitTheater">✕ 離開</button>
+      <div id="lookup" hidden>
+        <strong id="word"></strong><span id="meaning"></span>
+        <button id="replay" aria-label="重播單字">🔊</button>
+        <button id="dismiss" aria-label="關閉快查">✕</button>
       </div>
+      <dialog id="notes" aria-label="當前句筆記">
+        <div class="sheetHead">文法筆記<button id="halt">■ 停止</button><button aria-label="關閉">✕</button></div>
+        <div id="detail"></div>
+      </dialog>
     </div>
-    <div class="row">
-      <button type="button" class="b" id="zhBtn">隱藏中文</button>
-      <button type="button" class="b" id="enBtn">隱藏英文</button>
+    <div class="prog"><i id="progBar"></i></div>
+    <div class="tools">
+      <button id="prev" aria-label="上一句">‹</button>
+      <button id="next" aria-label="下一句">›</button>
+      <button id="repeat" aria-pressed="false">⟲ 單循</button>
+      <button id="pauseEnd" aria-pressed="false">⏸ 句停</button>
+      <button id="subtitles"></button>
+      <button id="rate"></button>
+      <button id="theater" aria-label="劇院模式">⛶</button>
     </div>
-    <div class="seg" id="rate">
-      <button type="button" data-rate="0.75">0.75x</button>
-      <button type="button" class="on" data-rate="1">1x</button>
+    <div class="seg">
+      <button id="watch">▶ 看片</button>
+      <button id="practice">☰ 逐句練習 <small id="progText"></small></button>
     </div>
-    <div class="prog-t"><span id="progText">已練 0 / 0</span><span id="nowText"></span></div>
-    <div class="prog" aria-hidden="true"><i id="progBar"></i></div>
+  </section>
+  <div id="shortcuts" hidden>
+    <div id="quick">
+      <span id="number"></span>
+      <button id="noteBtn">📝 文法筆記</button>
+      <button id="original">▶ 原音</button>
+      <button id="standard">🗣 標準</button>
+    </div>
+    <div id="options">
+      <button id="zhBtn"></button><button id="enBtn"></button>
+      <button id="collapse" aria-controls="screen"></button>
+    </div>
+    <button id="stopBtn">■ 停止</button>
+    <button id="nextBtn">下一句未練</button>
   </div>
-  <div id="list"><p class="empty">載入句子中…</p></div>
+  <span id="nowText" role="status"></span>
+  <div id="list" hidden></div>
   <p class="err" id="err" hidden></p>
-</div>
-<div class="dock">
-  <div class="in">
-    <button type="button" class="b" id="stopBtn">⏹ 停止</button>
-    <button type="button" class="b p" id="nextBtn">下一句未練</button>
-  </div>
-</div>
+</main>
+<dialog id="info" aria-label="課程資訊">
+  <div class="sheetHead">課程資訊<button aria-label="關閉">✕</button></div>
+  <p id="sub"></p>
+  <a hidden id="yt" target="_blank" rel="noopener">▶ 在 YouTube 看原片段</a>
+  <a id="explained" hidden target="_blank" rel="noopener">🎓 中英講解版</a>
+</dialog>
 <div class="toast" role="status" id="toast"></div>
 <script src="app.js"></script>
 <script>MovieEnglish.lesson()</script>

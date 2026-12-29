@@ -1,7 +1,15 @@
 /* 電影英文：首頁課程列表＋逐句練習。課程資料在 data/lessons.json 與各課 JSON。 */
 (function () {
-  const STORE = "movieEnglish.v1";
-  const PREF = "movieEnglish.pref.v1";
+  const STORE = "movie-english:practiced";
+  const PREF = "movie-english:prefs";
+
+  function progress() {
+    const saved = load(STORE, null);
+    if (saved) return saved;
+    const legacy = load("movieEnglish.v1", {});
+    save(STORE, legacy);
+    return legacy;
+  }
 
   const esc = (s) =>
     String(s)
@@ -24,11 +32,11 @@
   }
 
   function practicedMap(lessonId) {
-    const all = load(STORE, {});
+    const all = progress();
     return all[lessonId] || {};
   }
   function setPracticed(lessonId, sid, on) {
-    const all = load(STORE, {});
+    const all = progress();
     const map = all[lessonId] || {};
     if (on) map[sid] = 1;
     else delete map[sid];
@@ -82,15 +90,15 @@
           from = at + 1;
           continue;
         }
-        if (!ranges.some((r) => at < r[1] && end > r[0])) ranges.push([at, end]);
+        if (!ranges.some((r) => at < r[1] && end > r[0])) ranges.push([at, end, h]);
         from = Math.max(end, at + 1);
       }
     });
     ranges.sort((a, b) => a[0] - b[0]);
     let out = "";
     let cur = 0;
-    ranges.forEach(([a, b]) => {
-      out += esc(en.slice(cur, a)) + '<mark class="kw">' + esc(en.slice(a, b)) + "</mark>";
+    ranges.forEach(([a, b, word]) => {
+      out += esc(en.slice(cur, a)) + `<span class="kw" data-word="${esc(word)}">${esc(en.slice(a, b))}</span>`;
       cur = b;
     });
     return out + esc(en.slice(cur));
@@ -168,17 +176,84 @@
     const subtitleKey = "movie-english:subtitleMode";
     const languages = ["英中", "英", "中", "關"];
     let language = load(subtitleKey, "英中");
-    let captionTimer;
+    let selected, inGap = false;
+    const english = s => highlight(s.en, [...(s.highlights || []), ...(s.vocab || []).map(v => v.w)]);
+
+    function select(s) {
+      if (!s) return;
+      if (selected === s && !inGap) return;
+      inGap = false;
+      selected = s;
+      $("lookup").hidden = true;
+      $("number").textContent = `第 ${s.id} / ${lessonData.sentences.length} 句`;
+      $("prev").disabled = s === lessonData.sentences[0];
+      $("next").disabled = s === lessonData.sentences.at(-1);
+      captions();
+    }
 
     function captions() {
-      if (!ready) return;
-      const t = videoCall("getCurrentTime");
-      if (failed) return;
-      const line = lessonData.sentences.find(s => t >= s.start && t < s.end);
-      const en = !pref.hideEn && language.includes("英") ? line?.en || "" : "";
-      const zh = !pref.hideZh && language.includes("中") ? line?.zh || "" : "";
-      if ($("captionEn").textContent !== en) $("captionEn").textContent = en;
-      if ($("captionZh").textContent !== zh) $("captionZh").textContent = zh;
+      document.querySelector(".captions").hidden = inGap;
+      $("captionEn").innerHTML = language.includes("英") ? english(selected) : "";
+      $("captionZh").textContent = language.includes("中") ? selected.zh : "";
+    }
+
+    function showNotes() {
+      stop();
+      $("lookup").hidden = true;
+      $("detail").innerHTML = sentenceHTML(selected, true);
+      refreshProgress();
+      $("notes").showModal();
+      $("notes").scrollTop = 0;
+    }
+
+    function setView(view) {
+      const practice = view === "practice";
+      $("list").hidden = $("options").hidden = !practice;
+      $("quick").hidden = practice;
+      $("watch").setAttribute("aria-pressed", !practice);
+      $("practice").setAttribute("aria-pressed", practice);
+      $("shortcuts").hidden = false;
+      expand(true);
+      try { localStorage.setItem("movie-english:mode", view); } catch {}
+    }
+
+    function setupControls() {
+      $("infoBtn").onclick = () => $("info").showModal();
+      for (const dialog of [$("info"), $("notes")]) {
+        dialog.querySelector(".sheetHead button:last-child").onclick = () => dialog.close();
+        dialog.onclick = e => { if (e.target === dialog) dialog.close(); };
+      }
+      $("notes").onclose = () => {
+        if (loopOn) stopAudio();
+        $("detail").replaceChildren();
+      };
+      $("halt").onclick = stop;
+      $("noteBtn").onclick = showNotes;
+      $("original").onclick = () => { stop(); playSrc(selected.movie, selected.id, "原音"); };
+      $("standard").onclick = () => { stop(); playSrc(selected.tts, selected.id, "Andrew 標準發音"); };
+      $("prev").onclick = () => seek(lessonData.sentences[lessonData.sentences.indexOf(selected)-1]);
+      $("next").onclick = () => seek(lessonData.sentences[lessonData.sentences.indexOf(selected)+1]);
+      $("dismiss").onclick = () => $("lookup").hidden = true;
+      document.querySelector(".captions").onclick = e => {
+        const word = e.target.closest(".kw")?.dataset.word;
+        const entry = selected.vocab?.find(v => v.w.toLowerCase() === word?.toLowerCase());
+        if (!entry) return showNotes();
+        e.stopPropagation();
+        $("word").textContent = entry.w;
+        $("meaning").textContent = [entry.type, entry.zh].filter(Boolean).join(" ");
+        $("lookup").hidden = false;
+        $("replay").disabled = !entry.audio;
+        $("replay").onclick = () => {
+          stop();
+          playSrc(entry.audio, selected.id, "單字", {inline:true});
+        };
+        if (entry.audio) $("replay").click();
+      };
+      $("watch").onclick = () => setView("watch");
+      $("practice").onclick = () => setView("practice");
+      let view;
+      try { view = localStorage.getItem("movie-english:mode"); } catch {}
+      setView(view === "practice" ? view : "watch");
     }
 
     const screen = $("screen");
@@ -188,14 +263,13 @@
       screen.classList.remove("theater");
       if (fullscreen() === screen) (document.exitFullscreen || document.webkitExitFullscreen)?.call(document);
       $("theater").focus({preventScroll:true});
-      measure();
     }
 
     function setupView() {
-      $("subtitles").textContent = "字幕：" + language;
+      $("subtitles").textContent = "CC " + language;
       $("subtitles").onclick = () => {
         language = languages[(languages.indexOf(language) + 1) % languages.length];
-        $("subtitles").textContent = "字幕：" + language;
+        $("subtitles").textContent = "CC " + language;
         save(subtitleKey, language);
         captions();
       };
@@ -209,38 +283,23 @@
       };
       $("exitTheater").onclick = exitTheater;
       document.addEventListener("keydown", e => {
-        if (e.key === "Escape") exitTheater();
+        if (e.key === "Escape" && !$("notes").open) exitTheater();
       });
       for (const event of ["fullscreenchange", "webkitfullscreenchange"]) {
         document.addEventListener(event, () => {
           if (fullscreen() !== screen) exitTheater();
         });
       }
-      function resizePlayer() {
-        if (screen.classList.contains("theater")) return;
-        const bar = $("bar");
-        const threshold = bar.classList.contains("mini") ? 60 : document.querySelector(".top").offsetHeight;
-        const mini = scrollY > threshold;
-        if (bar.classList.contains("mini") !== mini) {
-          bar.classList.toggle("mini", mini);
-          measure();
-        }
-      }
-      window.addEventListener("scroll", resizePlayer, {passive:true});
-      resizePlayer();
     }
 
     function applyPref() {
-      captions();
-      document.body.classList.toggle("listen", !!pref.hideEn);
+      $("list").classList.toggle("listen", !!pref.hideEn);
       $("zhBtn").textContent = pref.hideZh ? "顯示中文" : "隱藏中文";
       $("zhBtn").classList.toggle("on", !!pref.hideZh);
       $("enBtn").textContent = pref.hideEn ? "顯示英文" : "隱藏英文";
       $("enBtn").classList.toggle("on", !!pref.hideEn);
-      document.querySelectorAll(".zh").forEach((el) => el.classList.toggle("hide", !!pref.hideZh));
-      $("rate").querySelectorAll("button").forEach((b) => {
-        b.classList.toggle("on", Number(b.dataset.rate) === Number(pref.rate));
-      });
+      $("list").classList.toggle("hideZh", !!pref.hideZh);
+      $("rate").textContent = pref.rate + "×";
       audio.playbackRate = Number(pref.rate) || 1;
       videoCall("setPlaybackRate", audio.playbackRate);
     }
@@ -249,13 +308,13 @@
       if (!lessonData) return;
       const total = lessonData.sentences.length;
       const done = practicedCount(lessonData.id, total);
-      $("progText").textContent = "已練 " + done + " / " + total;
+      $("progText").textContent = done + "/" + total;
       $("progBar").style.width = total ? (done / total) * 100 + "%" : "0%";
-      lessonData.sentences.forEach((s) => {
-        const card = document.getElementById("s" + s.id);
-        const btn = card && card.querySelector(".mark");
-        const on = !!practicedMap(lessonData.id)[s.id];
-        if (card) card.classList.toggle("done", on);
+      const map = practicedMap(lessonData.id);
+      document.querySelectorAll(".sent").forEach(card => {
+        const btn = card.querySelector(".mark");
+        const on = !!map[card.dataset.id];
+        card.classList.toggle("done", on);
         if (btn) {
           btn.classList.toggle("on", on);
           btn.textContent = on ? "✓ 已練過" : "標為已練";
@@ -286,7 +345,6 @@
       videoCall("pauseVideo");
     }
 
-    let embeddingDisabled = false;
     function fallback(code) {
       if (failed) return;
       failed = true;
@@ -294,49 +352,38 @@
       clearInterval(timer);
       if (current) clearHighlight();
       current = pending = null;
-      clearInterval(captionTimer);
-      exitTheater();
-      $("theater").hidden = $("subtitles").hidden = true;
-      screen.classList.add("failed");
+      inGap = false;
+      captions();
+      const panel = document.createElement("div");
+      panel.className = "failed";
       const link = $("yt").cloneNode(true);
       link.removeAttribute("id");
-      embeddingDisabled = code === 101 || code === 150;
+      const embeddingDisabled = code === 101 || code === 150;
       const msg = document.createElement("span");
       msg.className = "failmsg";
       msg.textContent = embeddingDisabled
-        ? "這支影片不允許嵌入播放，請在 YouTube 開啟。"
+        ? "影片不允許嵌入播放。"
         : "無法載入影片，仍可練習原音。";
-      screen.replaceChildren(msg, link);
-      $("repeat").hidden = $("pauseEnd").hidden = true;
-      measure();
-    }
-
-    function measure() {
-      const bar = $("bar");
-      const height = getComputedStyle(bar).position === "sticky" ? bar.offsetHeight : 0;
-      $("list").style.setProperty("--offset", height + 10 + "px");
+      link.textContent = "▶ 前往 YouTube";
+      panel.append(msg, link);
+      $("player")?.replaceWith(panel);
+      $("repeat").disabled = $("pauseEnd").disabled = true;
     }
 
     function expand(open) {
       $("screen").hidden = !open;
       $("collapse").textContent = open ? "收合影片" : "展開影片";
       $("collapse").setAttribute("aria-expanded", open);
-      pref.collapsed = !open;
-      measure();
-      savePrefs(pref);
     }
 
     const startTime = s => s.clipStart ?? s.start;
     function seek(s) {
-      expand(true);
-      if (failed) {
-        $("screen").scrollIntoView({block:"nearest"});
-        toast(embeddingDisabled
-          ? "影片無法嵌入，請點上方連結到 YouTube 觀看"
-          : "影片無法載入，請點上方連結到 YouTube 觀看");
-        return;
-      }
+      if (!s) return;
       stopAudio();
+      select(s);
+      expand(true);
+      screen.scrollIntoView({block:"nearest"});
+      if (failed) return;
       if (!ready) {
         pending = s;
         toast("影片載入中…");
@@ -364,6 +411,11 @@
       }
       const s = lessonData.sentences.find(x => t >= x.start && t < x.end)
         || lessonData.sentences.find(x => t >= startTime(x) && t < x.end);
+      if (s) select(s);
+      if (!s && !inGap) {
+        inGap = true;
+        captions();
+      }
       if (s === current) return;
       current = s;
       if (s) markPlaying(s.id, "影片 · 第 " + s.id + " 句");
@@ -401,12 +453,13 @@
         $("yt").hidden = false;
         $("yt").href = youtube || "https://youtu.be/" + videoId;
       }
-      if (!videoId) return;
       document.body.classList.add("has-video");
-      $("video").hidden = false;
       setupView();
-      expand(!pref.collapsed);
-      $("collapse").onclick = () => expand(pref.collapsed);
+      $("collapse").onclick = () => {
+        expand(screen.hidden);
+        window.scrollTo(0, 0);
+      };
+      if (!videoId) return fallback();
       for (const id of ["repeat","pauseEnd"]) {
         $(id).onclick = () => {
           const enable = $(id).getAttribute("aria-pressed") !== "true";
@@ -426,9 +479,9 @@
                 if (failed) return;
                 clearTimeout(timeout);
                 ready = true;
-                captionTimer = setInterval(captions, 150);
+
                 videoCall("setPlaybackRate", Number(pref.rate));
-                if (pending) seek(pending);
+                if (pending) { const target = pending; pending = null; seek(target); }
               },
               onStateChange:stateChanged,
               onError:event => fallback(event.data),
@@ -473,12 +526,13 @@
       const card = document.getElementById("s" + sid);
       if (card) {
         card.classList.add("hl");
-        if (!screen.classList.contains("theater") && Date.now() > manualUntil) card.scrollIntoView({ block: "start", behavior: "smooth" });
+        if (mode?.type === "all" && !$("list").hidden && !screen.classList.contains("theater") && Date.now() > manualUntil) card.scrollIntoView({ block: "start", behavior: "smooth" });
       }
       $("nowText").textContent = label || "";
     }
 
     function playSrc(src, sid, label, opts) {
+      if (!opts?.inline) select(lessonData.sentences.find(s => s.id === sid));
       const token = playToken;
       loopOn = !!(opts && opts.loop);
       audio.onended = null;
@@ -506,7 +560,7 @@
           }
           if (loopOn) return;
           finishPlay = null;
-          if (opts?.inline) $("nowText").textContent = "";
+          if (!mode) clearHighlight();
           resolve(true);
         };
       });
@@ -539,8 +593,7 @@
       return src ? ' role="button" tabindex="0" data-src="' + esc(src) + '"' : "";
     }
 
-    function sentenceHTML(s) {
-      const phrases = (s.highlights || []).concat((s.vocab || []).map((v) => v.w));
+    function sentenceHTML(s, sheet = false) {
       const vocab = (s.vocab || [])
         .map(
           (v) =>
@@ -554,7 +607,7 @@
         )
         .join("");
       let card = "";
-      if (s.card) {
+      if (s.card && (sheet || !s.card.cues?.length || s.card.cues[0] === s.id)) {
         const items = (s.card.items || [])
           .map(
             (it) =>
@@ -586,8 +639,8 @@
           '<button type="button" class="b" data-a="ex">🔊 例句標準發音</button></div>';
       }
       return (
-        '<article class="sent" id="s' +
-        s.id +
+        '<article class="sent" id="' +
+        (sheet ? "activeNote" : "s" + s.id) +
         '" data-id="' +
         s.id +
         '">' +
@@ -601,7 +654,7 @@
         "</span></div>" +
         '<div class="listen-ph">先聽原音，再決定要不要看英文。</div>' +
         '<div class="en">' +
-        highlight(s.en, phrases) +
+        english(s) +
         "</div>" +
         '<div class="zh">' +
         esc(s.zh) +
@@ -610,14 +663,14 @@
         (videoId ? '<button class="b" data-a="video">▶ 影片</button>' : "") +
         '<button type="button" class="b p" data-a="movie">▶ 原音</button>' +
         '<button type="button" class="b" data-a="loop">🔁 循環</button>' +
-        '<button type="button" class="b" data-a="tts">🔊 標準發音</button>' +
+        '<button type="button" class="b" data-a="tts">Andrew 標準發音</button>' +
         '<button type="button" class="b" data-a="all">▶ 從這句連播</button>' +
         "</div>" +
         '<div class="note"><h3>文法／句型</h3>' +
         grammar(s.grammar) +
         "<h3>單字</h3>" +
         vocab +
-        card +
+        (card || (s.card ? '<button class="more" data-a="notes">查看重點講解</button>' : "")) +
         '<button type="button" class="mark" data-a="mark">標為已練</button></div></article>'
       );
     }
@@ -626,13 +679,13 @@
       for (const event of ["wheel", "touchmove", "keydown"]) {
         window.addEventListener(event, () => manualUntil = Date.now() + 3500, {passive:true});
       }
-      $("list").addEventListener("keydown", ev => {
-        if (ev.target.matches(".seek,[data-src]") && ["Enter"," "].includes(ev.key)) {
+      document.addEventListener("keydown", ev => {
+        if (ev.target.matches(".seek,[data-src],.captions div") && ["Enter"," "].includes(ev.key)) {
           ev.preventDefault();
           ev.target.click();
         }
       });
-      $("list").addEventListener("click", (ev) => {
+      document.addEventListener("click", (ev) => {
         const btn = ev.target.closest("button,.seek,[data-src]");
         if (!btn) return;
         const card = btn.closest(".sent");
@@ -641,10 +694,11 @@
         const s = lessonData.sentences.find((x) => x.id === sid);
         if (!s) return;
         const act = btn.dataset.a;
-        if (btn.dataset.src) {
+        if (act === "notes") { select(s); showNotes(); }
+        else if (btn.dataset.src) {
           stop();
           playSrc(btn.dataset.src, sid, btn.matches(".ex") ? "例句" : "單字", {inline:true});
-        } else if (act === "video" || btn.matches(".seek")) seek(s);
+        } else if (act === "video" || btn.matches(".seek")) { if ($("notes").open) $("notes").close(); seek(s); }
         else if (act === "movie") {
           stop();
           playSrc(s.movie, s.id, "原音");
@@ -682,19 +736,21 @@
         savePrefs(pref);
         applyPref();
       };
-      $("rate").onclick = (ev) => {
-        const b = ev.target.closest("button");
-        if (!b) return;
-        pref.rate = Number(b.dataset.rate);
+      $("rate").onclick = () => {
+        pref.rate = pref.rate === 1 ? 0.75 : 1;
         savePrefs(pref);
         applyPref();
       };
       $("stopBtn").onclick = stop;
       $("nextBtn").onclick = () => {
         const map = practicedMap(lessonData.id);
-        const next = lessonData.sentences.find((s) => !map[s.id]) || lessonData.sentences[0];
-        const el = document.getElementById("s" + next.id);
-        if (el) el.scrollIntoView({ block: "start", behavior: "smooth" });
+        const lines = lessonData.sentences;
+        const i = lines.indexOf(selected) + 1;
+        const next = lines.slice(i).concat(lines.slice(0, i)).find(s => !map[s.id]);
+        if (!next) return toast("全部句子都練過了");
+        stop();
+        select(next);
+        if (!$("list").hidden) $("s" + next.id).scrollIntoView({block:"start"});
       };
     }
 
@@ -711,19 +767,17 @@
         $("title").textContent = lessonData.title;
         $("sub").textContent =
           (lessonData.film || "") +
-          (lessonData.year ? "（" + lessonData.year + "）" : "") +
+          (lessonData.year ? " (" + lessonData.year + ")" : "") +
           " · " +
           (lessonData.duration || "") +
           " · " +
           lessonData.sentences.length +
           " 句";
+        select(lessonData.sentences[0]);
+        setupControls();
         setupVideo();
-        window.addEventListener("resize", measure);
-        window.addEventListener("orientationchange", measure);
-        if (window.ResizeObserver) new ResizeObserver(measure).observe($("bar"));
         $("bar").hidden = false;
-        $("list").innerHTML = lessonData.sentences.map(sentenceHTML).join("");
-        measure();
+        $("list").innerHTML = lessonData.sentences.map(s => sentenceHTML(s)).join("");
         bind();
         applyPref();
         refreshProgress();

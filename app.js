@@ -389,6 +389,12 @@
       videoCall("playVideo");
     }
 
+    function stopAtLast(last) {
+      pauseVideo();
+      select(last);
+      videoCall("seekTo", startTime(last), true);
+    }
+
     function sync() {
       const t = videoCall("getCurrentTime");
       if (!Number.isFinite(t)) return;
@@ -401,6 +407,13 @@
           pauseVideo();
           return;
         }
+      }
+      const last = lessonData.sentences.at(-1);
+      if (last && t >= last.end) {
+        if (t >= last.end + .4) return stopAtLast(last);
+        select(last);
+        current = last;
+        return;
       }
       const s = lessonData.sentences.find(x => t >= x.start && t < x.end)
         || lessonData.sentences.find(x => t >= startTime(x) && t < x.end);
@@ -421,7 +434,11 @@
         videoCall("setPlaybackRate", Number(pref.rate));
         timer = setInterval(sync, 120);
         sync();
-      } else if (data === 0 || data === 2) {
+      } else if (data === 0) {
+        const last = lessonData.sentences.at(-1);
+        if (last) stopAtLast(last);
+        else current = null;
+      } else if (data === 2) {
         current = null;
       }
     }
@@ -458,7 +475,10 @@
         try {
           player = new YT.Player("player", {
             videoId, width:"100%", height:"100%",
-            playerVars:{cc_load_policy:0, playsinline:1, origin:location.origin},
+            playerVars:{
+              rel:0, modestbranding:1, cc_load_policy:0, iv_load_policy:3,
+              playsinline:1, origin:location.origin
+            },
             events:{
               onReady() {
                 if (failed) return;

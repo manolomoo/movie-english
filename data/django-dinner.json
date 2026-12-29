@@ -1,0 +1,1619 @@
+{
+  "id": "django-dinner",
+  "title": "姜戈的餐桌談判",
+  "titleEn": "Calvin Candie's Dinner Negotiation",
+  "film": "決殺令 Django Unchained",
+  "year": 2012,
+  "duration": "3:33",
+  "youtube": "https://www.youtube.com/watch?v=Ifh6xJQyufc",
+  "youtubeId": "Ifh6xJQyufc",
+  "youtubeShort": "https://youtu.be/Ifh6xJQyufc",
+  "sourceTitle": "Django Unchained - The Best Scene",
+  "channel": "megaslaytanic13",
+  "sentenceCount": 46,
+  "sentences": [
+    {
+      "id": 1,
+      "start": 5.14,
+      "end": 7.2,
+      "clipStart": 5.02,
+      "clipEnd": 7.36,
+      "en": "Now lay your palms flat on that tabletop!",
+      "zh": "現在把手掌平放在桌上！",
+      "movie": "__cursor/assets/django-dinner/movie/01.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/01.mp3",
+      "grammar": "Now 放在祈使句開頭，有「現在、立刻」的催促語氣。lay + 受詞 + flat＝把某物平放。",
+      "vocab": [
+        {
+          "w": "palm",
+          "type": "n.",
+          "zh": "手掌",
+          "audio": "__cursor/assets/django-dinner/tts/w-015.mp3"
+        },
+        {
+          "w": "lay ... flat",
+          "type": "片語",
+          "zh": "把…平放",
+          "audio": "__cursor/assets/django-dinner/tts/w-016.mp3"
+        },
+        {
+          "w": "tabletop",
+          "type": "n.",
+          "zh": "桌面",
+          "audio": "__cursor/assets/django-dinner/tts/w-017.mp3"
+        }
+      ],
+      "highlights": [
+        "lay your palms flat"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 2,
+      "start": 7.58,
+      "end": 10.56,
+      "clipStart": 7.46,
+      "clipEnd": 10.72,
+      "en": "If you lift those palms off that turtle-shell tabletop,",
+      "zh": "你們的手只要敢離開這張龜殼桌面，",
+      "movie": "__cursor/assets/django-dinner/movie/02.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/02.mp3",
+      "grammar": "If + 現在式是條件句的前半，後半接結果。lift A off B＝把 A 從 B 上抬起來。",
+      "vocab": [
+        {
+          "w": "lift ... off",
+          "type": "片語動詞",
+          "zh": "把…從…抬起、拿開",
+          "audio": "__cursor/assets/django-dinner/tts/w-018.mp3"
+        },
+        {
+          "w": "turtle-shell",
+          "type": "adj.",
+          "zh": "龜殼（材質）的",
+          "audio": "__cursor/assets/django-dinner/tts/w-019.mp3"
+        }
+      ],
+      "highlights": [
+        "lift those palms off"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 3,
+      "start": 10.8,
+      "end": 13.2,
+      "clipStart": 10.68,
+      "clipEnd": 13.36,
+      "en": "Mr. Pooch is gonna let loose with both barrels of that sawed-off!",
+      "zh": "普奇先生就會把那把短管霰彈槍的兩發子彈全轟出去！",
+      "movie": "__cursor/assets/django-dinner/movie/03.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/03.mp3",
+      "grammar": "is gonna＝is going to，口語表示「就要…」。let loose with 是「猛然發射、全力釋放」，常用在開火或發飆。",
+      "vocab": [
+        {
+          "w": "let loose (with)",
+          "type": "片語",
+          "zh": "猛然發出、開火",
+          "audio": "__cursor/assets/django-dinner/tts/w-020.mp3"
+        },
+        {
+          "w": "both barrels",
+          "type": "片語",
+          "zh": "兩管齊發；引申為火力全開",
+          "audio": "__cursor/assets/django-dinner/tts/w-021.mp3"
+        },
+        {
+          "w": "sawed-off",
+          "type": "n.",
+          "zh": "短管霰彈槍",
+          "audio": "__cursor/assets/django-dinner/tts/w-022.mp3"
+        }
+      ],
+      "highlights": [
+        "let loose with both barrels"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 4,
+      "start": 15.06,
+      "end": 18.2,
+      "clipStart": 14.94,
+      "clipEnd": 18.36,
+      "en": "There have been a lot of lies said around this dinner table here tonight,",
+      "zh": "今晚這張餐桌上已經講了一大堆謊話，",
+      "movie": "__cursor/assets/django-dinner/movie/04.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/04.mp3",
+      "grammar": "There have been + 名詞＝「到目前為止已經有…」，現在完成式強調一直累積到現在。",
+      "vocab": [
+        {
+          "w": "a lot of",
+          "type": "片語",
+          "zh": "很多",
+          "audio": "__cursor/assets/django-dinner/tts/w-023.mp3"
+        },
+        {
+          "w": "lie",
+          "type": "n.",
+          "zh": "謊言",
+          "audio": "__cursor/assets/django-dinner/tts/w-024.mp3"
+        }
+      ],
+      "highlights": [
+        "There have been a lot of lies"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 5,
+      "start": 18.36,
+      "end": 19.8,
+      "clipStart": 18.24,
+      "clipEnd": 19.96,
+      "en": "but that you can believe.",
+      "zh": "但這句你們可以相信。",
+      "movie": "__cursor/assets/django-dinner/movie/05.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/05.mp3",
+      "grammar": "受詞 that 被移到句首來強調，正常語序是 you can believe that。意思是「這句話你可以相信」。",
+      "vocab": [
+        {
+          "w": "you can believe that",
+          "type": "口語",
+          "zh": "這點你可以相信、千真萬確",
+          "audio": "__cursor/assets/django-dinner/tts/w-025.mp3"
+        }
+      ],
+      "highlights": [
+        "that you can believe"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 6,
+      "start": 21.09,
+      "end": 25.4,
+      "clipStart": 20.97,
+      "clipEnd": 25.56,
+      "en": "Mr. Moguy, would you be so kind as to collect the pistols hanging off these boys' hips here?",
+      "zh": "莫蓋先生，能不能麻煩你把這兩位腰上掛的槍收走？",
+      "movie": "__cursor/assets/django-dinner/movie/06.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/06.mp3",
+      "grammar": "Would you be so kind as to + 原形動詞＝「能否麻煩您…」，是非常客氣的請求，這裡帶點諷刺。",
+      "vocab": [
+        {
+          "w": "would you be so kind as to",
+          "type": "句型",
+          "zh": "能否勞駕您…",
+          "audio": "__cursor/assets/django-dinner/tts/w-026.mp3"
+        },
+        {
+          "w": "collect",
+          "type": "v.",
+          "zh": "收集、收走",
+          "audio": "__cursor/assets/django-dinner/tts/w-027.mp3"
+        },
+        {
+          "w": "hip",
+          "type": "n.",
+          "zh": "臀部、腰側",
+          "audio": "__cursor/assets/django-dinner/tts/w-028.mp3"
+        }
+      ],
+      "highlights": [
+        "would you be so kind as to"
+      ],
+      "cardId": 1,
+      "card": {
+        "id": 1,
+        "cues": [
+          6
+        ],
+        "highlights": [
+          "would you be so kind as to"
+        ],
+        "items": [
+          {
+            "phrase": "Would you be so kind as to ...?",
+            "type": "請求句型",
+            "zh": "能不能麻煩您……？",
+            "audio": "__cursor/assets/django-dinner/tts/w-001.mp3"
+          }
+        ],
+        "example": {
+          "en": "Would you be so kind as to sign here?",
+          "zh": "能不能麻煩您在這裡簽個名？"
+        },
+        "exampleTts": "__cursor/assets/django-dinner/tts/ex-01.mp3"
+      },
+      "explainAudio": "__cursor/assets/django-dinner/explain/card-01.mp3",
+      "explainDuration": 11
+    },
+    {
+      "id": 7,
+      "start": 30.64,
+      "end": 32.14,
+      "clipStart": 30.52,
+      "clipEnd": 32.3,
+      "en": "Thank you ever so much.",
+      "zh": "真是太感謝了。",
+      "movie": "__cursor/assets/django-dinner/movie/07.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/07.mp3",
+      "grammar": "ever so much 是比較老派、誇張的強調，等於 very much，聽起來格外有禮貌。",
+      "vocab": [
+        {
+          "w": "ever so much",
+          "type": "片語",
+          "zh": "非常、萬分",
+          "audio": "__cursor/assets/django-dinner/tts/w-002.mp3"
+        }
+      ],
+      "highlights": [
+        "ever so much"
+      ],
+      "cardId": 2,
+      "card": {
+        "id": 2,
+        "cues": [
+          7
+        ],
+        "highlights": [
+          "ever so much"
+        ],
+        "items": [
+          {
+            "phrase": "ever so much",
+            "type": "副詞片語",
+            "zh": "非常、萬分",
+            "audio": "__cursor/assets/django-dinner/tts/w-002.mp3"
+          }
+        ],
+        "example": {
+          "en": "Thank you ever so much for giving me a ride.",
+          "zh": "真的太謝謝你特地載我一程了。"
+        },
+        "exampleTts": "__cursor/assets/django-dinner/tts/ex-02.mp3"
+      },
+      "explainAudio": "__cursor/assets/django-dinner/explain/card-02.mp3",
+      "explainDuration": 11
+    },
+    {
+      "id": 8,
+      "start": 32.54,
+      "end": 33.1,
+      "clipStart": 32.42,
+      "clipEnd": 33.26,
+      "en": "Doctor.",
+      "zh": "醫生。",
+      "movie": "__cursor/assets/django-dinner/movie/08.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/08.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 9,
+      "start": 37.62,
+      "end": 38.7,
+      "clipStart": 37.5,
+      "clipEnd": 38.86,
+      "en": "Where were we?",
+      "zh": "我們剛剛講到哪了？",
+      "movie": "__cursor/assets/django-dinner/movie/09.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/09.mp3",
+      "grammar": "Where were we? 是被打斷後想接回話題時的慣用說法，意思是「我們剛剛說到哪了？」",
+      "vocab": [
+        {
+          "w": "Where were we?",
+          "type": "口語",
+          "zh": "我們剛說到哪了？",
+          "audio": "__cursor/assets/django-dinner/tts/w-003.mp3"
+        }
+      ],
+      "highlights": [
+        "Where were we?"
+      ],
+      "cardId": 3,
+      "card": {
+        "id": 3,
+        "cues": [
+          9
+        ],
+        "highlights": [
+          "Where were we?"
+        ],
+        "items": [
+          {
+            "phrase": "Where were we?",
+            "type": "慣用問句",
+            "zh": "我們剛剛講到哪了？",
+            "audio": "__cursor/assets/django-dinner/tts/w-003.mp3"
+          }
+        ],
+        "example": {
+          "en": "Okay, where were we before the phone rang?",
+          "zh": "好，電話響之前，我們講到哪了？"
+        },
+        "exampleTts": "__cursor/assets/django-dinner/tts/ex-03.mp3"
+      },
+      "explainAudio": "__cursor/assets/django-dinner/explain/card-03.mp3",
+      "explainDuration": 11
+    },
+    {
+      "id": 10,
+      "start": 49.15,
+      "end": 49.7,
+      "clipStart": 49.03,
+      "clipEnd": 49.86,
+      "en": "Ah, yes.",
+      "zh": "啊，對了。",
+      "movie": "__cursor/assets/django-dinner/movie/10.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/10.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 11,
+      "start": 50.88,
+      "end": 55.3,
+      "clipStart": 50.76,
+      "clipEnd": 55.46,
+      "en": "I do believe you were just getting ready to make me a proposition to buy Broomhilda.",
+      "zh": "我相信你剛才正準備開個價，要買下布魯姆希達。",
+      "movie": "__cursor/assets/django-dinner/movie/11.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/11.mp3",
+      "grammar": "I do believe 的 do 用來加強語氣。be getting ready to＝正準備要…，make sb a proposition＝向某人提出提議或條件。",
+      "vocab": [
+        {
+          "w": "get ready to",
+          "type": "片語",
+          "zh": "準備要…",
+          "audio": "__cursor/assets/django-dinner/tts/w-029.mp3"
+        },
+        {
+          "w": "proposition",
+          "type": "n.",
+          "zh": "提議、（交易）條件",
+          "audio": "__cursor/assets/django-dinner/tts/w-030.mp3"
+        },
+        {
+          "w": "make sb a proposition",
+          "type": "片語",
+          "zh": "向某人提出提議",
+          "audio": "__cursor/assets/django-dinner/tts/w-031.mp3"
+        }
+      ],
+      "highlights": [
+        "make me a proposition"
+      ],
+      "cardId": 4,
+      "card": {
+        "id": 4,
+        "cues": [
+          11
+        ],
+        "highlights": [
+          "make me a proposition"
+        ],
+        "items": [
+          {
+            "phrase": "make someone a proposition",
+            "type": "動詞片語",
+            "zh": "向某人提個方案",
+            "audio": "__cursor/assets/django-dinner/tts/w-004.mp3"
+          }
+        ],
+        "example": {
+          "en": "Let me make you a proposition. You cook, and I'll clean up.",
+          "zh": "我跟你商量一下，你煮飯，我來收拾，好不好？"
+        },
+        "exampleTts": "__cursor/assets/django-dinner/tts/ex-04.mp3"
+      },
+      "explainAudio": "__cursor/assets/django-dinner/explain/card-04.mp3",
+      "explainDuration": 14
+    },
+    {
+      "id": 12,
+      "start": 55.76,
+      "end": 56.9,
+      "clipStart": 55.64,
+      "clipEnd": 57.06,
+      "en": "Am I right?",
+      "zh": "我說得沒錯吧？",
+      "movie": "__cursor/assets/django-dinner/movie/12.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/12.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 13,
+      "start": 65,
+      "end": 66.3,
+      "clipStart": 64.88,
+      "clipEnd": 66.46,
+      "en": "Bring out Hildi!",
+      "zh": "把希爾迪帶出來！",
+      "movie": "__cursor/assets/django-dinner/movie/13.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/13.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 14,
+      "start": 69.7,
+      "end": 70.65,
+      "clipStart": 69.58,
+      "clipEnd": 70.81,
+      "en": "Get over here, hon.",
+      "zh": "過來這裡，親愛的。",
+      "movie": "__cursor/assets/django-dinner/movie/14.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/14.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 15,
+      "start": 72.54,
+      "end": 74.35,
+      "clipStart": 72.42,
+      "clipEnd": 74.51,
+      "en": "Sit your ass in that goddamn chair!",
+      "zh": "給我坐到那張該死的椅子上！",
+      "movie": "__cursor/assets/django-dinner/movie/15.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/15.mp3",
+      "grammar": "這是粗魯的命令句，sit 後面接身體部位加上地點，意思是「給我坐到那張椅子上」，語氣非常兇。日常請改用 Sit down in that chair.",
+      "vocab": [
+        {
+          "w": "sit down",
+          "type": "片語動詞",
+          "zh": "坐下",
+          "audio": "__cursor/assets/django-dinner/tts/w-032.mp3"
+        },
+        {
+          "w": "chair",
+          "type": "n.",
+          "zh": "椅子",
+          "audio": "__cursor/assets/django-dinner/tts/w-033.mp3"
+        }
+      ],
+      "highlights": [],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 16,
+      "start": 75,
+      "end": 76.62,
+      "clipStart": 74.88,
+      "clipEnd": 76.62,
+      "en": "Lay your hands flat on that table.",
+      "zh": "把手平放在桌上。",
+      "movie": "__cursor/assets/django-dinner/movie/16.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/16.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 17,
+      "start": 76.62,
+      "end": 77.55,
+      "clipStart": 76.62,
+      "clipEnd": 77.71,
+      "en": "And shut your mouth!",
+      "zh": "然後閉上妳的嘴！",
+      "movie": "__cursor/assets/django-dinner/movie/17.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/17.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 18,
+      "start": 82.28,
+      "end": 86.28,
+      "clipStart": 82.16,
+      "clipEnd": 86.28,
+      "en": "Dr. Schultz, in Greenville, you yourself said",
+      "zh": "舒茲醫生，在格林維爾的時候，你親口說過，",
+      "movie": "__cursor/assets/django-dinner/movie/18.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/18.mp3",
+      "grammar": "you yourself 的反身代名詞用來強調「就是你本人」，常用來拿對方說過的話堵對方。",
+      "vocab": [
+        {
+          "w": "you yourself said",
+          "type": "句型",
+          "zh": "你自己親口說過",
+          "audio": "__cursor/assets/django-dinner/tts/w-034.mp3"
+        }
+      ],
+      "highlights": [
+        "you yourself said"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 19,
+      "start": 86.28,
+      "end": 91.85,
+      "clipStart": 86.28,
+      "clipEnd": 92.01,
+      "en": "that for the right nigger, you'd be willing to pay what some may consider is a ridiculous amount.",
+      "zh": "只要是對的黑奴，你願意付一筆有些人會覺得高得離譜的價錢。",
+      "movie": "__cursor/assets/django-dinner/movie/19.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/19.mp3",
+      "grammar": "be willing to＝願意。what some may consider is... 是「有些人可能認為是…的東西」，用名詞子句來包裝一個金額。",
+      "vocab": [
+        {
+          "w": "be willing to",
+          "type": "片語",
+          "zh": "願意…",
+          "audio": "__cursor/assets/django-dinner/tts/w-005.mp3"
+        },
+        {
+          "w": "consider",
+          "type": "v.",
+          "zh": "認為、視為",
+          "audio": "__cursor/assets/django-dinner/tts/w-035.mp3"
+        },
+        {
+          "w": "ridiculous",
+          "type": "adj.",
+          "zh": "荒謬的、離譜的",
+          "audio": "__cursor/assets/django-dinner/tts/w-036.mp3"
+        }
+      ],
+      "highlights": [
+        "you'd be willing to pay",
+        "a ridiculous amount",
+        "be willing to"
+      ],
+      "cardId": 5,
+      "card": {
+        "id": 5,
+        "cues": [
+          19
+        ],
+        "highlights": [
+          "be willing to",
+          "a ridiculous amount"
+        ],
+        "items": [
+          {
+            "phrase": "be willing to",
+            "type": "句型",
+            "zh": "願意做某事",
+            "audio": "__cursor/assets/django-dinner/tts/w-005.mp3"
+          },
+          {
+            "phrase": "a ridiculous amount",
+            "type": "名詞片語",
+            "zh": "多得離譜的數量或金額",
+            "audio": "__cursor/assets/django-dinner/tts/w-006.mp3"
+          }
+        ],
+        "example": {
+          "en": "I wouldn't be willing to pay such a ridiculous amount for parking.",
+          "zh": "我可不願意花這麼離譜的錢停車。"
+        },
+        "exampleTts": "__cursor/assets/django-dinner/tts/ex-05.mp3"
+      },
+      "explainAudio": "__cursor/assets/django-dinner/explain/card-05.mp3",
+      "explainDuration": 18
+    },
+    {
+      "id": 20,
+      "start": 92.52,
+      "end": 93.85,
+      "clipStart": 92.4,
+      "clipEnd": 94.01,
+      "en": "To which me, myself, said,",
+      "zh": "然後我本人就問了，",
+      "movie": "__cursor/assets/django-dinner/movie/20.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/20.mp3",
+      "grammar": "To which + 人 + said＝「對此，某人回答…」，which 指前面那句話。me, myself 是口語的重複強調，標準說法是 I myself said。",
+      "vocab": [
+        {
+          "w": "to which",
+          "type": "句型",
+          "zh": "對此（回應前面的話）",
+          "audio": "__cursor/assets/django-dinner/tts/w-037.mp3"
+        }
+      ],
+      "highlights": [
+        "To which"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 21,
+      "start": 94.28,
+      "end": 95.72,
+      "clipStart": 94.16,
+      "clipEnd": 95.88,
+      "en": "\"What is your definition of ridiculous?\"",
+      "zh": "「你所謂的離譜是多少？」",
+      "movie": "__cursor/assets/django-dinner/movie/21.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/21.mp3",
+      "grammar": "What is your definition of...? 意思是「你所謂的…是指什麼？」，談判時拿來逼對方把模糊的說法講清楚。",
+      "vocab": [
+        {
+          "w": "definition",
+          "type": "n.",
+          "zh": "定義",
+          "audio": "__cursor/assets/django-dinner/tts/w-038.mp3"
+        },
+        {
+          "w": "What's your definition of...?",
+          "type": "句型",
+          "zh": "你所謂的…是指什麼？",
+          "audio": "__cursor/assets/django-dinner/tts/w-039.mp3"
+        }
+      ],
+      "highlights": [
+        "What is your definition of"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 22,
+      "start": 95.96,
+      "end": 98.92,
+      "clipStart": 95.84,
+      "clipEnd": 99.08,
+      "en": "To which you said, \"Twelve thousand dollars.\"",
+      "zh": "結果你說：「一萬兩千塊。」",
+      "movie": "__cursor/assets/django-dinner/movie/22.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/22.mp3",
+      "grammar": "再次用 To which you said 引出對方的原話，把雙方的對話一步步重述，讓對方無法否認。",
+      "vocab": [
+        {
+          "w": "thousand",
+          "type": "n.",
+          "zh": "千",
+          "audio": "__cursor/assets/django-dinner/tts/w-040.mp3"
+        }
+      ],
+      "highlights": [
+        "To which you said"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 23,
+      "start": 100.6,
+      "end": 103.82,
+      "clipStart": 100.48,
+      "clipEnd": 103.82,
+      "en": "Now, considering y'all have ridden a whole lot of miles,",
+      "zh": "那麼，考慮到你們騎了這麼遠的路，",
+      "movie": "__cursor/assets/django-dinner/movie/23.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/23.mp3",
+      "grammar": "considering + 子句＝「考慮到…、既然…」，用來鋪陳理由。y'all 是美國南方口語的 you all。",
+      "vocab": [
+        {
+          "w": "considering",
+          "type": "句型",
+          "zh": "考慮到、鑑於",
+          "audio": "__cursor/assets/django-dinner/tts/w-007.mp3"
+        },
+        {
+          "w": "y'all",
+          "type": "口語",
+          "zh": "你們（美國南方用語）",
+          "audio": "__cursor/assets/django-dinner/tts/w-041.mp3"
+        },
+        {
+          "w": "a whole lot of",
+          "type": "口語",
+          "zh": "非常多的",
+          "audio": "__cursor/assets/django-dinner/tts/w-042.mp3"
+        }
+      ],
+      "highlights": [
+        "considering",
+        "a whole lot of miles"
+      ],
+      "cardId": 6,
+      "card": {
+        "id": 6,
+        "cues": [
+          23,
+          24
+        ],
+        "highlights": [
+          "considering",
+          "went through a whole lot of trouble"
+        ],
+        "items": [
+          {
+            "phrase": "considering",
+            "type": "連接詞",
+            "zh": "考慮到、想想看",
+            "audio": "__cursor/assets/django-dinner/tts/w-007.mp3"
+          },
+          {
+            "phrase": "go through a lot of trouble",
+            "type": "動詞片語",
+            "zh": "費了好大一番功夫",
+            "audio": "__cursor/assets/django-dinner/tts/w-008.mp3"
+          }
+        ],
+        "example": {
+          "en": "Considering you went through a lot of trouble to get tickets, we should go.",
+          "zh": "想想你費了好大一番功夫才買到票，我們還是去吧。"
+        },
+        "exampleTts": "__cursor/assets/django-dinner/tts/ex-06.mp3"
+      },
+      "explainAudio": "__cursor/assets/django-dinner/explain/card-06.mp3",
+      "explainDuration": 21
+    },
+    {
+      "id": 24,
+      "start": 103.82,
+      "end": 105.78,
+      "clipStart": 103.82,
+      "clipEnd": 105.78,
+      "en": "went through a whole lot of trouble,",
+      "zh": "費了這麼多工夫，",
+      "movie": "__cursor/assets/django-dinner/movie/24.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/24.mp3",
+      "grammar": "接上一句，省略了 have，等於 have gone through。go through trouble＝費盡周折、吃了很多苦頭。",
+      "vocab": [
+        {
+          "w": "go through a lot of trouble",
+          "type": "片語",
+          "zh": "費了很大功夫",
+          "audio": "__cursor/assets/django-dinner/tts/w-008.mp3"
+        }
+      ],
+      "highlights": [
+        "went through a whole lot of trouble"
+      ],
+      "cardId": 6,
+      "card": {
+        "id": 6,
+        "cues": [
+          23,
+          24
+        ],
+        "highlights": [
+          "considering",
+          "went through a whole lot of trouble"
+        ],
+        "items": [
+          {
+            "phrase": "considering",
+            "type": "連接詞",
+            "zh": "考慮到、想想看",
+            "audio": "__cursor/assets/django-dinner/tts/w-007.mp3"
+          },
+          {
+            "phrase": "go through a lot of trouble",
+            "type": "動詞片語",
+            "zh": "費了好大一番功夫",
+            "audio": "__cursor/assets/django-dinner/tts/w-008.mp3"
+          }
+        ],
+        "example": {
+          "en": "Considering you went through a lot of trouble to get tickets, we should go.",
+          "zh": "想想你費了好大一番功夫才買到票，我們還是去吧。"
+        },
+        "exampleTts": "__cursor/assets/django-dinner/tts/ex-06.mp3"
+      },
+      "explainAudio": "__cursor/assets/django-dinner/explain/card-06.mp3",
+      "explainDuration": 21
+    },
+    {
+      "id": 25,
+      "start": 105.78,
+      "end": 108.34,
+      "clipStart": 105.78,
+      "clipEnd": 108.34,
+      "en": "and done spread a whole lot of bull",
+      "zh": "還扯了這麼一大堆鬼話，",
+      "movie": "__cursor/assets/django-dinner/movie/25.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/25.mp3",
+      "grammar": "done spread 是南方方言，done 放在動詞前強調動作已完成，等於 have spread。bull 是 bullshit 的委婉說法，指胡扯。",
+      "vocab": [
+        {
+          "w": "spread",
+          "type": "v.",
+          "zh": "散播",
+          "audio": "__cursor/assets/django-dinner/tts/w-043.mp3"
+        },
+        {
+          "w": "bull",
+          "type": "口語",
+          "zh": "胡扯、鬼話",
+          "audio": "__cursor/assets/django-dinner/tts/w-044.mp3"
+        }
+      ],
+      "highlights": [
+        "spread a whole lot of bull"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 26,
+      "start": 108.34,
+      "end": 110.98,
+      "clipStart": 108.34,
+      "clipEnd": 111.1,
+      "en": "to purchase this lovely lady right here,",
+      "zh": "就為了買下這位可愛的小姐，",
+      "movie": "__cursor/assets/django-dinner/movie/26.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/26.mp3",
+      "grammar": "to + 原形動詞表示目的，「為了…」。right here 放在名詞後面，強調「就在這裡的這位」。",
+      "vocab": [
+        {
+          "w": "purchase",
+          "type": "v.",
+          "zh": "購買（較正式）",
+          "audio": "__cursor/assets/django-dinner/tts/w-045.mp3"
+        },
+        {
+          "w": "lovely",
+          "type": "adj.",
+          "zh": "可愛的、美好的",
+          "audio": "__cursor/assets/django-dinner/tts/w-046.mp3"
+        }
+      ],
+      "highlights": [
+        "to purchase"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 27,
+      "start": 111.1,
+      "end": 116.35,
+      "clipStart": 110.98,
+      "clipEnd": 116.51,
+      "en": "it would appear that Broomhilda is in fact the right nigger.",
+      "zh": "看來布魯姆希達確實就是那個對的黑奴。",
+      "movie": "__cursor/assets/django-dinner/movie/27.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/27.mp3",
+      "grammar": "It would appear that... 是委婉的推論，意思是「看來…」。in fact 強調「事實上的確如此」。",
+      "vocab": [
+        {
+          "w": "it would appear that",
+          "type": "句型",
+          "zh": "看來似乎…",
+          "audio": "__cursor/assets/django-dinner/tts/w-009.mp3"
+        },
+        {
+          "w": "in fact",
+          "type": "片語",
+          "zh": "事實上、的確",
+          "audio": "__cursor/assets/django-dinner/tts/w-010.mp3"
+        }
+      ],
+      "highlights": [
+        "it would appear that",
+        "in fact"
+      ],
+      "cardId": 7,
+      "card": {
+        "id": 7,
+        "cues": [
+          27
+        ],
+        "highlights": [
+          "it would appear that",
+          "in fact"
+        ],
+        "items": [
+          {
+            "phrase": "It would appear that ...",
+            "type": "推論句型",
+            "zh": "看來似乎……",
+            "audio": "__cursor/assets/django-dinner/tts/w-009.mp3"
+          },
+          {
+            "phrase": "in fact",
+            "type": "副詞片語",
+            "zh": "其實、的確",
+            "audio": "__cursor/assets/django-dinner/tts/w-010.mp3"
+          }
+        ],
+        "example": {
+          "en": "It would appear that you were in fact right all along.",
+          "zh": "看來你從頭到尾還真的是對的。"
+        },
+        "exampleTts": "__cursor/assets/django-dinner/tts/ex-07.mp3"
+      },
+      "explainAudio": "__cursor/assets/django-dinner/explain/card-07.mp3",
+      "explainDuration": 16
+    },
+    {
+      "id": 28,
+      "start": 117.85,
+      "end": 120.05,
+      "clipStart": 117.73,
+      "clipEnd": 120.21,
+      "en": "And if y'all wanna leave Candyland with Broomhilda,",
+      "zh": "所以如果你們想帶著布魯姆希達離開糖果莊園，",
+      "movie": "__cursor/assets/django-dinner/movie/28.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/28.mp3",
+      "grammar": "If + 現在式提出條件，下一句接結果。wanna＝want to，是口語縮讀。",
+      "vocab": [
+        {
+          "w": "wanna",
+          "type": "口語",
+          "zh": "想要（want to）",
+          "audio": "__cursor/assets/django-dinner/tts/w-047.mp3"
+        },
+        {
+          "w": "leave",
+          "type": "v.",
+          "zh": "離開",
+          "audio": "__cursor/assets/django-dinner/tts/w-048.mp3"
+        }
+      ],
+      "highlights": [
+        "if y'all wanna leave"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 29,
+      "start": 121.4,
+      "end": 125.68,
+      "clipStart": 121.28,
+      "clipEnd": 125.84,
+      "en": "the price is twelve thousand dollars.",
+      "zh": "價錢就是一萬兩千塊。",
+      "movie": "__cursor/assets/django-dinner/movie/29.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/29.mp3",
+      "grammar": "The price is + 金額，是直接開價的簡單句型，短句聽起來斬釘截鐵、沒得商量。",
+      "vocab": [
+        {
+          "w": "price",
+          "type": "n.",
+          "zh": "價格",
+          "audio": "__cursor/assets/django-dinner/tts/w-049.mp3"
+        },
+        {
+          "w": "The price is...",
+          "type": "句型",
+          "zh": "價格是…",
+          "audio": "__cursor/assets/django-dinner/tts/w-050.mp3"
+        }
+      ],
+      "highlights": [
+        "the price is"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 30,
+      "start": 126.99,
+      "end": 130.6,
+      "clipStart": 126.87,
+      "clipEnd": 130.76,
+      "en": "And I take it you prefer the take-it-or-leave-it style of negotiation?",
+      "zh": "我想你是偏好那種「要就買、不要拉倒」的談判方式吧？",
+      "movie": "__cursor/assets/django-dinner/movie/30.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/30.mp3",
+      "grammar": "I take it (that)...＝「我猜、我想是…吧」，用來確認自己的理解。take-it-or-leave-it 用連字號組成形容詞，意思是「要就要、不要拉倒」。",
+      "vocab": [
+        {
+          "w": "I take it",
+          "type": "句型",
+          "zh": "我想、我猜（確認理解）",
+          "audio": "__cursor/assets/django-dinner/tts/w-011.mp3"
+        },
+        {
+          "w": "take it or leave it",
+          "type": "片語",
+          "zh": "要就要，不要拉倒",
+          "audio": "__cursor/assets/django-dinner/tts/w-051.mp3"
+        },
+        {
+          "w": "negotiation",
+          "type": "n.",
+          "zh": "談判、協商",
+          "audio": "__cursor/assets/django-dinner/tts/w-052.mp3"
+        }
+      ],
+      "highlights": [
+        "I take it",
+        "take-it-or-leave-it"
+      ],
+      "cardId": 8,
+      "card": {
+        "id": 8,
+        "cues": [
+          30
+        ],
+        "highlights": [
+          "I take it",
+          "take-it-or-leave-it"
+        ],
+        "items": [
+          {
+            "phrase": "I take it ...",
+            "type": "確認句型",
+            "zh": "這麼說來，……對吧？",
+            "audio": "__cursor/assets/django-dinner/tts/w-011.mp3"
+          },
+          {
+            "phrase": "take-it-or-leave-it",
+            "type": "形容詞",
+            "zh": "要就接受，沒得商量",
+            "audio": "__cursor/assets/django-dinner/tts/w-012.mp3"
+          }
+        ],
+        "example": {
+          "en": "I take it this is a take-it-or-leave-it offer?",
+          "zh": "這麼說，這個報價沒得商量了，對吧？"
+        },
+        "exampleTts": "__cursor/assets/django-dinner/tts/ex-08.mp3"
+      },
+      "explainAudio": "__cursor/assets/django-dinner/explain/card-08.mp3",
+      "explainDuration": 18
+    },
+    {
+      "id": 31,
+      "start": 133.15,
+      "end": 134.15,
+      "clipStart": 133.03,
+      "clipEnd": 134.31,
+      "en": "Yes, I do, Doctor.",
+      "zh": "沒錯，醫生。",
+      "movie": "__cursor/assets/django-dinner/movie/31.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/31.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 32,
+      "start": 134.96,
+      "end": 137.78,
+      "clipStart": 134.84,
+      "clipEnd": 137.94,
+      "en": "You see, under the laws of Chickasaw County,",
+      "zh": "你要知道，根據奇克索郡的法律，",
+      "movie": "__cursor/assets/django-dinner/movie/32.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/32.mp3",
+      "grammar": "You see 放在句首，有「你要知道」的意思，用來帶出解釋。under the laws of...＝依照…的法律。",
+      "vocab": [
+        {
+          "w": "you see",
+          "type": "口語",
+          "zh": "你要知道、是這樣的",
+          "audio": "__cursor/assets/django-dinner/tts/w-053.mp3"
+        },
+        {
+          "w": "under the law(s) of",
+          "type": "片語",
+          "zh": "根據…的法律",
+          "audio": "__cursor/assets/django-dinner/tts/w-054.mp3"
+        },
+        {
+          "w": "county",
+          "type": "n.",
+          "zh": "郡、縣",
+          "audio": "__cursor/assets/django-dinner/tts/w-055.mp3"
+        }
+      ],
+      "highlights": [
+        "under the laws of"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 33,
+      "start": 138.59,
+      "end": 141.25,
+      "clipStart": 138.47,
+      "clipEnd": 141.41,
+      "en": "Broomhilda here is my property.",
+      "zh": "這個布魯姆希達是我的財產。",
+      "movie": "__cursor/assets/django-dinner/movie/33.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/33.mp3",
+      "grammar": "人名 + here 是口語用法，指「在這裡的這位」。property 指法律上的財產、所有物。",
+      "vocab": [
+        {
+          "w": "property",
+          "type": "n.",
+          "zh": "財產、所有物",
+          "audio": "__cursor/assets/django-dinner/tts/w-056.mp3"
+        }
+      ],
+      "highlights": [
+        "my property"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 34,
+      "start": 142.2,
+      "end": 147.25,
+      "clipStart": 142.08,
+      "clipEnd": 147.41,
+      "en": "And I can choose to do with my property whatever I so desire.",
+      "zh": "而我想怎麼處置我的財產，就怎麼處置。",
+      "movie": "__cursor/assets/django-dinner/movie/34.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/34.mp3",
+      "grammar": "do with A whatever I desire＝「對 A 想怎麼處置就怎麼處置」。so 在這裡加強語氣，口氣傲慢。",
+      "vocab": [
+        {
+          "w": "choose to",
+          "type": "片語",
+          "zh": "選擇去…",
+          "audio": "__cursor/assets/django-dinner/tts/w-057.mp3"
+        },
+        {
+          "w": "whatever",
+          "type": "句型",
+          "zh": "任何…、不管什麼",
+          "audio": "__cursor/assets/django-dinner/tts/w-058.mp3"
+        },
+        {
+          "w": "desire",
+          "type": "v.",
+          "zh": "想要、渴望",
+          "audio": "__cursor/assets/django-dinner/tts/w-059.mp3"
+        }
+      ],
+      "highlights": [
+        "whatever I so desire"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 35,
+      "start": 149,
+      "end": 154.42,
+      "clipStart": 148.88,
+      "clipEnd": 154.58,
+      "en": "And if y'all think my price for this nigger here is too steep,",
+      "zh": "如果你們覺得我給這個黑奴開的價太高，",
+      "movie": "__cursor/assets/django-dinner/movie/35.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/35.mp3",
+      "grammar": "If + think + 子句是假設對方的看法。too steep 形容價格「太貴、太高」，steep 本來是「陡峭」的意思。",
+      "vocab": [
+        {
+          "w": "steep",
+          "type": "adj.",
+          "zh": "（價格）過高的；陡峭的",
+          "audio": "__cursor/assets/django-dinner/tts/w-060.mp3"
+        },
+        {
+          "w": "too steep",
+          "type": "片語",
+          "zh": "太貴了",
+          "audio": "__cursor/assets/django-dinner/tts/w-013.mp3"
+        }
+      ],
+      "highlights": [
+        "too steep"
+      ],
+      "cardId": 9,
+      "card": {
+        "id": 9,
+        "cues": [
+          35
+        ],
+        "highlights": [
+          "too steep"
+        ],
+        "items": [
+          {
+            "phrase": "too steep",
+            "type": "形容詞片語",
+            "zh": "價格太高、太貴",
+            "audio": "__cursor/assets/django-dinner/tts/w-013.mp3"
+          }
+        ],
+        "example": {
+          "en": "That's a little too steep for me. Could you come down a bit?",
+          "zh": "這對我來說有點太貴了，可以算便宜一點嗎？"
+        },
+        "exampleTts": "__cursor/assets/django-dinner/tts/ex-09.mp3"
+      },
+      "explainAudio": "__cursor/assets/django-dinner/explain/card-09.mp3",
+      "explainDuration": 12
+    },
+    {
+      "id": 36,
+      "start": 155.45,
+      "end": 158.05,
+      "clipStart": 155.33,
+      "clipEnd": 158.21,
+      "en": "what I'm gonna desire to do is...",
+      "zh": "那我想做的就是……",
+      "movie": "__cursor/assets/django-dinner/movie/36.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/36.mp3",
+      "grammar": "What I'm gonna do is... 是分裂句，先賣關子，把重點留到後面才說，製造懸念。",
+      "vocab": [
+        {
+          "w": "what I'm gonna do is",
+          "type": "句型",
+          "zh": "我要做的是…",
+          "audio": "__cursor/assets/django-dinner/tts/w-061.mp3"
+        }
+      ],
+      "highlights": [
+        "what I'm gonna desire to do is"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 37,
+      "start": 161.5,
+      "end": 165.1,
+      "clipStart": 161.38,
+      "clipEnd": 165.26,
+      "en": "take this fucking hammer here and beat her ass to death with it!",
+      "zh": "拿這把他媽的鎚子，把她活活打死！",
+      "movie": "__cursor/assets/django-dinner/movie/37.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/37.mp3",
+      "grammar": "take A and do B with it＝拿 A 來做 B。to death 放在動詞後面表示「到死為止」，是極端的威脅。",
+      "vocab": [
+        {
+          "w": "hammer",
+          "type": "n.",
+          "zh": "鐵鎚",
+          "audio": "__cursor/assets/django-dinner/tts/w-062.mp3"
+        },
+        {
+          "w": "to death",
+          "type": "片語",
+          "zh": "致死；引申為極度地",
+          "audio": "__cursor/assets/django-dinner/tts/w-063.mp3"
+        }
+      ],
+      "highlights": [],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 38,
+      "start": 165.34,
+      "end": 166.66,
+      "clipStart": 165.22,
+      "clipEnd": 166.8,
+      "en": "Right in front of both y'all!",
+      "zh": "就當著你們兩個的面！",
+      "movie": "__cursor/assets/django-dinner/movie/38.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/38.mp3",
+      "grammar": "right in front of 的 right 強調「就在…正前方」。both y'all 是南方口語，等於 both of you。",
+      "vocab": [
+        {
+          "w": "right in front of",
+          "type": "片語",
+          "zh": "就在…面前",
+          "audio": "__cursor/assets/django-dinner/tts/w-064.mp3"
+        }
+      ],
+      "highlights": [
+        "Right in front of"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 39,
+      "start": 166.8,
+      "end": 167.45,
+      "clipStart": 166.68,
+      "clipEnd": 167.52,
+      "en": "Easy, big fella!",
+      "zh": "冷靜點，大個子！",
+      "movie": "__cursor/assets/django-dinner/movie/39.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/39.mp3",
+      "grammar": "Easy! 是叫人冷靜、別衝動的口語。big fella＝big fellow，叫身材高大的人「大個子」。",
+      "vocab": [
+        {
+          "w": "Easy!",
+          "type": "口語",
+          "zh": "冷靜點、別衝動",
+          "audio": "__cursor/assets/django-dinner/tts/w-065.mp3"
+        },
+        {
+          "w": "fella",
+          "type": "口語",
+          "zh": "傢伙、老兄",
+          "audio": "__cursor/assets/django-dinner/tts/w-066.mp3"
+        }
+      ],
+      "highlights": [
+        "Easy, big fella!"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 40,
+      "start": 167.52,
+      "end": 171.62,
+      "clipStart": 167.45,
+      "clipEnd": 171.62,
+      "en": "Then we can examine the three dimples inside Broomhilda's skull!",
+      "zh": "然後我們就能好好看看布魯姆希達頭骨裡那三個凹痕！",
+      "movie": "__cursor/assets/django-dinner/movie/40.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/40.mp3",
+      "grammar": "Then 表示「然後、到時候」。we can examine 用輕鬆的語氣講殘忍的事，反差更顯得威脅。",
+      "vocab": [
+        {
+          "w": "examine",
+          "type": "v.",
+          "zh": "檢查、仔細查看",
+          "audio": "__cursor/assets/django-dinner/tts/w-067.mp3"
+        },
+        {
+          "w": "dimple",
+          "type": "n.",
+          "zh": "凹痕；酒窩",
+          "audio": "__cursor/assets/django-dinner/tts/w-068.mp3"
+        },
+        {
+          "w": "skull",
+          "type": "n.",
+          "zh": "頭骨",
+          "audio": "__cursor/assets/django-dinner/tts/w-069.mp3"
+        }
+      ],
+      "highlights": [
+        "examine"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 41,
+      "start": 171.62,
+      "end": 172.65,
+      "clipStart": 171.62,
+      "clipEnd": 172.81,
+      "en": "Now!",
+      "zh": "說吧！",
+      "movie": "__cursor/assets/django-dinner/movie/41.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/41.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 42,
+      "start": 173.55,
+      "end": 174.7,
+      "clipStart": 173.43,
+      "clipEnd": 174.86,
+      "en": "What's it gonna be, Doc?",
+      "zh": "你怎麼決定，醫生？",
+      "movie": "__cursor/assets/django-dinner/movie/42.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/42.mp3",
+      "grammar": "What's it gonna be? 是逼對方做決定的口語，意思是「你到底要怎樣？選哪個？」。Doc 是 Doctor 的簡稱。",
+      "vocab": [
+        {
+          "w": "What's it gonna be?",
+          "type": "口語",
+          "zh": "你決定怎樣？要選哪個？",
+          "audio": "__cursor/assets/django-dinner/tts/w-014.mp3"
+        },
+        {
+          "w": "Doc",
+          "type": "口語",
+          "zh": "醫生、博士（簡稱）",
+          "audio": "__cursor/assets/django-dinner/tts/w-070.mp3"
+        }
+      ],
+      "highlights": [
+        "What's it gonna be"
+      ],
+      "cardId": 10,
+      "card": {
+        "id": 10,
+        "cues": [
+          42,
+          43
+        ],
+        "highlights": [
+          "What's it gonna be?"
+        ],
+        "items": [
+          {
+            "phrase": "What's it gonna be?",
+            "type": "口語問句",
+            "zh": "你決定要哪個？",
+            "audio": "__cursor/assets/django-dinner/tts/w-014.mp3"
+          }
+        ],
+        "example": {
+          "en": "So, what's it gonna be, coffee or tea?",
+          "zh": "那你要喝哪個，咖啡還是茶？"
+        },
+        "exampleTts": "__cursor/assets/django-dinner/tts/ex-10.mp3"
+      },
+      "explainAudio": "__cursor/assets/django-dinner/explain/card-10.mp3",
+      "explainDuration": 12
+    },
+    {
+      "id": 43,
+      "start": 176.95,
+      "end": 177.95,
+      "clipStart": 176.83,
+      "clipEnd": 178.07,
+      "en": "What's it gonna be?",
+      "zh": "你到底怎麼決定？",
+      "movie": "__cursor/assets/django-dinner/movie/43.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/43.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [
+        "What's it gonna be?"
+      ],
+      "cardId": 10,
+      "card": {
+        "id": 10,
+        "cues": [
+          42,
+          43
+        ],
+        "highlights": [
+          "What's it gonna be?"
+        ],
+        "items": [
+          {
+            "phrase": "What's it gonna be?",
+            "type": "口語問句",
+            "zh": "你決定要哪個？",
+            "audio": "__cursor/assets/django-dinner/tts/w-014.mp3"
+          }
+        ],
+        "example": {
+          "en": "So, what's it gonna be, coffee or tea?",
+          "zh": "那你要喝哪個，咖啡還是茶？"
+        },
+        "exampleTts": "__cursor/assets/django-dinner/tts/ex-10.mp3"
+      },
+      "explainAudio": "__cursor/assets/django-dinner/explain/card-10.mp3",
+      "explainDuration": 12
+    },
+    {
+      "id": 44,
+      "start": 178.07,
+      "end": 181.18,
+      "clipStart": 177.95,
+      "clipEnd": 181.34,
+      "en": "May I lift the hands off the tabletop in order to remove my billfold?",
+      "zh": "我可以把手從桌上拿開，掏一下皮夾嗎？",
+      "movie": "__cursor/assets/django-dinner/movie/44.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/44.mp3",
+      "grammar": "May I...? 是正式、有禮的請求許可。in order to＝為了，比單用 to 更強調目的。",
+      "vocab": [
+        {
+          "w": "May I...?",
+          "type": "句型",
+          "zh": "我可以…嗎？（禮貌請求）",
+          "audio": "__cursor/assets/django-dinner/tts/w-071.mp3"
+        },
+        {
+          "w": "in order to",
+          "type": "片語",
+          "zh": "為了…",
+          "audio": "__cursor/assets/django-dinner/tts/w-072.mp3"
+        },
+        {
+          "w": "billfold",
+          "type": "n.",
+          "zh": "皮夾（美式）",
+          "audio": "__cursor/assets/django-dinner/tts/w-073.mp3"
+        }
+      ],
+      "highlights": [
+        "May I",
+        "in order to"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 45,
+      "start": 183,
+      "end": 183.8,
+      "clipStart": 182.88,
+      "clipEnd": 183.96,
+      "en": "Yes, you may.",
+      "zh": "可以。",
+      "movie": "__cursor/assets/django-dinner/movie/45.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/45.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 46,
+      "start": 204.04,
+      "end": 211,
+      "clipStart": 203.92,
+      "clipEnd": 211.16,
+      "en": "Sold! To the man with the exceptional beard and his unexceptional nigger.",
+      "zh": "成交！賣給這位鬍子非凡的先生，還有他那個平凡無奇的黑奴。",
+      "movie": "__cursor/assets/django-dinner/movie/46.mp3",
+      "tts": "__cursor/assets/django-dinner/tts/46.mp3",
+      "grammar": "Sold! 是拍賣成交時的用語。To the man with...＝「（賣）給那位有…的先生」，with 用來描述人的特徵。",
+      "vocab": [
+        {
+          "w": "Sold!",
+          "type": "口語",
+          "zh": "成交！（拍賣用語）",
+          "audio": "__cursor/assets/django-dinner/tts/w-074.mp3"
+        },
+        {
+          "w": "exceptional",
+          "type": "adj.",
+          "zh": "出色的、非凡的",
+          "audio": "__cursor/assets/django-dinner/tts/w-075.mp3"
+        },
+        {
+          "w": "unexceptional",
+          "type": "adj.",
+          "zh": "平凡的、普通的",
+          "audio": "__cursor/assets/django-dinner/tts/w-076.mp3"
+        }
+      ],
+      "highlights": [
+        "Sold!",
+        "exceptional beard"
+      ],
+      "cardId": null,
+      "card": null
+    }
+  ]
+}

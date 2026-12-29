@@ -11,6 +11,17 @@
       "duration": "3:19",
       "sentences": 49,
       "blurb": "黑幫會議上，小丑用鉛筆魔術開場，再跟老大們談條件。逐句聽原音、對中文、看文法。"
+    },
+    {
+      "id": "django-dinner",
+      "file": "data/django-dinner.json",
+      "title": "姜戈的餐桌談判",
+      "titleEn": "Calvin Candie's Dinner Negotiation",
+      "film": "決殺令 Django Unchained",
+      "year": 2012,
+      "duration": "3:33",
+      "sentences": 46,
+      "blurb": "糖果莊園餐桌上，坎迪識破計謀後強硬開價一萬二千美元。逐句聽原音、對中文、學道地美式談判與口語。"
     }
   ]
 }

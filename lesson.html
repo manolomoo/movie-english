@@ -29,7 +29,6 @@
       <a class="corner" href="index.html" aria-label="返回首頁">←</a>
       <button class="corner" id="infoBtn" aria-label="課程資訊">⋯</button>
     </div>
-    <div class="prog"><i id="progBar"></i></div>
     <div class="tools">
       <button id="prev" aria-label="上一句">‹</button>
       <button id="next" aria-label="下一句">›</button>
@@ -41,18 +40,14 @@
     </div>
   </section>
   <section id="panel" hidden aria-label="聯動學習面板">
-    <div class="status">
-      <span id="number"></span>
-      <button id="mark" aria-pressed="false">✓ 已練</button>
-      <button id="nextBtn">下一句未練 <small id="progText"></small></button>
-    </div>
-    <div id="quick">
-      <button id="original">▶ 原音</button>
-      <button id="loop">⟲ 循環</button>
-      <button id="standard" aria-label="Andrew 標準發音">🗣 標準</button>
-      <button id="stopBtn" disabled>■ 停止</button>
-    </div>
-    <div id="detail"></div>
+    <article class="teaching">
+      <header>
+        <strong>文法・單字講解</strong>
+        <span id="number"></span>
+        <button id="standard" aria-label="Andrew 標準發音">🗣 標準</button>
+      </header>
+      <div id="detail"></div>
+    </article>
   </section>
   <p class="err" id="err" hidden></p>
 </main>

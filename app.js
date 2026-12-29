@@ -1,15 +1,6 @@
 /* 電影英文：首頁課程列表＋逐句練習。課程資料在 data/lessons.json 與各課 JSON。 */
 (function () {
-  const STORE = "movie-english:practiced";
   const PREF = "movie-english:prefs";
-
-  function progress() {
-    const saved = load(STORE, null);
-    if (saved) return saved;
-    const legacy = load("movieEnglish.v1", {});
-    save(STORE, legacy);
-    return legacy;
-  }
 
   const esc = (s) =>
     String(s)
@@ -29,25 +20,6 @@
     try {
       localStorage.setItem(key, JSON.stringify(value));
     } catch (e) {}
-  }
-
-  function practicedMap(lessonId) {
-    const all = progress();
-    return all[lessonId] || {};
-  }
-  function setPracticed(lessonId, sid, on) {
-    const all = progress();
-    const map = all[lessonId] || {};
-    if (on) map[sid] = 1;
-    else delete map[sid];
-    all[lessonId] = map;
-    save(STORE, all);
-  }
-  function practicedCount(lessonId, total) {
-    const map = practicedMap(lessonId);
-    let n = 0;
-    for (let i = 1; i <= total; i++) if (map[i]) n++;
-    return n;
   }
 
   function prefs() {
@@ -116,7 +88,6 @@
       }
       box.innerHTML = data.lessons
         .map((lesson) => {
-          const done = practicedCount(lesson.id, lesson.sentences || 0);
           const total = lesson.sentences || 0;
           return (
             '<a class="card" href="lesson.html?id=' +
@@ -137,11 +108,7 @@
             "</div>" +
             '<div class="meta"><span class="pill">' +
             total +
-            ' 句</span><span class="pill">已練 ' +
-            done +
-            " / " +
-            total +
-            "</span></div>" +
+            " 句</span></div>" +
             '<div class="go">開始練習 →</div></a>'
           );
         })
@@ -173,8 +140,24 @@
     const languages = ["英中", "英", "中", "關"];
     let language = load(subtitleKey, "英中");
     let selected, inGap = false;
-    const english = s => highlight(s.en, [...(s.highlights || []), ...(s.vocab || []).map(v => v.w)]);
+    let entries = [];
+    const english = s => highlight(s.en, [...(s.highlights || []), ...entries.map(v => v.name)]);
 
+    function vocabulary(s) {
+      const words = new Map();
+      for (const item of [...(s.card?.items || []), ...(s.vocab || [])]) {
+        const name = (item.phrase || item.w).trim();
+        const key = name.toLowerCase().replace(/[.…?!]/g, "").replace(/\s+/g, " ").trim();
+        const existing = words.get(key);
+        if (existing) {
+          existing.audio ||= item.audio;
+          existing.ipa ||= item.ipa;
+        } else {
+          words.set(key, {...item, name});
+        }
+      }
+      return [...words.values()];
+    }
 
     const panel = $("panel");
     const screen = $("screen");
@@ -189,23 +172,22 @@
 
     function lookup(word) {
       const key = aliases.get(word) || word;
-      const entries = [...selected.vocab, ...(selected.card?.items || [])];
-      const name = entry => (entry.w || entry.phrase).toLowerCase();
+      const name = entry => entry.name.toLowerCase();
       let index = entries.findIndex(entry => name(entry) === key);
       if (index < 0) index = entries.findIndex(entry => name(entry).includes(key));
       const entry = entries[index];
       if (!entry) return;
-      if (entry.audio) playSrc(entry.audio);
+      const row = panel.querySelectorAll(".vw")[index];
+      if (entry.audio) playSrc(entry.audio, row);
       else pauseVideo();
       if (screen.classList.contains("theater")) {
-        $("word").textContent = entry.w || entry.phrase;
+        $("word").textContent = entry.name;
         $("meaning").textContent = [entry.type, entry.zh].filter(Boolean).join(" ");
         $("lookup").hidden = false;
         $("replay").disabled = !entry.audio;
         $("replay").onclick = () => playSrc(entry.audio);
         return;
       }
-      const row = panel.querySelectorAll(".vw")[index];
       panel.scrollTo({top:row.offsetTop - (panel.clientHeight - row.offsetHeight)/2, behavior:"smooth"});
       row.animate([{background:"#efbf7844", borderColor:"#efbf78"}, {background:"transparent", borderColor:"transparent"}],
         {duration:850, iterations:2});
@@ -216,13 +198,13 @@
       inGap = false;
       if (selected !== s) {
         selected = s;
+        entries = vocabulary(s);
         $("lookup").hidden = true;
-        $("number").textContent = `第 ${s.id} / ${lessonData.sentences.length} 句 · ${fmtTime(s.start)}`;
+        $("number").textContent = `${s.id} / ${lessonData.sentences.length} · ${fmtTime(s.start)}`;
         $("prev").disabled = s === lessonData.sentences[0];
         $("next").disabled = s === lessonData.sentences.at(-1);
         $("detail").innerHTML = sentenceHTML(s);
         panel.scrollTop = 0;
-        refreshProgress();
       }
       captions();
     }
@@ -254,28 +236,14 @@
           e.target.click();
         }
       });
-      $("original").onclick = () => playSrc(selected.movie, $("original"));
-      $("standard").onclick = () => playSrc(selected.tts, $("standard"));
-      $("loop").onclick = () => audio.loop ? stopAudio() : playSrc(selected.movie, $("loop"));
-      $("stopBtn").onclick = stopAudio;
+      const standard = $("standard");
+      standard.onclick = () => standard.classList.contains("on") ? stopAudio() : playSrc(selected.tts, standard);
       $("prev").onclick = () => seek(lessonData.sentences[lessonData.sentences.indexOf(selected)-1]);
       $("next").onclick = () => seek(lessonData.sentences[lessonData.sentences.indexOf(selected)+1]);
-      $("mark").onclick = () => {
-        setPracticed(lessonData.id, selected.id, !practicedMap(lessonData.id)[selected.id]);
-        refreshProgress();
-      };
       $("rate").onclick = () => {
         pref.rate = pref.rate === 1 ? 0.75 : 1;
         savePrefs(pref);
         applyPref();
-      };
-      $("nextBtn").onclick = () => {
-        const map = practicedMap(lessonData.id);
-        const lines = lessonData.sentences;
-        const i = lines.indexOf(selected) + 1;
-        const next = lines.slice(i).concat(lines.slice(0, i)).find(s => !map[s.id]);
-        if (!next) return toast("全部句子都練過了");
-        seek(next);
       };
       applyPref();
     }
@@ -321,16 +289,6 @@
       }
     }
 
-    function refreshProgress() {
-      if (!lessonData) return;
-      const total = lessonData.sentences.length;
-      const done = practicedCount(lessonData.id, total);
-      $("progText").textContent = done + "/" + total;
-      $("progBar").style.width = total ? (done / total) * 100 + "%" : "0%";
-      const map = practicedMap(lessonData.id);
-      $("mark").setAttribute("aria-pressed", !!map[selected.id]);
-    }
-
     let player, pending, timer, current, videoId;
     let ready = false, failed = false;
 
@@ -366,7 +324,7 @@
       msg.className = "failmsg";
       msg.textContent = embeddingDisabled
         ? "影片不允許嵌入播放。"
-        : "無法載入影片，仍可練習原音。";
+        : "無法載入影片，仍可練習標準發音。";
       link.textContent = "▶ 前往 YouTube";
       panel.append(msg, link);
       $("player")?.replaceWith(panel);
@@ -507,9 +465,7 @@
       playToken++;
       audio.onended = null;
       audio.pause();
-      audio.loop = false;
       audio.removeAttribute("src");
-      $("stopBtn").disabled = true;
       panel.querySelector(".on")?.classList.remove("on");
     }
 
@@ -519,10 +475,8 @@
       if (!src) return;
       const token = playToken;
       audio.src = src;
-      audio.loop = button === $("loop");
       audio.playbackRate = Number(pref.rate);
       button?.classList.add("on");
-      $("stopBtn").disabled = false;
       audio.onended = stopAudio;
       try {
         await audio.play();
@@ -533,65 +487,25 @@
       }
     }
 
-    function grammar(text) {
-      const first = text.split("。")[0];
-      const point = first.length > 52 ? first.slice(0, 52) + "…" :
-        first + (text.includes("。") ? "。" : "");
-      return "<p>" + esc(point) + "</p>" + (point === text ? "" :
-        "<details><summary>完整解說</summary><p>" + esc(text) + "</p></details>");
-    }
-
     function playable(src) {
       return src ? ' role="button" tabindex="0" data-src="' + esc(src) + '"' : "";
     }
 
     function sentenceHTML(s) {
-      const vocab = (s.vocab || [])
-        .map(
-          (v) =>
-            '<div class="vw"' + playable(v.audio) + '><b>' +
-            esc(v.w) +
-            '</b><span class="tag">' +
-            esc(v.type || "") +
-            "</span><span class=\"mu\">" +
-            esc(v.zh || "") +
-            "</span></div>"
-        )
-        .join("");
-      let card = "";
-      if (s.card) {
-        const items = (s.card.items || [])
-          .map(
-            (it) =>
-              '<div class="vw"' + playable(it.audio) + '><b>' +
-              esc(it.phrase) +
-              '</b><span class="tag">' +
-              esc(it.type || "") +
-              '</span><span class="mu">' +
-              esc(it.zh || "") +
-              "</span></div>"
-          )
-          .join("");
-        const span =
-          s.card.cues && s.card.cues.length > 1
-            ? '<div class="mu">講解卡涵蓋第 ' +
-              s.card.cues.join("、") +
-              " 句</div>"
-            : "";
-        card =
-          '<div class="cardbox"><h3>重點講解</h3>' +
-          span +
-          items +
-          '<div class="ex"' + playable(s.card.exampleTts) + '>' +
-          esc(s.card.example.en) +
-          "</div>" +
-          '<div class="exzh">' +
-          esc(s.card.example.zh) +
-          "</div>" +
-          "</div>";
-      }
-      return '<h3>文法／句型</h3>' + grammar(s.grammar) +
-        (vocab ? '<h3>單字</h3>' + vocab : "") + card;
+      const rows = entries.map(v => `
+        <div class="vw"${playable(v.audio)}>
+          <b>${esc(v.name)}</b>
+          ${v.ipa ? `<span class="ipa">${esc(v.ipa)}</span>` : ""}
+          <span class="tag">${esc(v.type || "")}</span>
+          <div class="definition">${esc(v.zh || "")}</div>
+        </div>`).join("");
+      const example = s.card?.example;
+      const box = example ? `
+        <div class="ex"${playable(s.card.exampleTts)}>
+          <span>例句</span> <b>${esc(example.en)}</b>
+          <div>${esc(example.zh)}</div>
+        </div>` : "";
+      return `<p>${esc(s.grammar)}</p><hr>${rows}${box}`;
     }
 
     async function start() {

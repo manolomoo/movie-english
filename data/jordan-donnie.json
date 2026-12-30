@@ -1,0 +1,1772 @@
+{
+  "id": "jordan-donnie",
+  "title": "喬丹遇上唐尼",
+  "titleEn": "Jordan Meets Donnie",
+  "film": "華爾街之狼 The Wolf of Wall Street",
+  "year": 2013,
+  "duration": "1:54",
+  "youtube": "https://www.youtube.com/watch?v=qbZa69tIjoI",
+  "youtubeId": "qbZa69tIjoI",
+  "youtubeShort": "https://youtu.be/qbZa69tIjoI",
+  "sourceTitle": "The Wolf Of Wall Street Clip: Jordan Meets Donnnie",
+  "channel": "FilleHockey",
+  "sentenceCount": 63,
+  "sentences": [
+    {
+      "id": 1,
+      "start": 0.36,
+      "end": 1.4,
+      "clipStart": 0.21,
+      "clipEnd": 1.6,
+      "en": "Is that your car in the lot?",
+      "zh": "停車場那台車是你的？",
+      "movie": "__cursor/assets/jordan-donnie/movie/01.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/01.mp3",
+      "grammar": "「Is that your ... ?」用來確認某樣東西是不是對方的。「in the lot」指在停車場裡，lot 是 parking lot 的簡稱。",
+      "vocab": [
+        {
+          "w": "lot",
+          "type": "n.",
+          "zh": "停車場（parking lot 的簡稱）",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-001.mp3"
+        }
+      ],
+      "highlights": [
+        "in the lot"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 2,
+      "start": 1.82,
+      "end": 2.14,
+      "clipStart": 1.67,
+      "clipEnd": 2.34,
+      "en": "Yeah.",
+      "zh": "對啊。",
+      "movie": "__cursor/assets/jordan-donnie/movie/02.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/02.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 3,
+      "start": 3.3,
+      "end": 4.0,
+      "clipStart": 3.15,
+      "clipEnd": 4.2,
+      "en": "It's a nice ride.",
+      "zh": "車不錯喔。",
+      "movie": "__cursor/assets/jordan-donnie/movie/03.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/03.mp3",
+      "grammar": "ride 在口語裡可以當名詞，指「車子」。「It's a nice ride.」就是稱讚對方的車很讚。",
+      "vocab": [
+        {
+          "w": "ride",
+          "type": "n.",
+          "zh": "（口語）車子、座駕",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-002.mp3"
+        }
+      ],
+      "highlights": [
+        "nice ride"
+      ],
+      "cardId": 1,
+      "card": {
+        "id": 1,
+        "cues": [
+          3
+        ],
+        "highlights": [
+          "nice ride"
+        ],
+        "items": [
+          {
+            "phrase": "nice ride",
+            "type": "口語稱讚",
+            "zh": "好車"
+          }
+        ],
+        "example": {
+          "en": "Nice ride! How long have you had it?",
+          "zh": "你這台車好帥喔！你買這台車多久了啊？"
+        },
+        "exampleTts": "__cursor/assets/jordan-donnie/tts/ex-01.mp3"
+      },
+      "explainAudio": "__cursor/assets/jordan-donnie/explain/card-01.mp3",
+      "explainDuration": 11
+    },
+    {
+      "id": 4,
+      "start": 4.2,
+      "end": 4.5,
+      "clipStart": 4.05,
+      "clipEnd": 4.7,
+      "en": "Thanks, man.",
+      "zh": "謝啦，兄弟。",
+      "movie": "__cursor/assets/jordan-donnie/movie/04.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/04.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 5,
+      "start": 5.1,
+      "end": 5.64,
+      "clipStart": 4.95,
+      "clipEnd": 5.84,
+      "en": "Donnie Azoff.",
+      "zh": "我是唐尼・艾佐夫。",
+      "movie": "__cursor/assets/jordan-donnie/movie/05.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/05.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 6,
+      "start": 6.18,
+      "end": 7.48,
+      "clipStart": 6.03,
+      "clipEnd": 7.52,
+      "en": "Hey, I'm Jordan Belfort.",
+      "zh": "嘿，我是喬丹・貝爾福。",
+      "movie": "__cursor/assets/jordan-donnie/movie/06.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/06.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 7,
+      "start": 7.52,
+      "end": 8.02,
+      "clipStart": 7.48,
+      "clipEnd": 8.22,
+      "en": "Nice to meet you.",
+      "zh": "幸會。",
+      "movie": "__cursor/assets/jordan-donnie/movie/07.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/07.mp3",
+      "grammar": "初次見面最常用的客套話，前面省略了「It's」。",
+      "vocab": [
+        {
+          "w": "Nice to meet you.",
+          "type": "口語",
+          "zh": "很高興認識你",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-003.mp3"
+        }
+      ],
+      "highlights": [
+        "Nice to meet you"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 8,
+      "start": 8.58,
+      "end": 10.3,
+      "clipStart": 8.43,
+      "clipEnd": 10.48,
+      "en": "You know, actually, I see that car around.",
+      "zh": "說真的，我常看到那台車。",
+      "movie": "__cursor/assets/jordan-donnie/movie/08.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/08.mp3",
+      "grammar": "「see ... around」表示在附近常常看到某人或某物。actually 用來帶出對方可能不知道的事。",
+      "vocab": [
+        {
+          "w": "see ... around",
+          "type": "片語",
+          "zh": "在附近常看到",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-004.mp3"
+        },
+        {
+          "w": "actually",
+          "type": "adv.",
+          "zh": "其實、說真的",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-005.mp3"
+        }
+      ],
+      "highlights": [
+        "I see that car around",
+        "see that car around"
+      ],
+      "cardId": 2,
+      "card": {
+        "id": 2,
+        "cues": [
+          8,
+          9
+        ],
+        "highlights": [
+          "see that car around",
+          "see it around"
+        ],
+        "items": [
+          {
+            "phrase": "see ... around",
+            "type": "口語用法",
+            "zh": "在附近碰到或看到"
+          }
+        ],
+        "example": {
+          "en": "I see you around a lot. Do you live nearby?",
+          "zh": "我常在這附近看到你耶，你住附近嗎？"
+        },
+        "exampleTts": "__cursor/assets/jordan-donnie/tts/ex-02.mp3"
+      },
+      "explainAudio": "__cursor/assets/jordan-donnie/explain/card-02.mp3",
+      "explainDuration": 12
+    },
+    {
+      "id": 9,
+      "start": 10.48,
+      "end": 11.52,
+      "clipStart": 10.33,
+      "clipEnd": 11.72,
+      "en": "I see it around a lot.",
+      "zh": "超常看到的。",
+      "movie": "__cursor/assets/jordan-donnie/movie/09.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/09.mp3",
+      "grammar": "句尾加 a lot 加強頻率，意思是「很常看到」。重複前一句是口語裡的強調手法。",
+      "vocab": [
+        {
+          "w": "a lot",
+          "type": "adv.",
+          "zh": "常常、很多次",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-006.mp3"
+        }
+      ],
+      "highlights": [
+        "around a lot",
+        "see it around"
+      ],
+      "cardId": 2,
+      "card": {
+        "id": 2,
+        "cues": [
+          8,
+          9
+        ],
+        "highlights": [
+          "see that car around",
+          "see it around"
+        ],
+        "items": [
+          {
+            "phrase": "see ... around",
+            "type": "口語用法",
+            "zh": "在附近碰到或看到"
+          }
+        ],
+        "example": {
+          "en": "I see you around a lot. Do you live nearby?",
+          "zh": "我常在這附近看到你耶，你住附近嗎？"
+        },
+        "exampleTts": "__cursor/assets/jordan-donnie/tts/ex-02.mp3"
+      },
+      "explainAudio": "__cursor/assets/jordan-donnie/explain/card-02.mp3",
+      "explainDuration": 12
+    },
+    {
+      "id": 10,
+      "start": 11.8,
+      "end": 12.32,
+      "clipStart": 11.65,
+      "clipEnd": 12.36,
+      "en": "Oh, yeah, where?",
+      "zh": "喔是喔，在哪？",
+      "movie": "__cursor/assets/jordan-donnie/movie/10.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/10.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 11,
+      "start": 12.36,
+      "end": 13.7,
+      "clipStart": 12.32,
+      "clipEnd": 13.9,
+      "en": "Yeah, I think we live in the same building.",
+      "zh": "對啊，我們應該住同一棟。",
+      "movie": "__cursor/assets/jordan-donnie/movie/11.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/11.mp3",
+      "grammar": "「I think ...」讓語氣比較委婉，不會講得太肯定。「the same + 名詞」表示同一個。",
+      "vocab": [
+        {
+          "w": "the same building",
+          "type": "片語",
+          "zh": "同一棟大樓",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-007.mp3"
+        }
+      ],
+      "highlights": [
+        "live in the same building"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 12,
+      "start": 14.2,
+      "end": 14.74,
+      "clipStart": 14.05,
+      "clipEnd": 14.94,
+      "en": "Oh, shit.",
+      "zh": "靠，真的假的。",
+      "movie": "__cursor/assets/jordan-donnie/movie/12.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/12.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 13,
+      "start": 14.98,
+      "end": 15.44,
+      "clipStart": 14.83,
+      "clipEnd": 15.52,
+      "en": "Yeah, yeah.",
+      "zh": "對對。",
+      "movie": "__cursor/assets/jordan-donnie/movie/13.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/13.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 14,
+      "start": 15.52,
+      "end": 16.02,
+      "clipStart": 15.44,
+      "clipEnd": 16.16,
+      "en": "Twelfth floor?",
+      "zh": "十二樓？",
+      "movie": "__cursor/assets/jordan-donnie/movie/14.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/14.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 15,
+      "start": 16.16,
+      "end": 16.72,
+      "clipStart": 16.02,
+      "clipEnd": 16.72,
+      "en": "Yeah, yeah, yeah.",
+      "zh": "對對對。",
+      "movie": "__cursor/assets/jordan-donnie/movie/15.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/15.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 16,
+      "start": 16.72,
+      "end": 17.36,
+      "clipStart": 16.72,
+      "clipEnd": 17.4,
+      "en": "What floor are you on?",
+      "zh": "你住幾樓？",
+      "movie": "__cursor/assets/jordan-donnie/movie/16.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/16.mp3",
+      "grammar": "問住在幾樓用「What floor are you on?」，介系詞要用 on，因為人是在樓層「上面」。",
+      "vocab": [
+        {
+          "w": "What floor are you on?",
+          "type": "句型",
+          "zh": "你住／在幾樓？",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-008.mp3"
+        }
+      ],
+      "highlights": [
+        "What floor are you on?"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 17,
+      "start": 17.4,
+      "end": 17.82,
+      "clipStart": 17.36,
+      "clipEnd": 18.02,
+      "en": "Fourth floor.",
+      "zh": "四樓。",
+      "movie": "__cursor/assets/jordan-donnie/movie/17.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/17.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 18,
+      "start": 18.22,
+      "end": 19.28,
+      "clipStart": 18.07,
+      "clipEnd": 19.36,
+      "en": "Yeah, I have two little kids.",
+      "zh": "對啊，我有兩個小鬼。",
+      "movie": "__cursor/assets/jordan-donnie/movie/18.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/18.mp3",
+      "grammar": "「little kids」是很口語的說法，指年紀還小的孩子，比 children 更隨性。",
+      "vocab": [
+        {
+          "w": "little kids",
+          "type": "片語",
+          "zh": "小小孩、年幼的孩子",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-009.mp3"
+        }
+      ],
+      "highlights": [
+        "two little kids"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 19,
+      "start": 19.36,
+      "end": 19.54,
+      "clipStart": 19.28,
+      "clipEnd": 19.62,
+      "en": "Right.",
+      "zh": "是喔。",
+      "movie": "__cursor/assets/jordan-donnie/movie/19.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/19.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 20,
+      "start": 19.62,
+      "end": 20.1,
+      "clipStart": 19.54,
+      "clipEnd": 20.3,
+      "en": "Ugly wife.",
+      "zh": "還有個醜老婆。",
+      "movie": "__cursor/assets/jordan-donnie/movie/20.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/20.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 21,
+      "start": 21.96,
+      "end": 22.92,
+      "clipStart": 21.81,
+      "clipEnd": 23.12,
+      "en": "What do you do, bro?",
+      "zh": "兄弟，你做哪行的？",
+      "movie": "__cursor/assets/jordan-donnie/movie/21.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/21.mp3",
+      "grammar": "「What do you do?」問的是職業，不是「你在做什麼」。bro 是男生之間很隨性的稱呼。",
+      "vocab": [
+        {
+          "w": "What do you do?",
+          "type": "句型",
+          "zh": "你是做什麼工作的？",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-010.mp3"
+        },
+        {
+          "w": "bro",
+          "type": "口語",
+          "zh": "老兄、兄弟",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-011.mp3"
+        }
+      ],
+      "highlights": [
+        "What do you do"
+      ],
+      "cardId": 3,
+      "card": {
+        "id": 3,
+        "cues": [
+          21
+        ],
+        "highlights": [
+          "What do you do"
+        ],
+        "items": [
+          {
+            "phrase": "What do you do?",
+            "type": "口語問句",
+            "zh": "你是做什麼工作的？"
+          }
+        ],
+        "example": {
+          "en": "I'm a nurse at the hospital. What do you do?",
+          "zh": "我在醫院當護理師，你是做什麼工作的？"
+        },
+        "exampleTts": "__cursor/assets/jordan-donnie/tts/ex-03.mp3"
+      },
+      "explainAudio": "__cursor/assets/jordan-donnie/explain/card-03.mp3",
+      "explainDuration": 11
+    },
+    {
+      "id": 22,
+      "start": 24.66,
+      "end": 25.72,
+      "clipStart": 24.51,
+      "clipEnd": 25.92,
+      "en": "What do you mean, what do I do?",
+      "zh": "什麼意思，我做哪行？",
+      "movie": "__cursor/assets/jordan-donnie/movie/22.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/22.mp3",
+      "grammar": "「What do you mean, ...?」用來反問對方的意思，常帶點疑惑或覺得對方問得奇怪。",
+      "vocab": [
+        {
+          "w": "What do you mean?",
+          "type": "句型",
+          "zh": "你是什麼意思？",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-012.mp3"
+        }
+      ],
+      "highlights": [
+        "What do you mean"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 23,
+      "start": 26.16,
+      "end": 27.12,
+      "clipStart": 26.01,
+      "clipEnd": 27.32,
+      "en": "For work, what do you do?",
+      "zh": "工作啊，你是做什麼的？",
+      "movie": "__cursor/assets/jordan-donnie/movie/23.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/23.mp3",
+      "grammar": "先說「For work」把話題限定在工作上，讓問題更清楚。這是口語裡常見的補充說明方式。",
+      "vocab": [
+        {
+          "w": "for work",
+          "type": "片語",
+          "zh": "工作方面、以工作來說",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-013.mp3"
+        }
+      ],
+      "highlights": [
+        "For work"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 24,
+      "start": 27.62,
+      "end": 28.46,
+      "clipStart": 27.47,
+      "clipEnd": 28.66,
+      "en": "I'm a stockbroker.",
+      "zh": "我是股票營業員。",
+      "movie": "__cursor/assets/jordan-donnie/movie/24.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/24.mp3",
+      "grammar": "介紹職業用「I'm a + 職業」，職業名詞前要加 a/an。",
+      "vocab": [
+        {
+          "w": "stockbroker",
+          "type": "n.",
+          "zh": "股票經紀人",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-014.mp3"
+        }
+      ],
+      "highlights": [
+        "stockbroker"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 25,
+      "start": 29.24,
+      "end": 29.56,
+      "clipStart": 29.09,
+      "clipEnd": 29.76,
+      "en": "Stockbroker?",
+      "zh": "股票營業員？",
+      "movie": "__cursor/assets/jordan-donnie/movie/25.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/25.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 26,
+      "start": 30.0,
+      "end": 30.32,
+      "clipStart": 29.85,
+      "clipEnd": 30.52,
+      "en": "Yeah.",
+      "zh": "對啊。",
+      "movie": "__cursor/assets/jordan-donnie/movie/26.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/26.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 27,
+      "start": 31.4,
+      "end": 32.0,
+      "clipStart": 31.25,
+      "clipEnd": 32.2,
+      "en": "Children's furniture.",
+      "zh": "我賣兒童家具。",
+      "movie": "__cursor/assets/jordan-donnie/movie/27.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/27.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 28,
+      "start": 32.38,
+      "end": 33.12,
+      "clipStart": 32.23,
+      "clipEnd": 33.32,
+      "en": "Oh, good for you.",
+      "zh": "喔，不錯啊。",
+      "movie": "__cursor/assets/jordan-donnie/movie/28.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/28.mp3",
+      "grammar": "「Good for you.」表示替對方高興。語氣不同時也可能帶一點敷衍或酸味。",
+      "vocab": [
+        {
+          "w": "Good for you.",
+          "type": "口語",
+          "zh": "真替你高興／不錯嘛",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-015.mp3"
+        }
+      ],
+      "highlights": [
+        "good for you"
+      ],
+      "cardId": 4,
+      "card": {
+        "id": 4,
+        "cues": [
+          28
+        ],
+        "highlights": [
+          "good for you"
+        ],
+        "items": [
+          {
+            "phrase": "Good for you!",
+            "type": "口語回應",
+            "zh": "真替你開心！"
+          }
+        ],
+        "example": {
+          "en": "You got the job you wanted? Good for you!",
+          "zh": "你想要的那份工作真的錄取你了喔？真替你開心耶！"
+        },
+        "exampleTts": "__cursor/assets/jordan-donnie/tts/ex-04.mp3"
+      },
+      "explainAudio": "__cursor/assets/jordan-donnie/explain/card-04.mp3",
+      "explainDuration": 13
+    },
+    {
+      "id": 29,
+      "start": 33.66,
+      "end": 34.26,
+      "clipStart": 33.51,
+      "clipEnd": 34.46,
+      "en": "It's all right.",
+      "zh": "還好啦。",
+      "movie": "__cursor/assets/jordan-donnie/movie/29.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/29.mp3",
+      "grammar": "「It's all right.」在這裡是謙虛地說「還好啦、普普通通」，不是在安慰人。",
+      "vocab": [
+        {
+          "w": "It's all right.",
+          "type": "口語",
+          "zh": "還可以、還好啦",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-016.mp3"
+        }
+      ],
+      "highlights": [
+        "It's all right"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 30,
+      "start": 35.28,
+      "end": 36.22,
+      "clipStart": 35.13,
+      "clipEnd": 36.42,
+      "en": "You make a lot of money?",
+      "zh": "你賺很多嗎？",
+      "movie": "__cursor/assets/jordan-donnie/movie/30.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/30.mp3",
+      "grammar": "口語常省略助動詞 Do，直接用直述句加上揚語調來發問。",
+      "vocab": [
+        {
+          "w": "make money",
+          "type": "片語",
+          "zh": "賺錢",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-017.mp3"
+        }
+      ],
+      "highlights": [
+        "make a lot of money"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 31,
+      "start": 38.1,
+      "end": 39.38,
+      "clipStart": 37.95,
+      "clipEnd": 39.58,
+      "en": "Yeah, I do all right for myself.",
+      "zh": "嗯，過得還算可以啦。",
+      "movie": "__cursor/assets/jordan-donnie/movie/31.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/31.mp3",
+      "grammar": "「do all right for oneself」是謙虛地說自己過得不錯、賺得還可以。",
+      "vocab": [
+        {
+          "w": "do all right for oneself",
+          "type": "片語",
+          "zh": "混得還不錯、收入還可以",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-018.mp3"
+        }
+      ],
+      "highlights": [
+        "do all right for myself"
+      ],
+      "cardId": 5,
+      "card": {
+        "id": 5,
+        "cues": [
+          31
+        ],
+        "highlights": [
+          "do all right for myself"
+        ],
+        "items": [
+          {
+            "phrase": "do all right for myself",
+            "type": "口語慣用語",
+            "zh": "我混得還不錯"
+          }
+        ],
+        "example": {
+          "en": "I do all right for myself as a photographer.",
+          "zh": "我現在是靠拍照維生，收入還算不錯啦。"
+        },
+        "exampleTts": "__cursor/assets/jordan-donnie/tts/ex-05.mp3"
+      },
+      "explainAudio": "__cursor/assets/jordan-donnie/explain/card-05.mp3",
+      "explainDuration": 12
+    },
+    {
+      "id": 32,
+      "start": 39.78,
+      "end": 41.18,
+      "clipStart": 39.63,
+      "clipEnd": 41.36,
+      "en": "I'm trying to put it together.",
+      "zh": "我正在試著把這些兜起來想。",
+      "movie": "__cursor/assets/jordan-donnie/movie/32.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/32.mp3",
+      "grammar": "「put it together」在這裡指把事情拼湊起來、想搞清楚。進行式表示正在努力理解。",
+      "vocab": [
+        {
+          "w": "put it together",
+          "type": "片語動詞",
+          "zh": "把線索拼湊起來、搞懂",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-019.mp3"
+        }
+      ],
+      "highlights": [
+        "put it together"
+      ],
+      "cardId": 6,
+      "card": {
+        "id": 6,
+        "cues": [
+          32
+        ],
+        "highlights": [
+          "put it together"
+        ],
+        "items": [
+          {
+            "phrase": "put it together",
+            "type": "動詞片語",
+            "zh": "把線索串起來"
+          }
+        ],
+        "example": {
+          "en": "I finally put it together when I saw the photo.",
+          "zh": "我看到那張照片，才終於把線索都串起來了。"
+        },
+        "exampleTts": "__cursor/assets/jordan-donnie/tts/ex-06.mp3"
+      },
+      "explainAudio": "__cursor/assets/jordan-donnie/explain/card-06.mp3",
+      "explainDuration": 12
+    },
+    {
+      "id": 33,
+      "start": 41.36,
+      "end": 42.6,
+      "clipStart": 41.21,
+      "clipEnd": 42.8,
+      "en": "You got your fucking nice car,",
+      "zh": "你開那種他媽的好車，",
+      "movie": "__cursor/assets/jordan-donnie/movie/33.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/33.mp3",
+      "grammar": "「You got ...」是 You have got 的口語縮略，意思就是「你有……」。",
+      "vocab": [
+        {
+          "w": "you got",
+          "type": "口語",
+          "zh": "你有（= you have）",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-020.mp3"
+        }
+      ],
+      "highlights": [
+        "You got"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 34,
+      "start": 42.8,
+      "end": 43.94,
+      "clipStart": 42.65,
+      "clipEnd": 43.94,
+      "en": "we live in the same building.",
+      "zh": "我們又住同一棟，",
+      "movie": "__cursor/assets/jordan-donnie/movie/34.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/34.mp3",
+      "grammar": "接續上一句，列出觀察到的事實。live in 後面接居住的地點。",
+      "vocab": [
+        {
+          "w": "live in",
+          "type": "片語",
+          "zh": "住在……",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-021.mp3"
+        }
+      ],
+      "highlights": [
+        "the same building"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 35,
+      "start": 43.94,
+      "end": 46.8,
+      "clipStart": 43.94,
+      "clipEnd": 47.0,
+      "en": "I just... I'm not understanding how much money you make.",
+      "zh": "我就是……搞不懂你到底賺多少。",
+      "movie": "__cursor/assets/jordan-donnie/movie/35.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/35.mp3",
+      "grammar": "「how much money you make」是間接問句，所以要用直述句語序，不能倒裝。用進行式 I'm not understanding 是口語，強調「我一直想不通」。",
+      "vocab": [
+        {
+          "w": "how much money you make",
+          "type": "句型",
+          "zh": "你賺多少錢（間接問句）",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-022.mp3"
+        }
+      ],
+      "highlights": [
+        "how much money you make"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 36,
+      "start": 48.7,
+      "end": 49.24,
+      "clipStart": 48.55,
+      "clipEnd": 49.44,
+      "en": "I don't know.",
+      "zh": "不知道耶。",
+      "movie": "__cursor/assets/jordan-donnie/movie/36.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/36.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 37,
+      "start": 49.56,
+      "end": 50.82,
+      "clipStart": 49.41,
+      "clipEnd": 51.02,
+      "en": "Seventy thousand last month.",
+      "zh": "上個月賺七萬吧。",
+      "movie": "__cursor/assets/jordan-donnie/movie/37.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/37.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 38,
+      "start": 51.2,
+      "end": 54.3,
+      "clipStart": 51.05,
+      "clipEnd": 54.5,
+      "en": "Get the fuck out of here.",
+      "zh": "少唬我了！",
+      "movie": "__cursor/assets/jordan-donnie/movie/38.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/38.mp3",
+      "grammar": "「Get out of here!」口語裡常表示「不會吧、少騙了」，是驚訝到不敢相信，不是真的叫人離開。",
+      "vocab": [
+        {
+          "w": "Get out of here!",
+          "type": "口語",
+          "zh": "不會吧！少唬我了！",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-023.mp3"
+        }
+      ],
+      "highlights": [],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 39,
+      "start": 54.68,
+      "end": 55.28,
+      "clipStart": 54.53,
+      "clipEnd": 55.48,
+      "en": "No, I'm serious.",
+      "zh": "不是，我說真的。",
+      "movie": "__cursor/assets/jordan-donnie/movie/39.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/39.mp3",
+      "grammar": "「I'm serious.」強調自己是認真的、沒在開玩笑。",
+      "vocab": [
+        {
+          "w": "I'm serious.",
+          "type": "口語",
+          "zh": "我是說真的",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-024.mp3"
+        }
+      ],
+      "highlights": [
+        "I'm serious"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 40,
+      "start": 55.7,
+      "end": 56.74,
+      "clipStart": 55.55,
+      "clipEnd": 56.94,
+      "en": "Yeah, no, I'm serious, too.",
+      "zh": "對啊，不是，我也是說真的。",
+      "movie": "__cursor/assets/jordan-donnie/movie/40.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/40.mp3",
+      "grammar": "「Yeah, no」是很道地的口語開頭，帶有「好啦，不過……」的語氣。句尾 too 表示「我也是」。",
+      "vocab": [
+        {
+          "w": "Yeah, no",
+          "type": "口語",
+          "zh": "嗯不是啦、好啦但是",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-025.mp3"
+        },
+        {
+          "w": "too",
+          "type": "adv.",
+          "zh": "也",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-026.mp3"
+        }
+      ],
+      "highlights": [
+        "Yeah, no"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 41,
+      "start": 57.36,
+      "end": 58.54,
+      "clipStart": 57.21,
+      "clipEnd": 58.74,
+      "en": "Seriously, how much money do you make?",
+      "zh": "說真的，你到底賺多少？",
+      "movie": "__cursor/assets/jordan-donnie/movie/41.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/41.mp3",
+      "grammar": "Seriously 放句首表示「說真的」，要求對方認真回答。後面接一般的直接問句。",
+      "vocab": [
+        {
+          "w": "seriously",
+          "type": "adv.",
+          "zh": "說真的、認真地",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-027.mp3"
+        }
+      ],
+      "highlights": [
+        "Seriously"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 42,
+      "start": 59.24,
+      "end": 60.44,
+      "clipStart": 59.09,
+      "clipEnd": 60.64,
+      "en": "I told you.",
+      "zh": "我跟你說啦。",
+      "movie": "__cursor/assets/jordan-donnie/movie/42.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/42.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 43,
+      "start": 60.88,
+      "end": 61.72,
+      "clipStart": 60.73,
+      "clipEnd": 61.8,
+      "en": "Seventy thousand.",
+      "zh": "七萬。",
+      "movie": "__cursor/assets/jordan-donnie/movie/43.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/43.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 44,
+      "start": 61.8,
+      "end": 64.82,
+      "clipStart": 61.72,
+      "clipEnd": 65.02,
+      "en": "Well, technically, seventy-two thousand last month.",
+      "zh": "呃，精確來說，上個月是七萬二。",
+      "movie": "__cursor/assets/jordan-donnie/movie/44.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/44.mp3",
+      "grammar": "technically 用來把數字或說法講得更精確，帶有「嚴格說起來」的意思。",
+      "vocab": [
+        {
+          "w": "technically",
+          "type": "adv.",
+          "zh": "嚴格來說、精確地說",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-028.mp3"
+        }
+      ],
+      "highlights": [
+        "technically"
+      ],
+      "cardId": 7,
+      "card": {
+        "id": 7,
+        "cues": [
+          44
+        ],
+        "highlights": [
+          "technically"
+        ],
+        "items": [
+          {
+            "phrase": "technically",
+            "type": "副詞",
+            "zh": "精確來說"
+          }
+        ],
+        "example": {
+          "en": "Technically, we sold ninety-eight tickets, not a hundred.",
+          "zh": "精確來說，我們賣了九十八張票，還差兩張才到一百張。"
+        },
+        "exampleTts": "__cursor/assets/jordan-donnie/tts/ex-07.mp3"
+      },
+      "explainAudio": "__cursor/assets/jordan-donnie/explain/card-07.mp3",
+      "explainDuration": 14
+    },
+    {
+      "id": 45,
+      "start": 65.12,
+      "end": 65.88,
+      "clipStart": 64.97,
+      "clipEnd": 66.08,
+      "en": "Something like that.",
+      "zh": "差不多那樣。",
+      "movie": "__cursor/assets/jordan-donnie/movie/45.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/45.mp3",
+      "grammar": "「Something like that.」放在句尾，表示「差不多是那樣」，讓語氣不會講死。",
+      "vocab": [
+        {
+          "w": "Something like that.",
+          "type": "口語",
+          "zh": "差不多那樣、大概啦",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-029.mp3"
+        }
+      ],
+      "highlights": [
+        "Something like that"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 46,
+      "start": 67.06,
+      "end": 68.88,
+      "clipStart": 66.91,
+      "clipEnd": 69.08,
+      "en": "You made 72 grand in one month?",
+      "zh": "你一個月賺了七萬二？",
+      "movie": "__cursor/assets/jordan-donnie/movie/46.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/46.mp3",
+      "grammar": "grand 是口語的「一千（美元）」，72 grand 就是七萬二。直述句加問號表示驚訝的確認。",
+      "vocab": [
+        {
+          "w": "grand",
+          "type": "n.",
+          "zh": "（口語）一千元",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-030.mp3"
+        },
+        {
+          "w": "in one month",
+          "type": "片語",
+          "zh": "一個月內",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-031.mp3"
+        }
+      ],
+      "highlights": [
+        "72 grand"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 47,
+      "start": 69.36,
+      "end": 69.8,
+      "clipStart": 69.21,
+      "clipEnd": 70.0,
+      "en": "Yeah.",
+      "zh": "對啊。",
+      "movie": "__cursor/assets/jordan-donnie/movie/47.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/47.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 48,
+      "start": 74.78,
+      "end": 75.64,
+      "clipStart": 74.63,
+      "clipEnd": 75.84,
+      "en": "I'll tell you what.",
+      "zh": "我跟你說喔。",
+      "movie": "__cursor/assets/jordan-donnie/movie/48.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/48.mp3",
+      "grammar": "「I'll tell you what.」用來帶出提議或條件，像中文的「這樣吧」。",
+      "vocab": [
+        {
+          "w": "I'll tell you what.",
+          "type": "口語",
+          "zh": "這樣吧、我跟你說",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-032.mp3"
+        }
+      ],
+      "highlights": [
+        "I'll tell you what"
+      ],
+      "cardId": 8,
+      "card": {
+        "id": 8,
+        "cues": [
+          48
+        ],
+        "highlights": [
+          "I'll tell you what"
+        ],
+        "items": [
+          {
+            "phrase": "I'll tell you what.",
+            "type": "提議句型",
+            "zh": "這樣好了"
+          }
+        ],
+        "example": {
+          "en": "I'll tell you what. You cook, and I'll do the dishes.",
+          "zh": "這樣好了，你來負責煮飯，我負責洗碗。"
+        },
+        "exampleTts": "__cursor/assets/jordan-donnie/tts/ex-08.mp3"
+      },
+      "explainAudio": "__cursor/assets/jordan-donnie/explain/card-08.mp3",
+      "explainDuration": 12
+    },
+    {
+      "id": 49,
+      "start": 77.22,
+      "end": 79.82,
+      "clipStart": 77.07,
+      "clipEnd": 79.86,
+      "en": "You show me a pay stub for $72,000 on it,",
+      "zh": "你拿一張寫著七萬二的薪資單給我看，",
+      "movie": "__cursor/assets/jordan-donnie/movie/49.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/49.mp3",
+      "grammar": "口語裡常省略 if，直接用「You show me ..., I ...」表示條件交換。pay stub 是薪資單。",
+      "vocab": [
+        {
+          "w": "pay stub",
+          "type": "n.",
+          "zh": "薪資單、薪資明細",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-033.mp3"
+        },
+        {
+          "w": "show sb sth",
+          "type": "句型",
+          "zh": "給某人看某物",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-034.mp3"
+        }
+      ],
+      "highlights": [
+        "pay stub"
+      ],
+      "cardId": 9,
+      "card": {
+        "id": 9,
+        "cues": [
+          49,
+          50
+        ],
+        "highlights": [
+          "pay stub"
+        ],
+        "items": [
+          {
+            "phrase": "pay stub",
+            "type": "職場名詞",
+            "zh": "薪資單"
+          }
+        ],
+        "example": {
+          "en": "Can you send me a copy of my pay stub from last month?",
+          "zh": "可以寄一份我上個月的薪資單給我嗎？"
+        },
+        "exampleTts": "__cursor/assets/jordan-donnie/tts/ex-09.mp3"
+      },
+      "explainAudio": "__cursor/assets/jordan-donnie/explain/card-09.mp3",
+      "explainDuration": 11
+    },
+    {
+      "id": 50,
+      "start": 79.86,
+      "end": 81.36,
+      "clipStart": 79.82,
+      "clipEnd": 81.56,
+      "en": "I quit my job right now and I work for you.",
+      "zh": "我現在馬上辭職，去跟你做事。",
+      "movie": "__cursor/assets/jordan-donnie/movie/50.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/50.mp3",
+      "grammar": "「quit my job」是辭職。用現在式 I quit、I work 表示「我就馬上這麼做」，語氣很果斷。",
+      "vocab": [
+        {
+          "w": "quit one's job",
+          "type": "片語",
+          "zh": "辭職",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-035.mp3"
+        },
+        {
+          "w": "work for sb",
+          "type": "片語",
+          "zh": "替某人工作",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-036.mp3"
+        }
+      ],
+      "highlights": [
+        "quit my job",
+        "work for you"
+      ],
+      "cardId": 9,
+      "card": {
+        "id": 9,
+        "cues": [
+          49,
+          50
+        ],
+        "highlights": [
+          "pay stub"
+        ],
+        "items": [
+          {
+            "phrase": "pay stub",
+            "type": "職場名詞",
+            "zh": "薪資單"
+          }
+        ],
+        "example": {
+          "en": "Can you send me a copy of my pay stub from last month?",
+          "zh": "可以寄一份我上個月的薪資單給我嗎？"
+        },
+        "exampleTts": "__cursor/assets/jordan-donnie/tts/ex-09.mp3"
+      },
+      "explainAudio": "__cursor/assets/jordan-donnie/explain/card-09.mp3",
+      "explainDuration": 11
+    },
+    {
+      "id": 51,
+      "start": 89.64,
+      "end": 90.62,
+      "clipStart": 89.49,
+      "clipEnd": 90.82,
+      "en": "Hey, Paulie, what's up?",
+      "zh": "嘿，保羅，怎樣？",
+      "movie": "__cursor/assets/jordan-donnie/movie/51.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/51.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 52,
+      "start": 91.46,
+      "end": 92.78,
+      "clipStart": 91.31,
+      "clipEnd": 92.92,
+      "en": "No, yeah, yeah. No, everything's fine.",
+      "zh": "沒有，對對。沒有啦，一切都好。",
+      "movie": "__cursor/assets/jordan-donnie/movie/52.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/52.mp3",
+      "grammar": "「No, yeah」這類矛盾的組合是口語的緩衝語。「Everything's fine.」用來安撫對方，表示沒事。",
+      "vocab": [
+        {
+          "w": "Everything's fine.",
+          "type": "口語",
+          "zh": "一切都沒事",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-037.mp3"
+        }
+      ],
+      "highlights": [
+        "everything's fine"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 53,
+      "start": 92.92,
+      "end": 93.9,
+      "clipStart": 92.78,
+      "clipEnd": 94.1,
+      "en": "Hey, listen, I quit.",
+      "zh": "嘿，聽著，我不幹了。",
+      "movie": "__cursor/assets/jordan-donnie/movie/53.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/53.mp3",
+      "grammar": "「Listen」放句首用來引起注意，接著要講重要的事。「I quit.」就是「我不幹了」。",
+      "vocab": [
+        {
+          "w": "listen",
+          "type": "口語",
+          "zh": "聽著（引起注意）",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-038.mp3"
+        },
+        {
+          "w": "I quit.",
+          "type": "口語",
+          "zh": "我不幹了、我辭職",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-039.mp3"
+        }
+      ],
+      "highlights": [
+        "I quit"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 54,
+      "start": 94.26,
+      "end": 95.78,
+      "clipStart": 94.11,
+      "clipEnd": 95.98,
+      "en": "And he did quit his job,",
+      "zh": "結果他真的辭職了，",
+      "movie": "__cursor/assets/jordan-donnie/movie/54.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/54.mp3",
+      "grammar": "「did + 原形動詞」是強調用法，表示「他還真的辭了」。",
+      "vocab": [
+        {
+          "w": "did + V",
+          "type": "句型",
+          "zh": "強調「真的做了」",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-040.mp3"
+        }
+      ],
+      "highlights": [
+        "he did quit"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 55,
+      "start": 96.52,
+      "end": 97.7,
+      "clipStart": 96.37,
+      "clipEnd": 97.76,
+      "en": "which I thought was a little weird.",
+      "zh": "我是覺得有點怪啦。",
+      "movie": "__cursor/assets/jordan-donnie/movie/55.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/55.mp3",
+      "grammar": "「which」引導非限定子句，指前面整件事。「a little weird」是委婉地說有點怪。",
+      "vocab": [
+        {
+          "w": "weird",
+          "type": "adj.",
+          "zh": "奇怪的",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-041.mp3"
+        },
+        {
+          "w": ", which ...",
+          "type": "句型",
+          "zh": "（指前面整件事）這件事……",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-042.mp3"
+        }
+      ],
+      "highlights": [
+        "a little weird"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 56,
+      "start": 97.76,
+      "end": 99.52,
+      "clipStart": 97.7,
+      "clipEnd": 99.6,
+      "en": "I mean, I just met this fucking guy.",
+      "zh": "我是說，我跟這傢伙他媽的才剛認識耶。",
+      "movie": "__cursor/assets/jordan-donnie/movie/56.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/56.mp3",
+      "grammar": "「I mean」用來補充說明或解釋前面的話。「just met」表示才剛認識。",
+      "vocab": [
+        {
+          "w": "I mean",
+          "type": "口語",
+          "zh": "我是說、我的意思是",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-043.mp3"
+        },
+        {
+          "w": "just met",
+          "type": "片語",
+          "zh": "才剛認識",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-044.mp3"
+        }
+      ],
+      "highlights": [
+        "I mean",
+        "I just met"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 57,
+      "start": 99.6,
+      "end": 100.56,
+      "clipStart": 99.52,
+      "clipEnd": 100.66,
+      "en": "Don't fucking tell Susan.",
+      "zh": "他媽的別跟蘇珊講。",
+      "movie": "__cursor/assets/jordan-donnie/movie/57.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/57.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 58,
+      "start": 100.66,
+      "end": 101.3,
+      "clipStart": 100.56,
+      "clipEnd": 101.4,
+      "en": "It's none of her business.",
+      "zh": "不關她的事。",
+      "movie": "__cursor/assets/jordan-donnie/movie/58.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/58.mp3",
+      "grammar": "「It's none of one's business.」表示某事跟某人無關，不用對方插手。",
+      "vocab": [
+        {
+          "w": "none of one's business",
+          "type": "片語",
+          "zh": "不關某人的事",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-045.mp3"
+        }
+      ],
+      "highlights": [
+        "none of her business"
+      ],
+      "cardId": 10,
+      "card": {
+        "id": 10,
+        "cues": [
+          58
+        ],
+        "highlights": [
+          "none of her business"
+        ],
+        "items": [
+          {
+            "phrase": "none of someone's business",
+            "type": "口語慣用語",
+            "zh": "不關某人的事"
+          }
+        ],
+        "example": {
+          "en": "I didn't ask how much he makes. It's none of my business.",
+          "zh": "我沒問他賺多少，反正這也不關我的事。"
+        },
+        "exampleTts": "__cursor/assets/jordan-donnie/tts/ex-10.mp3"
+      },
+      "explainAudio": "__cursor/assets/jordan-donnie/explain/card-10.mp3",
+      "explainDuration": 13
+    },
+    {
+      "id": 59,
+      "start": 101.4,
+      "end": 102.7,
+      "clipStart": 101.3,
+      "clipEnd": 102.76,
+      "en": "There were other things about him, too,",
+      "zh": "他身上還有其他怪地方，",
+      "movie": "__cursor/assets/jordan-donnie/movie/59.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/59.mp3",
+      "grammar": "「There were other things about him」用來帶出某人其他的特點。about 在這裡指「關於某人身上的」。",
+      "vocab": [
+        {
+          "w": "things about sb",
+          "type": "片語",
+          "zh": "某人身上的特點",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-046.mp3"
+        }
+      ],
+      "highlights": [
+        "other things about him"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 60,
+      "start": 102.76,
+      "end": 104.76,
+      "clipStart": 102.7,
+      "clipEnd": 104.88,
+      "en": "like his phosphorescent white teeth.",
+      "zh": "像是那口螢光般的白牙。",
+      "movie": "__cursor/assets/jordan-donnie/movie/60.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/60.mp3",
+      "grammar": "like 在這裡是「例如」，用來舉例。phosphorescent 原本指會發磷光的，這裡誇張地形容牙齒白到發亮。",
+      "vocab": [
+        {
+          "w": "phosphorescent",
+          "type": "adj.",
+          "zh": "發磷光的、亮到發光的",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-047.mp3"
+        },
+        {
+          "w": "like",
+          "type": "片語",
+          "zh": "例如、像是",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-048.mp3"
+        }
+      ],
+      "highlights": [
+        "phosphorescent white teeth"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 61,
+      "start": 104.88,
+      "end": 106.28,
+      "clipStart": 104.76,
+      "clipEnd": 106.3,
+      "en": "Wife! I gotta fucking deal with your wife?",
+      "zh": "老婆！我還他媽的要管你老婆喔？",
+      "movie": "__cursor/assets/jordan-donnie/movie/61.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/61.mp3",
+      "grammar": "gotta 是 have got to 的口語縮略，意思是「得、必須」。「deal with」指應付、處理某人或某事。",
+      "vocab": [
+        {
+          "w": "gotta",
+          "type": "口語",
+          "zh": "得、必須（= have got to）",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-049.mp3"
+        },
+        {
+          "w": "deal with",
+          "type": "片語動詞",
+          "zh": "應付、處理",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-050.mp3"
+        }
+      ],
+      "highlights": [
+        "deal with your wife"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 62,
+      "start": 106.3,
+      "end": 109.86,
+      "clipStart": 106.28,
+      "clipEnd": 110.06,
+      "en": "The fact that he wore horn-rims with clear lenses just to look more WASP-y.",
+      "zh": "還有他戴一副沒度數的粗框眼鏡，只為了看起來更像白人上流社會（WASP）。",
+      "movie": "__cursor/assets/jordan-donnie/movie/62.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/62.mp3",
+      "grammar": "「The fact that + 子句」用來說明一件具體事實。「just to + V」表示「只是為了……」。",
+      "vocab": [
+        {
+          "w": "the fact that ...",
+          "type": "句型",
+          "zh": "……這件事、……的事實",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-051.mp3"
+        },
+        {
+          "w": "horn-rims",
+          "type": "n.",
+          "zh": "角框眼鏡",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-052.mp3"
+        },
+        {
+          "w": "just to + V",
+          "type": "句型",
+          "zh": "只為了……",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-053.mp3"
+        }
+      ],
+      "highlights": [
+        "The fact that",
+        "just to look"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 63,
+      "start": 110.76,
+      "end": 112.3,
+      "clipStart": 110.61,
+      "clipEnd": 112.5,
+      "en": "And then there were these rumors.",
+      "zh": "然後還有那些傳聞。",
+      "movie": "__cursor/assets/jordan-donnie/movie/63.mp3",
+      "tts": "__cursor/assets/jordan-donnie/tts/63.mp3",
+      "grammar": "「And then」用來接著講下一件事，「there were + 複數名詞」表示過去存在某些東西。",
+      "vocab": [
+        {
+          "w": "rumor",
+          "type": "n.",
+          "zh": "謠言、傳聞",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-054.mp3"
+        },
+        {
+          "w": "and then",
+          "type": "片語",
+          "zh": "然後、再來",
+          "audio": "__cursor/assets/jordan-donnie/tts/w-055.mp3"
+        }
+      ],
+      "highlights": [
+        "these rumors"
+      ],
+      "cardId": null,
+      "card": null
+    }
+  ]
+}

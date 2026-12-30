@@ -68,6 +68,18 @@
       "sentences": 66,
       "blurb": "安娜和克斯托夫在雪林裡遇見會說話的雪人雪寶。逐句聽原音、對中文、學可愛又道地的日常口語。",
       "tagline": "安娜在雪林遇見愛抱抱的雪寶"
+    },
+    {
+      "id": "jordan-donnie",
+      "file": "data/jordan-donnie.json",
+      "title": "喬丹遇上唐尼",
+      "titleEn": "Jordan Meets Donnie",
+      "film": "華爾街之狼 The Wolf of Wall Street",
+      "year": 2013,
+      "duration": "1:54",
+      "sentences": 63,
+      "tagline": "唐尼看到薪資單後當場辭職",
+      "blurb": "停車場裡，賣兒童家具的唐尼認識了股票營業員喬丹，聽到他一個月賺七萬二，當場辭職要跟他做事。逐句聽原音、對中文、學日常寒暄與口語。"
     }
   ]
 }

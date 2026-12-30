@@ -493,6 +493,51 @@
       return src ? ' role="button" tabindex="0" data-src="' + esc(src) + '"' : "";
     }
 
+    function grammarHTML({ grammar, grammarViz: viz }) {
+      const fallback = () => `<p>${esc(grammar)}</p>`;
+      const hasText = value => typeof value === "string" && value.trim().length > 0;
+      if (!hasText(viz?.point) || !hasText(grammar)) return fallback();
+
+      const { type, chunks, reverse = false } = viz;
+      let diagram;
+      if (type === "time") {
+        const { phrase, when, meaning, start, end } = viz;
+        if (![phrase, when, meaning].every(hasText) ||
+            ![start, end].every(Number.isFinite) || start < 0 || end > 340 || start > end) return fallback();
+
+        diagram = `<div class="gv-time">
+          <b lang="en">${esc(phrase)}</b>
+          <div>${esc(when)} · ${esc(meaning)}</div>
+          <div class="gv-axis">
+            <svg viewBox="0 0 340 24" aria-hidden="true">
+              <path d="M0 12H339l-7 -6m7 6-7 6M32 6v12M170 6v12M302 6v12" stroke="currentColor" stroke-width="2" fill="none"/>
+              <line x1="${esc(start)}" x2="${esc(end)}" y1="12" y2="12" stroke="var(--gold)" stroke-width="10" stroke-linecap="round"/>
+            </svg>
+            <span>過去</span><span>現在</span><span>未來</span>
+          </div>
+        </div>`;
+      } else {
+        if (!["flow", "split", "modifier"].includes(type) || typeof reverse !== "boolean" ||
+            !Array.isArray(chunks) || (type === "flow" ? chunks.length < 2 : chunks.length !== 2) ||
+            !chunks.every(c => hasText(c?.zh) && hasText(c.en))) return fallback();
+
+        const blocks = chunks.map((c, i) => {
+          const noun = type === "modifier" && i === (reverse ? 0 : 1);
+          return `<div class="gv-block${noun ? " gv-noun" : ""}">
+            ${esc(c.zh)}<b lang="en">${esc(c.en)}</b>
+          </div>`;
+        });
+        diagram = `<div class="gv-${esc(type)}${reverse ? " gv-reverse" : ""}">${blocks.join("")}</div>`;
+      }
+
+      const notes = grammar.split(/\r?\n/).filter(hasText).map(line => `<div>${esc(line)}</div>`).join("");
+      return `<div class="gv">
+        <div class="gv-point"><span>一句重點</span>${esc(viz.point)}</div>
+        ${diagram}
+        <div class="gv-notes">${notes}</div>
+      </div>`;
+    }
+
     function sentenceHTML(s) {
       const rows = entries.map(v => `
         <div class="vw"${playable(v.audio)}>
@@ -507,7 +552,7 @@
           <span>例句</span> <b>${esc(example.en)}</b>
           <div>${esc(example.zh)}</div>
         </div>` : "";
-      return `<p>${esc(s.grammar)}</p><hr>${rows}${box}`;
+      return `${grammarHTML(s)}<hr>${rows}${box}`;
     }
 
     async function start() {

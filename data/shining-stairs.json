@@ -22,7 +22,7 @@
       "zh": "你有沒有想過，要是我沒盡到我的責任，我的前途會變成怎樣？",
       "movie": "__cursor/assets/shining-stairs/movie/01.mp3",
       "tts": "__cursor/assets/shining-stairs/tts/01.mp3",
-      "grammar": "if I were to + 原形動詞＝「假如我真的…」。這裡反問對方，有沒有想過他沒盡到責任會有什麼後果。",
+      "grammar": "1. Has it ever occurred to you 是「你有沒有想過」，occur to 是「（念頭）出現在腦中」。\n2. what would happen to my future 是「我的前途會怎樣」，這是他想的內容。\n3. if I were to 加原形動詞，是「萬一我真的…」，用來講不太可能、但很嚴重的假設。\n4. fail to 加原形動詞是「沒能做到」；live up to 是「達到期待、盡到（責任）」。",
       "vocab": [
         {
           "w": "if I were to",
@@ -77,7 +77,33 @@
         "exampleTts": "__cursor/assets/shining-stairs/tts/ex-01.mp3"
       },
       "explainAudio": "__cursor/assets/shining-stairs/explain/card-01.mp3",
-      "explainDuration": 16
+      "explainDuration": 16,
+      "grammarViz": {
+        "point": "先問「你有沒有想過」，再用 what 帶出想的內容，最後用 if 假設最糟的情況。",
+        "type": "flow",
+        "chunks": [
+          {
+            "zh": "你有沒有想過",
+            "en": "Has it ever occurred to you"
+          },
+          {
+            "zh": "會發生什麼事",
+            "en": "what would happen to my future"
+          },
+          {
+            "zh": "萬一我真的",
+            "en": "if I were to"
+          },
+          {
+            "zh": "沒做到",
+            "en": "fail to"
+          },
+          {
+            "zh": "盡到責任",
+            "en": "live up to my responsibilities"
+          }
+        ]
+      }
     },
     {
       "id": 2,
@@ -89,7 +115,7 @@
       "zh": "你有沒有想過？",
       "movie": "__cursor/assets/shining-stairs/movie/02.mp3",
       "tts": "__cursor/assets/shining-stairs/tts/02.mp3",
-      "grammar": "Has it ever occurred to you?＝「你有沒有想過？」省略前面提過的事，再追問一次，帶有責備的語氣。",
+      "grammar": "1. occurred to you 是「（念頭）出現在你腦中」，整句就是「你有沒有想過」。\n2. ever 在問句裡是「曾經」，意思是「有沒有過一次」。\n3. 後面的內容省略了，因為上一句已經講過。\n4. 再追問一次，帶有責備的語氣。",
       "vocab": [
         {
           "w": "occurred to you",
@@ -109,7 +135,21 @@
         "ever"
       ],
       "cardId": null,
-      "card": null
+      "card": null,
+      "grammarViz": {
+        "point": "把上一句後半省略，只留「你有沒有想過？」，再追問一次。",
+        "type": "flow",
+        "chunks": [
+          {
+            "zh": "有沒有",
+            "en": "Has it ever"
+          },
+          {
+            "zh": "出現在你腦中",
+            "en": "occurred to you"
+          }
+        ]
+      }
     },
     {
       "id": 3,
@@ -138,7 +178,7 @@
       "zh": "不要過來！",
       "movie": "__cursor/assets/shining-stairs/movie/04.mp3",
       "tts": "__cursor/assets/shining-stairs/tts/04.mp3",
-      "grammar": "stay away from + 人＝「離某人遠一點」。這裡是在警告對方別靠近。",
+      "grammar": "1. 句子用原形動詞 Stay 開頭，是在命令對方。\n2. stay away 是「待遠一點、別靠近」。\n3. from me 是「離我」，說明要遠離誰。",
       "vocab": [
         {
           "w": "Stay away from",
@@ -174,7 +214,21 @@
         "exampleTts": "__cursor/assets/shining-stairs/tts/ex-02.mp3"
       },
       "explainAudio": "__cursor/assets/shining-stairs/explain/card-02.mp3",
-      "explainDuration": 11
+      "explainDuration": 11,
+      "grammarViz": {
+        "point": "用原形動詞開頭下命令，叫對方離自己遠一點。",
+        "type": "flow",
+        "chunks": [
+          {
+            "zh": "待遠一點",
+            "en": "Stay away"
+          },
+          {
+            "zh": "離我",
+            "en": "from me"
+          }
+        ]
+      }
     },
     {
       "id": 5,
@@ -203,7 +257,7 @@
       "zh": "我只是想回我房間。",
       "movie": "__cursor/assets/shining-stairs/movie/06.mp3",
       "tts": "__cursor/assets/shining-stairs/tts/06.mp3",
-      "grammar": "I just want to…＝「我只是想…」。用 just 強調自己只想回房間，沒別的意思。",
+      "grammar": "1. just 放在動詞前面，表示「只是」，強調沒有別的意思。\n2. want to 加原形動詞，是「想要做某事」。\n3. go back to 是「回到（某個地方）」。",
       "vocab": [
         {
           "w": "just",
@@ -250,7 +304,29 @@
         "exampleTts": "__cursor/assets/shining-stairs/tts/ex-03.mp3"
       },
       "explainAudio": "__cursor/assets/shining-stairs/explain/card-03.mp3",
-      "explainDuration": 12
+      "explainDuration": 12,
+      "grammarViz": {
+        "point": "just 表示「只是」，再用 want to 說出自己想做的事。",
+        "type": "flow",
+        "chunks": [
+          {
+            "zh": "我只是",
+            "en": "I just"
+          },
+          {
+            "zh": "想要",
+            "en": "want to"
+          },
+          {
+            "zh": "回到",
+            "en": "go back to"
+          },
+          {
+            "zh": "我的房間",
+            "en": "my room"
+          }
+        ]
+      }
     },
     {
       "id": 7,
@@ -279,7 +355,7 @@
       "zh": "我現在很混亂。",
       "movie": "__cursor/assets/shining-stairs/movie/08.mp3",
       "tts": "__cursor/assets/shining-stairs/tts/08.mp3",
-      "grammar": "confused 形容人「搞不清楚狀況」，讓人一頭霧水的事則用 confusing。",
+      "grammar": "1. confused 形容人，表示自己一頭霧水。\n2. confusing 形容事情，表示那件事讓人搞不懂。\n3. very 放在形容詞前面，表示「很」。",
       "vocab": [
         {
           "w": "confused",
@@ -292,7 +368,21 @@
         "confused"
       ],
       "cardId": null,
-      "card": null
+      "card": null,
+      "grammarViz": {
+        "point": "confused 是「人自己搞不清楚」，讓人搞不清楚的事要用 confusing。",
+        "type": "split",
+        "chunks": [
+          {
+            "zh": "人很混亂",
+            "en": "I'm very confused."
+          },
+          {
+            "zh": "事情令人混亂",
+            "en": "The situation is confusing."
+          }
+        ]
+      }
     },
     {
       "id": 9,
@@ -304,7 +394,7 @@
       "zh": "我只是需要一點時間把事情想清楚。",
       "movie": "__cursor/assets/shining-stairs/movie/09.mp3",
       "tts": "__cursor/assets/shining-stairs/tts/09.mp3",
-      "grammar": "a chance to + 原形動詞＝「做某事的機會」。這裡是想要一點時間把事情想清楚。",
+      "grammar": "1. need 是「需要」，後面可以接名詞。\n2. a chance to 加原形動詞，是「做某事的機會」。\n3. think over 是「仔細想」，受詞 things 放在中間，變成 think things over。",
       "vocab": [
         {
           "w": "a chance to",
@@ -352,7 +442,25 @@
         "exampleTts": "__cursor/assets/shining-stairs/tts/ex-04.mp3"
       },
       "explainAudio": "__cursor/assets/shining-stairs/explain/card-04.mp3",
-      "explainDuration": 16
+      "explainDuration": 16,
+      "grammarViz": {
+        "point": "a chance to 加原形動詞，是「做某事的機會」。",
+        "type": "flow",
+        "chunks": [
+          {
+            "zh": "我只是需要",
+            "en": "I just need"
+          },
+          {
+            "zh": "一個機會",
+            "en": "a chance"
+          },
+          {
+            "zh": "把事情想清楚",
+            "en": "to think things over"
+          }
+        ]
+      }
     },
     {
       "id": 10,
@@ -364,7 +472,7 @@
       "zh": "你這輩子都有時間把事情想清楚。",
       "movie": "__cursor/assets/shining-stairs/movie/10.mp3",
       "tts": "__cursor/assets/shining-stairs/tts/10.mp3",
-      "grammar": "You’ve had 用現在完成式，從過去一路算到現在。說對方有一輩子的時間可以想，是在挖苦她早該想清楚了。",
+      "grammar": "1. You've 是 You have 的縮寫，have had 是現在完成式，從以前一直算到現在。\n2. your whole life 是「你的一生」。\n3. to think things over 說明這段時間是用來「把事情想清楚」的。\n4. 這句在挖苦她：你一輩子都有時間想，早該想清楚了。",
       "vocab": [
         {
           "w": "You've had",
@@ -414,7 +522,16 @@
         "exampleTts": "__cursor/assets/shining-stairs/tts/ex-05.mp3"
       },
       "explainAudio": "__cursor/assets/shining-stairs/explain/card-05.mp3",
-      "explainDuration": 16
+      "explainDuration": 16,
+      "grammarViz": {
+        "point": "You've had 用現在完成式，從過去一路算到現在：「你一直都有」。",
+        "type": "time",
+        "phrase": "You've had your whole life",
+        "when": "your whole life",
+        "meaning": "從過去到現在",
+        "start": 32,
+        "end": 170
+      }
     },
     {
       "id": 11,
@@ -426,7 +543,7 @@
       "zh": "現在再多給你幾分鐘又有什麼用？",
       "movie": "__cursor/assets/shining-stairs/movie/11.mp3",
       "tts": "__cursor/assets/shining-stairs/tts/11.mp3",
-      "grammar": "What good’s… 裡的 ’s 是 is，gonna 是 going to 的口語說法。整句反問「現在再多給你幾分鐘又有什麼用？」",
+      "grammar": "1. What good's 裡的 's 是 is 的縮寫。\n2. a few minutes more 是「再多幾分鐘」，more 放在後面是口語說法。\n3. gonna 是 going to 的口語說法。\n4. do you 在這裡是「對你有幫助」。\n5. 這句不是真的在問，而是說再多幾分鐘也沒用。",
       "vocab": [
         {
           "w": "What good",
@@ -481,7 +598,29 @@
         "exampleTts": "__cursor/assets/shining-stairs/tts/ex-06.mp3"
       },
       "explainAudio": "__cursor/assets/shining-stairs/explain/card-06.mp3",
-      "explainDuration": 12
+      "explainDuration": 12,
+      "grammarViz": {
+        "point": "What good's …? 是反問「…又有什麼用？」",
+        "type": "flow",
+        "chunks": [
+          {
+            "zh": "有什麼用",
+            "en": "What good's"
+          },
+          {
+            "zh": "再多幾分鐘",
+            "en": "a few minutes more"
+          },
+          {
+            "zh": "能帶給你",
+            "en": "gonna do you"
+          },
+          {
+            "zh": "現在",
+            "en": "now"
+          }
+        ]
+      }
     },
     {
       "id": 12,
@@ -527,7 +666,7 @@
       "zh": "不要傷害我！",
       "movie": "__cursor/assets/shining-stairs/movie/14.mp3",
       "tts": "__cursor/assets/shining-stairs/tts/14.mp3",
-      "grammar": "Don’t + 原形動詞可以用來懇求對方別做某件事。這裡是在求對方別傷害自己。",
+      "grammar": "1. Don't 是 do not 的縮寫，表示「不要」。\n2. Don't 後面的動詞用原形，所以是 hurt。\n3. 這裡是在懇求對方別傷害自己。",
       "vocab": [
         {
           "w": "hurt",
@@ -540,7 +679,25 @@
         "hurt"
       ],
       "cardId": null,
-      "card": null
+      "card": null,
+      "grammarViz": {
+        "point": "Don't 加原形動詞，用來請對方不要做某件事。",
+        "type": "flow",
+        "chunks": [
+          {
+            "zh": "不要",
+            "en": "Don't"
+          },
+          {
+            "zh": "傷害",
+            "en": "hurt"
+          },
+          {
+            "zh": "我",
+            "en": "me"
+          }
+        ]
+      }
     },
     {
       "id": 15,
@@ -552,7 +709,7 @@
       "zh": "我不會傷害你。",
       "movie": "__cursor/assets/shining-stairs/movie/15.mp3",
       "tts": "__cursor/assets/shining-stairs/tts/15.mp3",
-      "grammar": "I’m not gonna…＝「我不會…」。這裡聽起來像是在保證自己不會動手。",
+      "grammar": "1. I'm 是 I am 的縮寫。\n2. gonna 是 going to 的口語說法，表示接下來要做的事。\n3. not 放在 gonna 前面，表示「不會」。\n4. 字面上像在保證，但接下來他就露出真面目。",
       "vocab": [
         {
           "w": "I'm not gonna",
@@ -565,7 +722,25 @@
         "I'm not gonna"
       ],
       "cardId": null,
-      "card": null
+      "card": null,
+      "grammarViz": {
+        "point": "I'm not gonna… 是「我不會…」，聽起來像在保證。",
+        "type": "flow",
+        "chunks": [
+          {
+            "zh": "我",
+            "en": "I'm"
+          },
+          {
+            "zh": "不會",
+            "en": "not gonna"
+          },
+          {
+            "zh": "傷害你",
+            "en": "hurt you"
+          }
+        ]
+      }
     },
     {
       "id": 16,
@@ -628,7 +803,7 @@
       "zh": "親愛的，我生命中的光芒。",
       "movie": "__cursor/assets/shining-stairs/movie/19.mp3",
       "tts": "__cursor/assets/shining-stairs/tts/19.mp3",
-      "grammar": "light of my life 直譯是「我生命中的光」，是很親暱的稱呼。這裡連用兩個暱稱，聽起來反而讓人不安。",
+      "grammar": "1. Darling 是「親愛的」。\n2. light 是「光」，of my life 說明是「我生命中的」光。\n3. 英文的 of… 放在名詞後面，中文則放在前面。\n4. 連叫兩個暱稱，聽起來很親密，在這場戲裡反而讓人不安。",
       "vocab": [
         {
           "w": "Darling",
@@ -676,7 +851,22 @@
         "exampleTts": "__cursor/assets/shining-stairs/tts/ex-07.mp3"
       },
       "explainAudio": "__cursor/assets/shining-stairs/explain/card-07.mp3",
-      "explainDuration": 16
+      "explainDuration": 16,
+      "grammarViz": {
+        "point": "light of my life 是「我生命中的光」，是很親暱的稱呼。",
+        "type": "modifier",
+        "chunks": [
+          {
+            "zh": "光芒",
+            "en": "light"
+          },
+          {
+            "zh": "我生命中的",
+            "en": "of my life"
+          }
+        ],
+        "reverse": true
+      }
     },
     {
       "id": 20,
@@ -705,7 +895,7 @@
       "zh": "你沒讓我把話說完。",
       "movie": "__cursor/assets/shining-stairs/movie/21.mp3",
       "tts": "__cursor/assets/shining-stairs/tts/21.mp3",
-      "grammar": "let + 人 + 原形動詞＝「讓某人做…」。這裡是在怪對方沒讓他把話說完。",
+      "grammar": "1. didn't 是 did not，表示過去沒有。\n2. let 後面先接受詞 me（我），再接原形動詞 finish。\n3. let 後面的動詞不加 to，所以是 finish，不是 to finish。\n4. finish my sentence 是「把我的話說完」。",
       "vocab": [
         {
           "w": "let me finish",
@@ -753,7 +943,29 @@
         "exampleTts": "__cursor/assets/shining-stairs/tts/ex-08.mp3"
       },
       "explainAudio": "__cursor/assets/shining-stairs/explain/card-08.mp3",
-      "explainDuration": 11
+      "explainDuration": 11,
+      "grammarViz": {
+        "point": "let 加某人再加原形動詞，是「讓某人做某事」。",
+        "type": "flow",
+        "chunks": [
+          {
+            "zh": "你沒有",
+            "en": "You didn't"
+          },
+          {
+            "zh": "讓我",
+            "en": "let me"
+          },
+          {
+            "zh": "說完",
+            "en": "finish"
+          },
+          {
+            "zh": "我的話",
+            "en": "my sentence"
+          }
+        ]
+      }
     },
     {
       "id": 22,
@@ -765,7 +977,7 @@
       "zh": "我說，我不會傷害你。",
       "movie": "__cursor/assets/shining-stairs/movie/22.mp3",
       "tts": "__cursor/assets/shining-stairs/tts/22.mp3",
-      "grammar": "I said 後面直接重複原話，語氣像「我都說了…」，透出不耐煩。",
+      "grammar": "1. I said 是「我說過」。\n2. 逗號後面是他重複的原話。\n3. 這樣說透出不耐煩，好像在怪對方沒聽清楚。",
       "vocab": [
         {
           "w": "I said",
@@ -807,7 +1019,21 @@
         "exampleTts": "__cursor/assets/shining-stairs/tts/ex-09.mp3"
       },
       "explainAudio": "__cursor/assets/shining-stairs/explain/card-09.mp3",
-      "explainDuration": 15
+      "explainDuration": 15,
+      "grammarViz": {
+        "point": "I said 後面重複自己剛才說過的話，有「我都說了」的意思。",
+        "type": "flow",
+        "chunks": [
+          {
+            "zh": "我說過",
+            "en": "I said,"
+          },
+          {
+            "zh": "我不會傷害你",
+            "en": "I'm not gonna hurt you."
+          }
+        ]
+      }
     },
     {
       "id": 23,
@@ -819,7 +1045,7 @@
       "zh": "我只是要把你的腦袋敲開。",
       "movie": "__cursor/assets/shining-stairs/movie/23.mp3",
       "tts": "__cursor/assets/shining-stairs/tts/23.mp3",
-      "grammar": "just 把殘暴的威脅說得像件小事，和前一句「不會傷害你」形成強烈反差。",
+      "grammar": "1. gonna 是 going to，表示「打算要」。\n2. bash … in 是「把…敲開、敲爛」。\n3. your brains 是「你的腦袋」。\n4. just 在這裡不是安慰，而是把可怕的事說得很輕。",
       "vocab": [
         {
           "w": "bash your brains in",
@@ -861,7 +1087,21 @@
         "exampleTts": "__cursor/assets/shining-stairs/tts/ex-09.mp3"
       },
       "explainAudio": "__cursor/assets/shining-stairs/explain/card-09.mp3",
-      "explainDuration": 15
+      "explainDuration": 15,
+      "grammarViz": {
+        "point": "just 把殘暴的威脅說得像小事，和前一句「不會傷害你」形成反差。",
+        "type": "split",
+        "chunks": [
+          {
+            "zh": "他說不會傷害你",
+            "en": "I'm not gonna hurt you."
+          },
+          {
+            "zh": "其實要敲開你的腦袋",
+            "en": "I'm just gonna bash your brains in."
+          }
+        ]
+      }
     },
     {
       "id": 24,
@@ -873,7 +1113,7 @@
       "zh": "我要把它整個敲爛。",
       "movie": "__cursor/assets/shining-stairs/movie/24.mp3",
       "tts": "__cursor/assets/shining-stairs/tts/24.mp3",
-      "grammar": "’em 是 them 的弱讀，指上一句的 brains。right 在這裡加強語氣，表示要狠狠地砸下去。",
+      "grammar": "1. 'em 是 them 的口語說法，指上一句的 brains。\n2. bash … in 的受詞放在中間，所以是 bash 'em … in。\n3. right 在這裡不是「右邊」，而是加強語氣「直接、狠狠地」。\n4. the fuck 是粗話，用來加強語氣。",
       "vocab": [
         {
           "w": "'em",
@@ -893,7 +1133,29 @@
         "right"
       ],
       "cardId": null,
-      "card": null
+      "card": null,
+      "grammarViz": {
+        "point": "'em 就是 them，指上一句的 brains；right 加強語氣，表示「狠狠地」。",
+        "type": "flow",
+        "chunks": [
+          {
+            "zh": "我要",
+            "en": "I'm gonna"
+          },
+          {
+            "zh": "把它們敲",
+            "en": "bash 'em"
+          },
+          {
+            "zh": "狠狠地",
+            "en": "right the fuck"
+          },
+          {
+            "zh": "進去",
+            "en": "in"
+          }
+        ]
+      }
     },
     {
       "id": 25,
@@ -1007,7 +1269,7 @@
       "zh": "別再揮球棒了。",
       "movie": "__cursor/assets/shining-stairs/movie/31.mp3",
       "tts": "__cursor/assets/shining-stairs/tts/31.mp3",
-      "grammar": "stop + V-ing＝「停止正在做的事」。這裡是要她別再揮球棒。",
+      "grammar": "1. Stop 是「停止」。\n2. stop 後面如果接一個動作，要用 -ing 形式，所以是 swinging。\n3. swinging 是 swing（揮）加上 -ing。",
       "vocab": [
         {
           "w": "Stop swinging",
@@ -1055,7 +1317,25 @@
         "exampleTts": "__cursor/assets/shining-stairs/tts/ex-10.mp3"
       },
       "explainAudio": "__cursor/assets/shining-stairs/explain/card-10.mp3",
-      "explainDuration": 11
+      "explainDuration": 11,
+      "grammarViz": {
+        "point": "stop 加動詞 -ing，是「停止正在做的事」。",
+        "type": "flow",
+        "chunks": [
+          {
+            "zh": "停止",
+            "en": "Stop"
+          },
+          {
+            "zh": "揮動",
+            "en": "swinging"
+          },
+          {
+            "zh": "球棒",
+            "en": "the bat"
+          }
+        ]
+      }
     },
     {
       "id": 32,
@@ -1084,7 +1364,7 @@
       "zh": "把球棒放下，溫蒂。",
       "movie": "__cursor/assets/shining-stairs/movie/33.mp3",
       "tts": "__cursor/assets/shining-stairs/tts/33.mp3",
-      "grammar": "put down 可以把受詞放在中間。換成代名詞 it 時，就得說 put it down。",
+      "grammar": "1. put down 是「放下」。\n2. the bat 是名詞，可以放在 put 和 down 中間，也可以說 put down the bat。\n3. 換成代名詞 it 時，一定要放中間：put it down，不能說 put down it。\n4. Wendy 是在叫她的名字。",
       "vocab": [
         {
           "w": "Put the bat down",
@@ -1119,7 +1399,21 @@
         "exampleTts": "__cursor/assets/shining-stairs/tts/ex-11.mp3"
       },
       "explainAudio": "__cursor/assets/shining-stairs/explain/card-11.mp3",
-      "explainDuration": 11
+      "explainDuration": 11,
+      "grammarViz": {
+        "point": "put down 可以把東西放在中間；換成 it 時，一定要放中間。",
+        "type": "split",
+        "chunks": [
+          {
+            "zh": "名詞放中間",
+            "en": "Put the bat down."
+          },
+          {
+            "zh": "代名詞也放中間",
+            "en": "Put it down."
+          }
+        ]
+      }
     },
     {
       "id": 34,
@@ -1148,7 +1442,7 @@
       "zh": "溫蒂，把球棒給我。",
       "movie": "__cursor/assets/shining-stairs/movie/35.mp3",
       "tts": "__cursor/assets/shining-stairs/tts/35.mp3",
-      "grammar": "give + 人 + 東西＝「把某物給某人」。這裡直接用原形動詞開頭，命令她交出球棒。",
+      "grammar": "1. 句子用原形動詞 give 開頭，是在命令對方。\n2. me 是「我」，放在 give 後面，表示東西要給誰。\n3. the bat 是「那支球棒」，是要交出的東西。\n4. Wendy 是叫她的名字。",
       "vocab": [
         {
           "w": "give me the bat",
@@ -1183,7 +1477,25 @@
         "exampleTts": "__cursor/assets/shining-stairs/tts/ex-12.mp3"
       },
       "explainAudio": "__cursor/assets/shining-stairs/explain/card-12.mp3",
-      "explainDuration": 10
+      "explainDuration": 10,
+      "grammarViz": {
+        "point": "give 後面先說給誰，再說給什麼東西。",
+        "type": "flow",
+        "chunks": [
+          {
+            "zh": "給",
+            "en": "give"
+          },
+          {
+            "zh": "我",
+            "en": "me"
+          },
+          {
+            "zh": "球棒",
+            "en": "the bat"
+          }
+        ]
+      }
     },
     {
       "id": 36,

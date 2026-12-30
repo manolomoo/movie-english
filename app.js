@@ -386,8 +386,15 @@
       current = s;
     }
 
+    function disableNativeCaptions() {
+      for (const module of ["captions", "cc"]) {
+        try { player.unloadModule?.(module); } catch (_) { /* Optional YouTube module */ }
+      }
+    }
+
     function stateChanged({data}) {
       if (failed || !ready) return;
+      disableNativeCaptions();
       clearInterval(timer);
       if (data === 1) {
         if (audio.hasAttribute("src")) stopAudio();
@@ -444,6 +451,7 @@
                 if (failed) return;
                 clearTimeout(timeout);
                 ready = true;
+                disableNativeCaptions();
 
                 videoCall("setPlaybackRate", Number(pref.rate));
                 if (pending) { const target = pending; pending = null; seek(target); }

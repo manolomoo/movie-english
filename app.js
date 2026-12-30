@@ -496,7 +496,8 @@
     function grammarHTML({ grammar, grammarViz: viz }) {
       const fallback = () => `<p>${esc(grammar)}</p>`;
       const hasText = value => typeof value === "string" && value.trim().length > 0;
-      if (!hasText(viz?.point) || !hasText(grammar)) return fallback();
+      if (!hasText(grammar)) return "";
+      if (!hasText(viz?.point)) return fallback();
 
       const { type, chunks, reverse = false } = viz;
       let diagram;
@@ -544,7 +545,7 @@
           <b>${esc(v.name)}</b>
           ${v.ipa ? `<span class="ipa">${esc(v.ipa)}</span>` : ""}
           <span class="tag">${esc(v.type || "")}</span>
-          <div class="definition">${esc(v.zh || "")}</div>
+          <span class="definition">${esc(v.zh || "")}</span>
         </div>`).join("");
       const example = s.card?.example;
       const box = example ? `
@@ -552,7 +553,7 @@
           <span>例句</span> <b>${esc(example.en)}</b>
           <div>${esc(example.zh)}</div>
         </div>` : "";
-      return `${grammarHTML(s)}<hr>${rows}${box}`;
+      return [rows + box, grammarHTML(s)].filter(Boolean).join("<hr>");
     }
 
     async function start() {

@@ -425,11 +425,6 @@
         ],
         "items": [
           {
-            "phrase": "a chance to + V",
-            "type": "句型",
-            "zh": "做……的機會"
-          },
-          {
             "phrase": "think things over",
             "type": "片語動詞",
             "zh": "把事情仔細想一想"
@@ -580,11 +575,6 @@
           "a few minutes more"
         ],
         "items": [
-          {
-            "phrase": "What good is ...?",
-            "type": "句型",
-            "zh": "……又有什麼用？"
-          },
           {
             "phrase": "gonna",
             "type": "口語",
@@ -1002,11 +992,6 @@
         ],
         "items": [
           {
-            "phrase": "I said, ...",
-            "type": "口語",
-            "zh": "我說了……；我都說了……"
-          },
-          {
             "phrase": "bash someone's brains in",
             "type": "片語",
             "zh": "把某人的腦袋敲開"
@@ -1073,11 +1058,6 @@
             "phrase": "I said, ...",
             "type": "口語",
             "zh": "我說了……；我都說了……"
-          },
-          {
-            "phrase": "bash someone's brains in",
-            "type": "片語",
-            "zh": "把某人的腦袋敲開"
           }
         ],
         "example": {

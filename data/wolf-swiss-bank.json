@@ -1,0 +1,1913 @@
+{
+  "id": "wolf-swiss-bank",
+  "title": "瑞士銀行的秘密",
+  "titleEn": "The Swiss Bank Scene",
+  "film": "華爾街之狼 The Wolf of Wall Street",
+  "year": 2013,
+  "duration": "3:06",
+  "youtube": "https://www.youtube.com/watch?v=ndTbiDQjbiE",
+  "youtubeId": "ndTbiDQjbiE",
+  "youtubeShort": "https://youtu.be/ndTbiDQjbiE",
+  "sourceTitle": "The Wolf of Wall Street - Swiss Bank scene",
+  "channel": "Adam",
+  "sentenceCount": 57,
+  "sentences": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 1.92,
+      "clipStart": 0,
+      "clipEnd": 2.12,
+      "en": "Jordan Belfort, at last.",
+      "zh": "喬登·貝爾福，終於見到你了。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/01.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/01.mp3",
+      "grammar": "at last 表示「終於」，常用在等了很久終於見到某人或某事發生，語氣比 finally 更有「可等到了」的感覺。",
+      "vocab": [
+        {
+          "w": "at last",
+          "type": "片語",
+          "zh": "終於",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-001.mp3"
+        },
+        {
+          "w": "finally",
+          "type": "adv.",
+          "zh": "終於（較中性）",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-002.mp3"
+        }
+      ],
+      "highlights": [
+        "at last"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 2,
+      "start": 2.64,
+      "end": 4.5,
+      "clipStart": 2.49,
+      "clipEnd": 4.7,
+      "en": "Nicholas has told me so much about you.",
+      "zh": "尼可拉斯跟我提過你好多次了。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/02.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/02.mp3",
+      "grammar": "tell someone so much about someone＝「跟某人提過某人很多事」，見面寒暄時常用來表示久仰。",
+      "vocab": [
+        {
+          "w": "tell ... about ...",
+          "type": "片語",
+          "zh": "跟……提到……",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-003.mp3"
+        },
+        {
+          "w": "so much",
+          "type": "片語",
+          "zh": "很多",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-004.mp3"
+        }
+      ],
+      "highlights": [
+        "told me so much about you"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 3,
+      "start": 5.58,
+      "end": 7,
+      "clipStart": 5.43,
+      "clipEnd": 7.2,
+      "en": "Jordan, Jean-Jacques Saurel.",
+      "zh": "喬登，這位是尚－傑克·索雷爾。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/03.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/03.mp3",
+      "grammar": "介紹別人時可以直接說名字，省略 This is。這裡是旁人替喬登介紹銀行家。",
+      "vocab": [
+        {
+          "w": "introduce",
+          "type": "v.",
+          "zh": "介紹",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-005.mp3"
+        }
+      ],
+      "highlights": [
+        "Jean-Jacques Saurel"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 4,
+      "start": 7.42,
+      "end": 8.86,
+      "clipStart": 7.27,
+      "clipEnd": 8.86,
+      "en": "Pleasure to make your acquaintance.",
+      "zh": "很高興認識你。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/04.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/04.mp3",
+      "grammar": "Pleasure to make your acquaintance. 是很正式的「很高興認識你」，比 Nice to meet you 更客氣、更有距離感。",
+      "vocab": [
+        {
+          "w": "acquaintance",
+          "type": "n.",
+          "zh": "認識的人；相識",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-006.mp3"
+        },
+        {
+          "w": "pleasure",
+          "type": "n.",
+          "zh": "榮幸；愉快",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-007.mp3"
+        }
+      ],
+      "highlights": [
+        "Pleasure to make your acquaintance"
+      ],
+      "cardId": 1,
+      "card": {
+        "id": 1,
+        "cues": [
+          4
+        ],
+        "highlights": [
+          "Pleasure to make your acquaintance"
+        ],
+        "items": [
+          {
+            "phrase": "Pleasure to make your acquaintance.",
+            "type": "正式寒暄",
+            "zh": "很高興認識你。"
+          }
+        ],
+        "example": {
+          "en": "Pleasure to make your acquaintance, Mr. Chen.",
+          "zh": "很高興認識您，陳先生。"
+        },
+        "exampleTts": "__cursor/assets/wolf-swiss-bank/tts/ex-01.mp3"
+      },
+      "explainAudio": "__cursor/assets/wolf-swiss-bank/explain/card-01.mp3",
+      "explainDuration": 13
+    },
+    {
+      "id": 5,
+      "start": 8.86,
+      "end": 9.32,
+      "clipStart": 8.86,
+      "clipEnd": 9.52,
+      "en": "Nice to meet you.",
+      "zh": "幸會。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/05.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/05.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 6,
+      "start": 10.46,
+      "end": 11.16,
+      "clipStart": 10.31,
+      "clipEnd": 11.36,
+      "en": "It's a joke.",
+      "zh": "開玩笑的啦。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/06.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/06.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 7,
+      "start": 11.94,
+      "end": 13.56,
+      "clipStart": 11.79,
+      "clipEnd": 13.76,
+      "en": "You'll understand when you're in the fucking seat.",
+      "zh": "等你坐上那個位置就懂了。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/07.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/07.mp3",
+      "grammar": "when you're in the fucking seat 指「等你坐到那個位置」，seat 在這裡指某個職位或處境。",
+      "vocab": [
+        {
+          "w": "seat",
+          "type": "n.",
+          "zh": "座位；位置",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-008.mp3"
+        },
+        {
+          "w": "understand",
+          "type": "v.",
+          "zh": "理解",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-009.mp3"
+        }
+      ],
+      "highlights": [
+        "in the fucking seat"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 8,
+      "start": 14.14,
+      "end": 15.98,
+      "clipStart": 13.99,
+      "clipEnd": 16.1,
+      "en": "You need a bigger couch. For guests.",
+      "zh": "你們需要一張大一點的沙發，給客人坐的。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/08.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/08.mp3",
+      "grammar": "need a bigger + 名詞＝「需要更大的……」。For guests 補充用途：給客人用的。",
+      "vocab": [
+        {
+          "w": "bigger",
+          "type": "adj.",
+          "zh": "更大的",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-010.mp3"
+        },
+        {
+          "w": "guest",
+          "type": "n.",
+          "zh": "客人",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-011.mp3"
+        }
+      ],
+      "highlights": [
+        "a bigger couch"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 9,
+      "start": 16.1,
+      "end": 17.46,
+      "clipStart": 15.98,
+      "clipEnd": 17.64,
+      "en": "Yeah, yeah, yeah. I don't understand. I'm sorry.",
+      "zh": "對、對、對。我聽不懂，不好意思。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/09.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/09.mp3",
+      "grammar": "I don't understand. 表示沒聽懂；I'm sorry. 在這裡是禮貌地表示困惑，不一定是道歉。",
+      "vocab": [
+        {
+          "w": "I don't understand.",
+          "type": "口語",
+          "zh": "我聽不懂。",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-012.mp3"
+        }
+      ],
+      "highlights": [
+        "I don't understand"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 10,
+      "start": 17.64,
+      "end": 20.28,
+      "clipStart": 17.49,
+      "clipEnd": 20.48,
+      "en": "I'm curious about your bank secrecy laws here.",
+      "zh": "我對你們這裡的銀行保密法很好奇。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/10.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/10.mp3",
+      "grammar": "be curious about + 名詞＝「對……感到好奇」，比直接問更委婉，適合開場切入話題。",
+      "vocab": [
+        {
+          "w": "be curious about",
+          "type": "片語",
+          "zh": "對……好奇",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-013.mp3"
+        },
+        {
+          "w": "secrecy",
+          "type": "n.",
+          "zh": "保密",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-014.mp3"
+        },
+        {
+          "w": "bank secrecy laws",
+          "type": "片語",
+          "zh": "銀行保密法",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-015.mp3"
+        }
+      ],
+      "highlights": [
+        "curious about",
+        "bank secrecy laws"
+      ],
+      "cardId": 2,
+      "card": {
+        "id": 2,
+        "cues": [
+          10
+        ],
+        "highlights": [
+          "curious about"
+        ],
+        "items": [
+          {
+            "phrase": "be curious about ...",
+            "type": "片語",
+            "zh": "對……感到好奇"
+          }
+        ],
+        "example": {
+          "en": "I'm curious about how this new policy works.",
+          "zh": "我很好奇這項新政策是怎麼運作的。"
+        },
+        "exampleTts": "__cursor/assets/wolf-swiss-bank/tts/ex-02.mp3"
+      },
+      "explainAudio": "__cursor/assets/wolf-swiss-bank/explain/card-02.mp3",
+      "explainDuration": 12
+    },
+    {
+      "id": 11,
+      "start": 22.8,
+      "end": 25.16,
+      "clipStart": 22.65,
+      "clipEnd": 25.34,
+      "en": "Uh... wait. Yes. Excusez-moi, Jordan.",
+      "zh": "呃……等等。好的。不好意思，喬登。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/11.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/11.mp3",
+      "grammar": "Excusez-moi 是法語「不好意思、失陪」，用來打斷或引起注意，語氣禮貌。",
+      "vocab": [
+        {
+          "w": "Excusez-moi",
+          "type": "法語",
+          "zh": "不好意思；失陪",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-016.mp3"
+        }
+      ],
+      "highlights": [
+        "Excusez-moi"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 12,
+      "start": 25.34,
+      "end": 30.18,
+      "clipStart": 25.19,
+      "clipEnd": 30.38,
+      "en": "Swiss custom requires ten minutes of... blah, blah, blah.",
+      "zh": "瑞士的習慣是要先花十分鐘…… blah、blah、blah。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/12.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/12.mp3",
+      "grammar": "custom 指習俗、慣例。requires + 名詞＝「需要……」。blah, blah, blah 表示「等等之類的廢話」，帶點不耐煩。",
+      "vocab": [
+        {
+          "w": "custom",
+          "type": "n.",
+          "zh": "習俗；慣例",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-017.mp3"
+        },
+        {
+          "w": "require",
+          "type": "v.",
+          "zh": "需要；要求",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-018.mp3"
+        },
+        {
+          "w": "blah, blah, blah",
+          "type": "口語",
+          "zh": "等等之類的（廢話）",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-019.mp3"
+        }
+      ],
+      "highlights": [
+        "Swiss custom requires",
+        "blah, blah, blah"
+      ],
+      "cardId": 3,
+      "card": {
+        "id": 3,
+        "cues": [
+          12,
+          14
+        ],
+        "highlights": [
+          "blah, blah, blah",
+          "chit-chat"
+        ],
+        "items": [
+          {
+            "phrase": "blah, blah, blah",
+            "type": "口語",
+            "zh": "等等之類的廢話"
+          },
+          {
+            "phrase": "chit-chat",
+            "type": "名詞",
+            "zh": "閒聊"
+          }
+        ],
+        "example": {
+          "en": "We did a little chit-chat before the meeting started.",
+          "zh": "會議開始前，我們先閒聊了一下。"
+        },
+        "exampleTts": "__cursor/assets/wolf-swiss-bank/tts/ex-03.mp3"
+      },
+      "explainAudio": "__cursor/assets/wolf-swiss-bank/explain/card-03.mp3",
+      "explainDuration": 16
+    },
+    {
+      "id": 13,
+      "start": 30.5,
+      "end": 30.8,
+      "clipStart": 30.35,
+      "clipEnd": 30.86,
+      "en": "Chit-chat.",
+      "zh": "閒聊。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/13.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/13.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 14,
+      "start": 30.86,
+      "end": 33.18,
+      "clipStart": 30.8,
+      "clipEnd": 33.38,
+      "en": "Yeah, chit-chat, thank you, before business can be discussed.",
+      "zh": "對，閒聊，謝謝，然後才能談正事。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/14.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/14.mp3",
+      "grammar": "before + 子句＝「在……之前」。can be discussed 是被動：事情「被討論」。",
+      "vocab": [
+        {
+          "w": "chit-chat",
+          "type": "n.",
+          "zh": "閒聊",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-020.mp3"
+        },
+        {
+          "w": "before",
+          "type": "prep.",
+          "zh": "在……之前",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-021.mp3"
+        }
+      ],
+      "highlights": [
+        "chit-chat",
+        "before business can be discussed"
+      ],
+      "cardId": 3,
+      "card": {
+        "id": 3,
+        "cues": [
+          12,
+          14
+        ],
+        "highlights": [
+          "blah, blah, blah",
+          "chit-chat"
+        ],
+        "items": [
+          {
+            "phrase": "blah, blah, blah",
+            "type": "口語",
+            "zh": "等等之類的廢話"
+          },
+          {
+            "phrase": "chit-chat",
+            "type": "名詞",
+            "zh": "閒聊"
+          }
+        ],
+        "example": {
+          "en": "We did a little chit-chat before the meeting started.",
+          "zh": "會議開始前，我們先閒聊了一下。"
+        },
+        "exampleTts": "__cursor/assets/wolf-swiss-bank/tts/ex-03.mp3"
+      },
+      "explainAudio": "__cursor/assets/wolf-swiss-bank/explain/card-03.mp3",
+      "explainDuration": 16
+    },
+    {
+      "id": 15,
+      "start": 34.88,
+      "end": 35.36,
+      "clipStart": 34.73,
+      "clipEnd": 35.56,
+      "en": "Yeah.",
+      "zh": "嗯。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/15.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/15.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 16,
+      "start": 38.7,
+      "end": 39.48,
+      "clipStart": 38.55,
+      "clipEnd": 39.68,
+      "en": "Of course.",
+      "zh": "當然。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/16.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/16.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 17,
+      "start": 40.78,
+      "end": 41.8,
+      "clipStart": 40.63,
+      "clipEnd": 41.96,
+      "en": "Let's get down to it.",
+      "zh": "那我們直接切入正題吧。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/17.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/17.mp3",
+      "grammar": "get down to it＝「開始談正事、切入正題」，it 指眼前該處理的事。",
+      "vocab": [
+        {
+          "w": "get down to",
+          "type": "片語動詞",
+          "zh": "開始認真處理；切入",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-022.mp3"
+        },
+        {
+          "w": "get down to business",
+          "type": "片語",
+          "zh": "開始談正事",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-023.mp3"
+        }
+      ],
+      "highlights": [
+        "get down to it"
+      ],
+      "cardId": 4,
+      "card": {
+        "id": 4,
+        "cues": [
+          17
+        ],
+        "highlights": [
+          "get down to it"
+        ],
+        "items": [
+          {
+            "phrase": "get down to it",
+            "type": "片語",
+            "zh": "切入正題；開始認真做"
+          }
+        ],
+        "example": {
+          "en": "Enough small talk. Let's get down to it.",
+          "zh": "客套的話就說到這裡，我們直接談正題吧。"
+        },
+        "exampleTts": "__cursor/assets/wolf-swiss-bank/tts/ex-04.mp3"
+      },
+      "explainAudio": "__cursor/assets/wolf-swiss-bank/explain/card-04.mp3",
+      "explainDuration": 12
+    },
+    {
+      "id": 18,
+      "start": 41.96,
+      "end": 43.06,
+      "clipStart": 41.81,
+      "clipEnd": 43.26,
+      "en": "What would you like to know?",
+      "zh": "你想知道什麼？",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/18.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/18.mp3",
+      "grammar": "What would you like to know? 是禮貌地問「你想知道什麼？」would like 比 want 客氣。",
+      "vocab": [
+        {
+          "w": "would like to",
+          "type": "句型",
+          "zh": "想要（客氣）",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-024.mp3"
+        }
+      ],
+      "highlights": [
+        "What would you like to know"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 19,
+      "start": 43.98,
+      "end": 52.52,
+      "clipStart": 43.83,
+      "clipEnd": 52.72,
+      "en": "Under what circumstances would you be obligated to cooperate with an FBI or a U.S. Justice Department investigation, for example?",
+      "zh": "比方說，在什麼情況下，你們有義務配合 FBI 或美國司法部的調查？",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/19.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/19.mp3",
+      "grammar": "Under what circumstances ...?＝「在什麼情況下……？」be obligated to + 原形＝「有義務做……」。for example 放句尾補充「比方說」。",
+      "vocab": [
+        {
+          "w": "under what circumstances",
+          "type": "片語",
+          "zh": "在什麼情況下",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-025.mp3"
+        },
+        {
+          "w": "be obligated to",
+          "type": "片語",
+          "zh": "有義務……",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-026.mp3"
+        },
+        {
+          "w": "cooperate with",
+          "type": "片語",
+          "zh": "配合……",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-027.mp3"
+        }
+      ],
+      "highlights": [
+        "Under what circumstances",
+        "obligated to cooperate"
+      ],
+      "cardId": 5,
+      "card": {
+        "id": 5,
+        "cues": [
+          19
+        ],
+        "highlights": [
+          "Under what circumstances",
+          "obligated to cooperate"
+        ],
+        "items": [
+          {
+            "phrase": "Under what circumstances ...?",
+            "type": "問句",
+            "zh": "在什麼情況下……？"
+          },
+          {
+            "phrase": "be obligated to ...",
+            "type": "片語",
+            "zh": "有義務……"
+          }
+        ],
+        "example": {
+          "en": "Under what circumstances would you be obligated to report this?",
+          "zh": "在什麼情況下，你必須通報這件事？"
+        },
+        "exampleTts": "__cursor/assets/wolf-swiss-bank/tts/ex-05.mp3"
+      },
+      "explainAudio": "__cursor/assets/wolf-swiss-bank/explain/card-05.mp3",
+      "explainDuration": 18
+    },
+    {
+      "id": 20,
+      "start": 53.16,
+      "end": 53.78,
+      "clipStart": 53.01,
+      "clipEnd": 53.98,
+      "en": "Ça dépend.",
+      "zh": "這要看情況。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/20.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/20.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 21,
+      "start": 55.16,
+      "end": 55.64,
+      "clipStart": 55.01,
+      "clipEnd": 55.84,
+      "en": "Ça dépend?",
+      "zh": "看情況？",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/21.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/21.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 22,
+      "start": 56.68,
+      "end": 57.04,
+      "clipStart": 56.53,
+      "clipEnd": 57.24,
+      "en": "Oui.",
+      "zh": "對。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/22.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/22.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 23,
+      "start": 58.36,
+      "end": 60.66,
+      "clipStart": 58.21,
+      "clipEnd": 60.86,
+      "en": "Ça dépend on what, exactly?",
+      "zh": "到底要看什麼情況？",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/23.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/23.mp3",
+      "grammar": "Ça dépend 是法語「看情況」。on what, exactly? 追問「到底看什麼」，exactly 加強追問語氣。",
+      "vocab": [
+        {
+          "w": "depend on",
+          "type": "片語動詞",
+          "zh": "取決於……",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-028.mp3"
+        },
+        {
+          "w": "exactly",
+          "type": "adv.",
+          "zh": "到底；確切地",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-029.mp3"
+        }
+      ],
+      "highlights": [
+        "on what, exactly"
+      ],
+      "cardId": 6,
+      "card": {
+        "id": 6,
+        "cues": [
+          23,
+          24
+        ],
+        "highlights": [
+          "on what, exactly",
+          "Whether"
+        ],
+        "items": [
+          {
+            "phrase": "depend on ...",
+            "type": "片語動詞",
+            "zh": "取決於……"
+          },
+          {
+            "phrase": "whether ...",
+            "type": "連接詞",
+            "zh": "是否……"
+          }
+        ],
+        "example": {
+          "en": "It depends on whether the weather stays nice this weekend.",
+          "zh": "這要看這個週末天氣是否持續晴朗。"
+        },
+        "exampleTts": "__cursor/assets/wolf-swiss-bank/tts/ex-06.mp3"
+      },
+      "explainAudio": "__cursor/assets/wolf-swiss-bank/explain/card-06.mp3",
+      "explainDuration": 17
+    },
+    {
+      "id": 24,
+      "start": 61.92,
+      "end": 64.9,
+      "clipStart": 61.77,
+      "clipEnd": 65.1,
+      "en": "Whether America plans to invade Switzerland in the coming months.",
+      "zh": "要看美國接下來幾個月打不打算入侵瑞士。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/24.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/24.mp3",
+      "grammar": "Whether ... 引導名詞子句，表示「是否……」，常接在 depend on 後面。in the coming months＝「在接下來幾個月」。",
+      "vocab": [
+        {
+          "w": "whether",
+          "type": "conj.",
+          "zh": "是否",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-030.mp3"
+        },
+        {
+          "w": "in the coming months",
+          "type": "片語",
+          "zh": "在接下來的幾個月",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-031.mp3"
+        }
+      ],
+      "highlights": [
+        "Whether",
+        "in the coming months"
+      ],
+      "cardId": 6,
+      "card": {
+        "id": 6,
+        "cues": [
+          23,
+          24
+        ],
+        "highlights": [
+          "on what, exactly",
+          "Whether"
+        ],
+        "items": [
+          {
+            "phrase": "depend on ...",
+            "type": "片語動詞",
+            "zh": "取決於……"
+          },
+          {
+            "phrase": "whether ...",
+            "type": "連接詞",
+            "zh": "是否……"
+          }
+        ],
+        "example": {
+          "en": "It depends on whether the weather stays nice this weekend.",
+          "zh": "這要看這個週末天氣是否持續晴朗。"
+        },
+        "exampleTts": "__cursor/assets/wolf-swiss-bank/tts/ex-06.mp3"
+      },
+      "explainAudio": "__cursor/assets/wolf-swiss-bank/explain/card-06.mp3",
+      "explainDuration": 17
+    },
+    {
+      "id": 25,
+      "start": 66.22,
+      "end": 68.44,
+      "clipStart": 66.07,
+      "clipEnd": 68.54,
+      "en": "So, check if tanks are rolling down the Rue de la Croix, huh?",
+      "zh": "那要不要我去看看，克魯瓦街上是不是有坦克開過來啊？",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/25.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/25.mp3",
+      "grammar": "check if + 子句＝「查看是否……」。rolling down the street 形容車輛沿著街道開過來。",
+      "vocab": [
+        {
+          "w": "check if",
+          "type": "片語",
+          "zh": "查看是否",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-032.mp3"
+        },
+        {
+          "w": "roll down",
+          "type": "片語動詞",
+          "zh": "沿著……滾動／開過去",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-033.mp3"
+        }
+      ],
+      "highlights": [
+        "check if",
+        "rolling down"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 26,
+      "start": 68.54,
+      "end": 69.6,
+      "clipStart": 68.44,
+      "clipEnd": 69.68,
+      "en": "Yes, Rue de la Croix.",
+      "zh": "對，是克魯瓦街。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/26.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/26.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 27,
+      "start": 69.68,
+      "end": 70.8,
+      "clipStart": 69.6,
+      "clipEnd": 70.94,
+      "en": "Croix. Croix.",
+      "zh": "Croix，Croix。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/27.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/27.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 28,
+      "start": 70.94,
+      "end": 73.64,
+      "clipStart": 70.8,
+      "clipEnd": 73.8,
+      "en": "Not Croy. No, not Rue de la Croy. Croix.",
+      "zh": "不是 Croy。不，不是 Rue de la Croy，是 Croix。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/28.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/28.mp3",
+      "grammar": "Not A. No, not B. 用來糾正對方的發音或說法：「不是……，不是……」。",
+      "vocab": [
+        {
+          "w": "not",
+          "type": "adv.",
+          "zh": "不是",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-034.mp3"
+        }
+      ],
+      "highlights": [
+        "Not Croy"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 29,
+      "start": 73.8,
+      "end": 75.46,
+      "clipStart": 73.65,
+      "clipEnd": 75.56,
+      "en": "See, this is what I used to do back in law school.",
+      "zh": "你看，我以前在法學院就常這樣。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/29.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/29.mp3",
+      "grammar": "used to + 原形＝「過去常常……」，表示現在已經不這樣了。back in law school＝「以前在法學院的時候」。",
+      "vocab": [
+        {
+          "w": "used to",
+          "type": "片語",
+          "zh": "過去常常",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-035.mp3"
+        },
+        {
+          "w": "back in",
+          "type": "片語",
+          "zh": "在過去的……時候",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-036.mp3"
+        }
+      ],
+      "highlights": [
+        "used to do",
+        "back in law school"
+      ],
+      "cardId": 7,
+      "card": {
+        "id": 7,
+        "cues": [
+          29
+        ],
+        "highlights": [
+          "used to do",
+          "back in law school"
+        ],
+        "items": [
+          {
+            "phrase": "used to + 原形動詞",
+            "type": "句型",
+            "zh": "過去常常……"
+          }
+        ],
+        "example": {
+          "en": "I used to walk to school every morning.",
+          "zh": "我以前每天早上都會走路去上學。"
+        },
+        "exampleTts": "__cursor/assets/wolf-swiss-bank/tts/ex-07.mp3"
+      },
+      "explainAudio": "__cursor/assets/wolf-swiss-bank/explain/card-07.mp3",
+      "explainDuration": 11
+    },
+    {
+      "id": 30,
+      "start": 75.56,
+      "end": 77.24,
+      "clipStart": 75.46,
+      "clipEnd": 77.42,
+      "en": "Checkmate. Champagne, champagne.",
+      "zh": "將軍。香檳，香檳。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/30.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/30.mp3",
+      "grammar": "Checkmate 是西洋棋的「將軍」，引申為把對方逼到無路可退。後面在模仿法語發音開玩笑。",
+      "vocab": [
+        {
+          "w": "checkmate",
+          "type": "n.",
+          "zh": "將軍；將死",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-037.mp3"
+        },
+        {
+          "w": "champagne",
+          "type": "n.",
+          "zh": "香檳",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-038.mp3"
+        }
+      ],
+      "highlights": [
+        "Checkmate"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 31,
+      "start": 77.42,
+      "end": 77.68,
+      "clipStart": 77.27,
+      "clipEnd": 77.86,
+      "en": "Yeah.",
+      "zh": "嗯。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/31.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/31.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 32,
+      "start": 77.86,
+      "end": 79.46,
+      "clipStart": 77.71,
+      "clipEnd": 79.66,
+      "en": "Yeah, yeah. French fries, pommes frites.",
+      "zh": "對、對。薯條，pommes frites。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/32.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/32.mp3",
+      "grammar": "pommes frites 是法語「炸薯條」，對應英文 French fries。",
+      "vocab": [
+        {
+          "w": "French fries",
+          "type": "n.",
+          "zh": "薯條",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-039.mp3"
+        }
+      ],
+      "highlights": [
+        "French fries",
+        "pommes frites"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 33,
+      "start": 80.94,
+      "end": 83.02,
+      "clipStart": 80.79,
+      "clipEnd": 83.16,
+      "en": "And that kind of stuff.",
+      "zh": "諸如此類的東西。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/33.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/33.mp3",
+      "grammar": "and that kind of stuff＝「諸如此類的東西」，口語裡用來收尾，表示還有類似的東西。",
+      "vocab": [
+        {
+          "w": "that kind of stuff",
+          "type": "片語",
+          "zh": "諸如此類的東西",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-040.mp3"
+        }
+      ],
+      "highlights": [
+        "that kind of stuff"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 34,
+      "start": 83.16,
+      "end": 83.46,
+      "clipStart": 83.02,
+      "clipEnd": 83.66,
+      "en": "That's funny.",
+      "zh": "真好笑。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/34.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/34.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 35,
+      "start": 85.16,
+      "end": 89.74,
+      "clipStart": 85.01,
+      "clipEnd": 89.94,
+      "en": "What I'm asking, you Swiss dick, is are you going to fuck me over?",
+      "zh": "我真正想問的是，你這個瑞士混蛋，你到底會不會坑我？",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/35.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/35.mp3",
+      "grammar": "What I'm asking is ... 用來把真正的問題講白：「我真正問的是……」。fuck someone over 是粗俗說法，意思是坑人、背叛。",
+      "vocab": [
+        {
+          "w": "What I'm asking is ...",
+          "type": "句型",
+          "zh": "我真正問的是……",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-041.mp3"
+        },
+        {
+          "w": "screw someone over",
+          "type": "片語動詞",
+          "zh": "坑害某人（較不粗俗的說法）",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-042.mp3"
+        }
+      ],
+      "highlights": [
+        "What I'm asking"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 36,
+      "start": 92.3,
+      "end": 96.14,
+      "clipStart": 92.15,
+      "clipEnd": 96.34,
+      "en": "I understand perfectly, you American shit.",
+      "zh": "我完全明白你的意思，你這個美國垃圾。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/36.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/36.mp3",
+      "grammar": "understand perfectly＝「完全明白」，perfectly 加強語氣。",
+      "vocab": [
+        {
+          "w": "perfectly",
+          "type": "adv.",
+          "zh": "完全地；完美地",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-043.mp3"
+        }
+      ],
+      "highlights": [
+        "understand perfectly"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 37,
+      "start": 98.2,
+      "end": 106.96,
+      "clipStart": 98.05,
+      "clipEnd": 107.16,
+      "en": "The only way the Banque Réal de Genève would cooperate with a foreign legal body is if the crime being pursued is also a crime in Switzerland.",
+      "zh": "日內瓦皇家銀行唯一會配合外國司法機關的情況，就是被追查的罪行在瑞士也算犯罪。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/37.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/37.mp3",
+      "grammar": "The only way ... is if ...＝「唯一的情況是……」。being pursued 是被動進行：正在被追查的罪行。",
+      "vocab": [
+        {
+          "w": "the only way ... is if ...",
+          "type": "句型",
+          "zh": "唯一的情況是……",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-044.mp3"
+        },
+        {
+          "w": "pursue",
+          "type": "v.",
+          "zh": "追查；追求",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-045.mp3"
+        },
+        {
+          "w": "legal body",
+          "type": "片語",
+          "zh": "司法機關",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-046.mp3"
+        }
+      ],
+      "highlights": [
+        "The only way",
+        "is if"
+      ],
+      "cardId": 8,
+      "card": {
+        "id": 8,
+        "cues": [
+          37
+        ],
+        "highlights": [
+          "The only way",
+          "is if"
+        ],
+        "items": [
+          {
+            "phrase": "The only way ... is if ...",
+            "type": "句型",
+            "zh": "唯一的情況是……"
+          }
+        ],
+        "example": {
+          "en": "The only way we can finish today is if everyone helps.",
+          "zh": "我們今天唯一能完成的辦法，就是大家都來幫忙。"
+        },
+        "exampleTts": "__cursor/assets/wolf-swiss-bank/tts/ex-08.mp3"
+      },
+      "explainAudio": "__cursor/assets/wolf-swiss-bank/explain/card-08.mp3",
+      "explainDuration": 13
+    },
+    {
+      "id": 38,
+      "start": 107.18,
+      "end": 111.64,
+      "clipStart": 107.03,
+      "clipEnd": 111.84,
+      "en": "But there are very few Swiss laws which apply to your practices.",
+      "zh": "但瑞士很少有法律適用於你們的那些操作。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/38.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/38.mp3",
+      "grammar": "very few + 複數名詞＝「很少的……」。apply to＝「適用於」。",
+      "vocab": [
+        {
+          "w": "very few",
+          "type": "片語",
+          "zh": "很少",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-047.mp3"
+        },
+        {
+          "w": "apply to",
+          "type": "片語動詞",
+          "zh": "適用於",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-048.mp3"
+        }
+      ],
+      "highlights": [
+        "very few",
+        "apply to"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 39,
+      "start": 112.52,
+      "end": 117.48,
+      "clipStart": 112.37,
+      "clipEnd": 117.68,
+      "en": "From a financial standpoint, you are now in heaven.",
+      "zh": "從財務角度來看，你現在簡直是在天堂。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/39.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/39.mp3",
+      "grammar": "from a ... standpoint＝「從……的角度來看」。",
+      "vocab": [
+        {
+          "w": "from a financial standpoint",
+          "type": "片語",
+          "zh": "從財務角度來看",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-049.mp3"
+        },
+        {
+          "w": "standpoint",
+          "type": "n.",
+          "zh": "立場；角度",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-050.mp3"
+        }
+      ],
+      "highlights": [
+        "From a financial standpoint"
+      ],
+      "cardId": 9,
+      "card": {
+        "id": 9,
+        "cues": [
+          39
+        ],
+        "highlights": [
+          "From a financial standpoint"
+        ],
+        "items": [
+          {
+            "phrase": "from a ... standpoint",
+            "type": "片語",
+            "zh": "從……的角度來看"
+          }
+        ],
+        "example": {
+          "en": "From a safety standpoint, this road is fine.",
+          "zh": "從安全的角度來看，這條路沒問題。"
+        },
+        "exampleTts": "__cursor/assets/wolf-swiss-bank/tts/ex-09.mp3"
+      },
+      "explainAudio": "__cursor/assets/wolf-swiss-bank/explain/card-09.mp3",
+      "explainDuration": 13
+    },
+    {
+      "id": 40,
+      "start": 117.96,
+      "end": 119.66,
+      "clipStart": 117.81,
+      "clipEnd": 119.86,
+      "en": "See, I told you he was fantastic, right?",
+      "zh": "你看，我就說他很厲害吧？",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/40.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/40.mp3",
+      "grammar": "See, I told you ...＝「你看，我就跟你說過……」。right? 放句尾徵求同意。",
+      "vocab": [
+        {
+          "w": "I told you",
+          "type": "口語",
+          "zh": "我就跟你說過",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-051.mp3"
+        },
+        {
+          "w": "fantastic",
+          "type": "adj.",
+          "zh": "很棒的；了不起的",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-052.mp3"
+        }
+      ],
+      "highlights": [
+        "I told you",
+        "right?"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 41,
+      "start": 120.62,
+      "end": 126.52,
+      "clipStart": 120.47,
+      "clipEnd": 126.72,
+      "en": "If the U.S. Justice Department sent us a subpoena, it would become papier toilette.",
+      "zh": "如果美國司法部寄傳票給我們，那張傳票就會變成衛生紙。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/41.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/41.mp3",
+      "grammar": "subpoena 是法院或調查機關發出的「傳票」。become 後面接名詞，表示變成某種東西。",
+      "vocab": [
+        {
+          "w": "subpoena",
+          "type": "n.",
+          "zh": "傳票",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-053.mp3"
+        },
+        {
+          "w": "become",
+          "type": "v.",
+          "zh": "變成",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-054.mp3"
+        }
+      ],
+      "highlights": [
+        "subpoena"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 42,
+      "start": 128.1,
+      "end": 129.7,
+      "clipStart": 127.95,
+      "clipEnd": 129.9,
+      "en": "We would wipe our ass with it.",
+      "zh": "我們會拿它來擦屁股。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/42.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/42.mp3",
+      "grammar": "wipe ... with ...＝「用……擦……」。這是誇張的比喻，表示完全不把傳票當一回事。",
+      "vocab": [
+        {
+          "w": "wipe",
+          "type": "v.",
+          "zh": "擦",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-055.mp3"
+        }
+      ],
+      "highlights": [
+        "wipe our ass with it"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 43,
+      "start": 131.12,
+      "end": 137.88,
+      "clipStart": 130.97,
+      "clipEnd": 138,
+      "en": "Unless, of course, it was an investigation into stock fraud, which is a crime here in Switzerland, if I'm correct.",
+      "zh": "當然，除非是調查股票詐欺，如果我沒記錯，這在瑞士也是犯罪。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/43.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/43.mp3",
+      "grammar": "unless ＝「除非」。of course 插入句中表示「當然」。if I'm correct＝「如果我沒記錯／如果我說得對」。",
+      "vocab": [
+        {
+          "w": "unless",
+          "type": "conj.",
+          "zh": "除非",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-056.mp3"
+        },
+        {
+          "w": "stock fraud",
+          "type": "片語",
+          "zh": "股票詐欺",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-057.mp3"
+        },
+        {
+          "w": "if I'm correct",
+          "type": "片語",
+          "zh": "如果我沒記錯",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-058.mp3"
+        }
+      ],
+      "highlights": [
+        "Unless, of course",
+        "stock fraud",
+        "if I'm correct"
+      ],
+      "cardId": 10,
+      "card": {
+        "id": 10,
+        "cues": [
+          43,
+          44
+        ],
+        "highlights": [
+          "Unless, of course",
+          "if I'm not mistaken"
+        ],
+        "items": [
+          {
+            "phrase": "unless",
+            "type": "連接詞",
+            "zh": "除非"
+          },
+          {
+            "phrase": "if I'm not mistaken",
+            "type": "慣用語",
+            "zh": "如果我沒弄錯的話"
+          }
+        ],
+        "example": {
+          "en": "Unless I'm mistaken, the meeting starts at three.",
+          "zh": "如果我沒弄錯，會議三點開始。"
+        },
+        "exampleTts": "__cursor/assets/wolf-swiss-bank/tts/ex-10.mp3"
+      },
+      "explainAudio": "__cursor/assets/wolf-swiss-bank/explain/card-10.mp3",
+      "explainDuration": 18
+    },
+    {
+      "id": 44,
+      "start": 138,
+      "end": 143,
+      "clipStart": 137.88,
+      "clipEnd": 143.2,
+      "en": "Then there would have to be cooperation on your part, if I'm not mistaken.",
+      "zh": "那樣的話，你們這邊就必須配合了，如果我沒說錯的話。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/44.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/44.mp3",
+      "grammar": "there would have to be＝「就必須有……」，would 表示假設情況。on your part＝「在你們這邊」。if I'm not mistaken＝「如果我沒弄錯」。",
+      "vocab": [
+        {
+          "w": "on your part",
+          "type": "片語",
+          "zh": "在你這邊；就你而言",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-059.mp3"
+        },
+        {
+          "w": "if I'm not mistaken",
+          "type": "片語",
+          "zh": "如果我沒弄錯",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-060.mp3"
+        }
+      ],
+      "highlights": [
+        "on your part",
+        "if I'm not mistaken"
+      ],
+      "cardId": 10,
+      "card": {
+        "id": 10,
+        "cues": [
+          43,
+          44
+        ],
+        "highlights": [
+          "Unless, of course",
+          "if I'm not mistaken"
+        ],
+        "items": [
+          {
+            "phrase": "unless",
+            "type": "連接詞",
+            "zh": "除非"
+          },
+          {
+            "phrase": "if I'm not mistaken",
+            "type": "慣用語",
+            "zh": "如果我沒弄錯的話"
+          }
+        ],
+        "example": {
+          "en": "Unless I'm mistaken, the meeting starts at three.",
+          "zh": "如果我沒弄錯，會議三點開始。"
+        },
+        "exampleTts": "__cursor/assets/wolf-swiss-bank/tts/ex-10.mp3"
+      },
+      "explainAudio": "__cursor/assets/wolf-swiss-bank/explain/card-10.mp3",
+      "explainDuration": 18
+    },
+    {
+      "id": 45,
+      "start": 143.32,
+      "end": 143.66,
+      "clipStart": 143.17,
+      "clipEnd": 143.86,
+      "en": "Yes.",
+      "zh": "是的。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/45.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/45.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 46,
+      "start": 144.22,
+      "end": 145.3,
+      "clipStart": 144.07,
+      "clipEnd": 145.5,
+      "en": "Yes, we would.",
+      "zh": "是的，我們會配合。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/46.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/46.mp3",
+      "grammar": "Yes, we would. 用 would 回應前面的假設：「是的，我們會（配合）」。",
+      "vocab": [
+        {
+          "w": "we would",
+          "type": "口語",
+          "zh": "我們會",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-061.mp3"
+        }
+      ],
+      "highlights": [
+        "Yes, we would"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 47,
+      "start": 146.98,
+      "end": 148.98,
+      "clipStart": 146.83,
+      "clipEnd": 149.18,
+      "en": "Assuming the account is under your name.",
+      "zh": "前提是帳戶是你的名字。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/47.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/47.mp3",
+      "grammar": "assuming + 子句＝「假設……；前提是……」，用來提出條件。under your name＝「在你名下」。",
+      "vocab": [
+        {
+          "w": "assuming",
+          "type": "conj.",
+          "zh": "假設；前提是",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-062.mp3"
+        },
+        {
+          "w": "under your name",
+          "type": "片語",
+          "zh": "在你名下",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-063.mp3"
+        }
+      ],
+      "highlights": [
+        "Assuming",
+        "under your name"
+      ],
+      "cardId": 11,
+      "card": {
+        "id": 11,
+        "cues": [
+          47
+        ],
+        "highlights": [
+          "Assuming",
+          "under your name"
+        ],
+        "items": [
+          {
+            "phrase": "assuming (that) ...",
+            "type": "連接詞",
+            "zh": "假設……；前提是……"
+          },
+          {
+            "phrase": "under your name",
+            "type": "片語",
+            "zh": "在你名下"
+          }
+        ],
+        "example": {
+          "en": "Assuming the account is under your name, we can proceed.",
+          "zh": "前提是帳戶在你名下，我們就可以繼續辦。"
+        },
+        "exampleTts": "__cursor/assets/wolf-swiss-bank/tts/ex-11.mp3"
+      },
+      "explainAudio": "__cursor/assets/wolf-swiss-bank/explain/card-11.mp3",
+      "explainDuration": 15
+    },
+    {
+      "id": 48,
+      "start": 150.46,
+      "end": 156.56,
+      "clipStart": 150.31,
+      "clipEnd": 156.56,
+      "en": "If it were another name, a friend, a camarade...",
+      "zh": "如果是別人的名字，一個朋友，一個夥伴……",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/48.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/48.mp3",
+      "grammar": "if it were 是與現在事實相反的假設，were 可用於所有人稱。another name＝「另一個名字」。",
+      "vocab": [
+        {
+          "w": "if it were",
+          "type": "句型",
+          "zh": "如果是……（假設）",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-064.mp3"
+        },
+        {
+          "w": "camarade",
+          "type": "法語",
+          "zh": "夥伴；同志",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-065.mp3"
+        }
+      ],
+      "highlights": [
+        "If it were another name"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 49,
+      "start": 156.56,
+      "end": 157.24,
+      "clipStart": 156.56,
+      "clipEnd": 157.44,
+      "en": "Cousin?",
+      "zh": "表哥？",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/49.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/49.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 50,
+      "start": 157.58,
+      "end": 158.56,
+      "clipStart": 157.43,
+      "clipEnd": 158.76,
+      "en": "Cousin, absolument.",
+      "zh": "表哥，當然可以。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/50.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/50.mp3",
+      "grammar": "absolument 是法語「絕對地、當然」，用來爽快同意。",
+      "vocab": [
+        {
+          "w": "absolument",
+          "type": "法語",
+          "zh": "當然；絕對",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-066.mp3"
+        }
+      ],
+      "highlights": [
+        "absolument"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 51,
+      "start": 162.52,
+      "end": 163.08,
+      "clipStart": 162.37,
+      "clipEnd": 163.28,
+      "en": "Relative?",
+      "zh": "親戚？",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/51.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/51.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 52,
+      "start": 163.32,
+      "end": 163.6,
+      "clipStart": 163.17,
+      "clipEnd": 163.8,
+      "en": "Yeah.",
+      "zh": "嗯。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/52.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/52.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 53,
+      "start": 165.78,
+      "end": 170.88,
+      "clipStart": 165.63,
+      "clipEnd": 171.08,
+      "en": "Was that yodeling I just heard, or did you just say what I thought you said?",
+      "zh": "我剛剛是聽到有人在唱約德爾調，還是你真的說了我以為你說的話？",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/53.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/53.mp3",
+      "grammar": "Was that A, or did you ...? 用 or 在兩種可能之間選擇。what I thought you said＝「我以為你說的話」。",
+      "vocab": [
+        {
+          "w": "or",
+          "type": "conj.",
+          "zh": "或者；還是",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-067.mp3"
+        },
+        {
+          "w": "yodeling",
+          "type": "n.",
+          "zh": "約德爾唱法（瑞士傳統唱腔）",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-068.mp3"
+        }
+      ],
+      "highlights": [
+        "or did you just say",
+        "what I thought you said"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 54,
+      "start": 171.52,
+      "end": 173.02,
+      "clipStart": 171.37,
+      "clipEnd": 173.22,
+      "en": "Yes. Yes.",
+      "zh": "是的。是的。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/54.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/54.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 55,
+      "start": 174.18,
+      "end": 176.48,
+      "clipStart": 174.03,
+      "clipEnd": 176.68,
+      "en": "He's telling me to use a fucking rathole.",
+      "zh": "他是在叫我找一個掛名的人頭戶。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/55.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/55.mp3",
+      "grammar": "tell someone to + 原形＝「叫某人做……」。rathole 字面是老鼠洞，這裡指藏錢的人頭帳戶。",
+      "vocab": [
+        {
+          "w": "tell someone to",
+          "type": "句型",
+          "zh": "叫某人做……",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-069.mp3"
+        },
+        {
+          "w": "rathole",
+          "type": "n.",
+          "zh": "老鼠洞；藏匿處（此指人頭戶）",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-070.mp3"
+        }
+      ],
+      "highlights": [
+        "telling me to use",
+        "rathole"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 56,
+      "start": 176.7,
+      "end": 180.32,
+      "clipStart": 176.55,
+      "clipEnd": 180.52,
+      "en": "But a U.S. rathole would never get into Switzerland with all that money.",
+      "zh": "但美國的人頭根本不可能帶著那麼多錢進瑞士。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/56.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/56.mp3",
+      "grammar": "would never + 原形＝「絕對不會……」。get into＝「進入」。with all that money＝「帶著那麼多錢」。",
+      "vocab": [
+        {
+          "w": "would never",
+          "type": "片語",
+          "zh": "絕對不會",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-071.mp3"
+        },
+        {
+          "w": "get into",
+          "type": "片語動詞",
+          "zh": "進入",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-072.mp3"
+        }
+      ],
+      "highlights": [
+        "would never get into"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 57,
+      "start": 180.76,
+      "end": 184.34,
+      "clipStart": 180.61,
+      "clipEnd": 184.54,
+      "en": "What I needed was a rathole with a European passport.",
+      "zh": "我需要的是一個有歐洲護照的人頭。",
+      "movie": "__cursor/assets/wolf-swiss-bank/movie/57.mp3",
+      "tts": "__cursor/assets/wolf-swiss-bank/tts/57.mp3",
+      "grammar": "What I needed was ...＝「我需要的是……」，用 What 開頭強調後面的重點。with a European passport＝「持有歐洲護照的」。",
+      "vocab": [
+        {
+          "w": "What I needed was ...",
+          "type": "句型",
+          "zh": "我需要的是……",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-073.mp3"
+        },
+        {
+          "w": "passport",
+          "type": "n.",
+          "zh": "護照",
+          "audio": "__cursor/assets/wolf-swiss-bank/tts/w-074.mp3"
+        }
+      ],
+      "highlights": [
+        "What I needed was",
+        "European passport"
+      ],
+      "cardId": 12,
+      "card": {
+        "id": 12,
+        "cues": [
+          57
+        ],
+        "highlights": [
+          "What I needed was"
+        ],
+        "items": [
+          {
+            "phrase": "What I needed was ...",
+            "type": "強調句",
+            "zh": "我需要的是……"
+          }
+        ],
+        "example": {
+          "en": "What I needed was a quiet place to study.",
+          "zh": "我需要的是一個安靜讀書的地方。"
+        },
+        "exampleTts": "__cursor/assets/wolf-swiss-bank/tts/ex-12.mp3"
+      },
+      "explainAudio": "__cursor/assets/wolf-swiss-bank/explain/card-12.mp3",
+      "explainDuration": 11
+    }
+  ]
+}

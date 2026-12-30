@@ -44,6 +44,18 @@
       "duration": "2:56",
       "sentences": 30,
       "blurb": "老白單槍匹馬闖進毒梟圖可的據點討五萬美金，亮出「這不是冰毒」瞬間反客為主。逐句聽原音、對中文、學道地美式談判與口語。"
+    },
+    {
+      "id": "wolf-swiss-bank",
+      "file": "data/wolf-swiss-bank.json",
+      "title": "瑞士銀行的秘密",
+      "titleEn": "The Swiss Bank Scene",
+      "film": "華爾街之狼 The Wolf of Wall Street",
+      "year": 2013,
+      "duration": "3:06",
+      "sentences": 57,
+      "tagline": "喬登試探瑞士銀行的保密底線",
+      "blurb": "喬登到日內瓦的瑞士銀行，試探銀行保密法能保護他多少，銀行家最後暗示可以用別人的名字開戶。逐句聽原音、對中文、學正式寒暄與商務談判英文。"
     }
   ]
 }

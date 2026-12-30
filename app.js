@@ -544,7 +544,6 @@
         <div class="vw"${playable(v.audio)}>
           <b>${esc(v.name)}</b>
           ${v.ipa ? `<span class="ipa">${esc(v.ipa)}</span>` : ""}
-          <span class="tag">${esc(v.type || "")}</span>
           <span class="definition">${esc(v.zh || "")}</span>
         </div>`).join("");
       const example = s.card?.example;

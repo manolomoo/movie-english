@@ -80,6 +80,18 @@
       "sentences": 63,
       "tagline": "唐尼看到薪資單後當場辭職",
       "blurb": "停車場裡，賣兒童家具的唐尼認識了股票營業員喬丹，聽到他一個月賺七萬二，當場辭職要跟他做事。逐句聽原音、對中文、學日常寒暄與口語。"
+    },
+    {
+      "id": "shining-stairs",
+      "file": "data/shining-stairs.json",
+      "title": "傑克的樓梯逼問",
+      "titleEn": "The Staircase Confrontation",
+      "film": "鬼店 The Shining",
+      "year": 1980,
+      "duration": "1:47",
+      "sentences": 51,
+      "tagline": "傑克把揮著球棒的溫蒂逼上樓梯",
+      "blurb": "《鬼店》樓梯名場面：傑克一步步逼近揮著球棒的溫蒂，溫柔的暱稱後藏著可怕的威脅。逐句聽原音、對中文、學警告、命令與口語句型。"
     }
   ]
 }

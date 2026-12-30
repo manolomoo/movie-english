@@ -1,0 +1,1461 @@
+{
+  "id": "shining-stairs",
+  "title": "傑克的樓梯逼問",
+  "titleEn": "The Staircase Confrontation",
+  "film": "鬼店 The Shining",
+  "year": 1980,
+  "duration": "1:47",
+  "youtube": "https://www.youtube.com/watch?v=n47U-v3v1-Q",
+  "youtubeId": "n47U-v3v1-Q",
+  "youtubeShort": "https://youtu.be/n47U-v3v1-Q",
+  "sourceTitle": "The Shining- Best scene ever!",
+  "channel": "SarahBellum666",
+  "sentenceCount": 51,
+  "sentences": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 4.84,
+      "clipStart": 0.0,
+      "clipEnd": 5.04,
+      "en": "Has it ever occurred to you what would happen to my future if I were to fail to live up to my responsibilities?",
+      "zh": "你有沒有想過，要是我沒盡到我的責任，我的前途會變成怎樣？",
+      "movie": "__cursor/assets/shining-stairs/movie/01.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/01.mp3",
+      "grammar": "if I were to + 原形動詞＝「假如我真的…」。這裡反問對方，有沒有想過他沒盡到責任會有什麼後果。",
+      "vocab": [
+        {
+          "w": "if I were to",
+          "type": "句型",
+          "zh": "假如我真的…",
+          "audio": "__cursor/assets/shining-stairs/tts/w-001.mp3"
+        },
+        {
+          "w": "live up to",
+          "type": "片語動詞",
+          "zh": "達到要求；履行",
+          "audio": "__cursor/assets/shining-stairs/tts/w-002.mp3"
+        },
+        {
+          "w": "fail to",
+          "type": "句型",
+          "zh": "未能…",
+          "audio": "__cursor/assets/shining-stairs/tts/w-003.mp3"
+        }
+      ],
+      "highlights": [
+        "if I were to",
+        "live up to",
+        "Has it ever occurred to you"
+      ],
+      "cardId": 1,
+      "card": {
+        "id": 1,
+        "cues": [
+          1
+        ],
+        "highlights": [
+          "Has it ever occurred to you",
+          "live up to"
+        ],
+        "items": [
+          {
+            "phrase": "Has it ever occurred to you ...?",
+            "type": "句型",
+            "zh": "你有沒有想過……？"
+          },
+          {
+            "phrase": "live up to",
+            "type": "片語動詞",
+            "zh": "達到；履行（責任、期望）"
+          }
+        ],
+        "example": {
+          "en": "Has it ever occurred to you that he might be right?",
+          "zh": "你有沒有想過，他可能是對的？"
+        },
+        "exampleTts": "__cursor/assets/shining-stairs/tts/ex-01.mp3"
+      },
+      "explainAudio": "__cursor/assets/shining-stairs/explain/card-01.mp3",
+      "explainDuration": 16
+    },
+    {
+      "id": 2,
+      "start": 5.26,
+      "end": 6.72,
+      "clipStart": 5.11,
+      "clipEnd": 6.76,
+      "en": "Has it ever occurred to you?",
+      "zh": "你有沒有想過？",
+      "movie": "__cursor/assets/shining-stairs/movie/02.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/02.mp3",
+      "grammar": "Has it ever occurred to you?＝「你有沒有想過？」省略前面提過的事，再追問一次，帶有責備的語氣。",
+      "vocab": [
+        {
+          "w": "occurred to you",
+          "type": "片語",
+          "zh": "你想到了",
+          "audio": "__cursor/assets/shining-stairs/tts/w-004.mp3"
+        },
+        {
+          "w": "ever",
+          "type": "adv.",
+          "zh": "曾經",
+          "audio": "__cursor/assets/shining-stairs/tts/w-005.mp3"
+        }
+      ],
+      "highlights": [
+        "occurred to you",
+        "ever"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 3,
+      "start": 6.8,
+      "end": 7.46,
+      "clipStart": 6.76,
+      "clipEnd": 7.65,
+      "en": "Has it?",
+      "zh": "有嗎？",
+      "movie": "__cursor/assets/shining-stairs/movie/03.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/03.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 4,
+      "start": 7.84,
+      "end": 8.74,
+      "clipStart": 7.69,
+      "clipEnd": 8.94,
+      "en": "Stay away from me!",
+      "zh": "不要過來！",
+      "movie": "__cursor/assets/shining-stairs/movie/04.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/04.mp3",
+      "grammar": "stay away from + 人＝「離某人遠一點」。這裡是在警告對方別靠近。",
+      "vocab": [
+        {
+          "w": "Stay away from",
+          "type": "片語",
+          "zh": "離…遠一點",
+          "audio": "__cursor/assets/shining-stairs/tts/w-006.mp3"
+        }
+      ],
+      "highlights": [
+        "Stay away from",
+        "Stay away from me"
+      ],
+      "cardId": 2,
+      "card": {
+        "id": 2,
+        "cues": [
+          4
+        ],
+        "highlights": [
+          "Stay away from me"
+        ],
+        "items": [
+          {
+            "phrase": "Stay away from ...",
+            "type": "片語",
+            "zh": "離……遠一點；不要靠近"
+          }
+        ],
+        "example": {
+          "en": "Stay away from the edge, it's dangerous.",
+          "zh": "離邊緣遠一點，那裡很危險。"
+        },
+        "exampleTts": "__cursor/assets/shining-stairs/tts/ex-02.mp3"
+      },
+      "explainAudio": "__cursor/assets/shining-stairs/explain/card-02.mp3",
+      "explainDuration": 11
+    },
+    {
+      "id": 5,
+      "start": 10.1,
+      "end": 10.62,
+      "clipStart": 9.95,
+      "clipEnd": 10.82,
+      "en": "Why?",
+      "zh": "為什麼？",
+      "movie": "__cursor/assets/shining-stairs/movie/05.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/05.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 6,
+      "start": 11.52,
+      "end": 13.86,
+      "clipStart": 11.37,
+      "clipEnd": 14.06,
+      "en": "I just want to go back to my room.",
+      "zh": "我只是想回我房間。",
+      "movie": "__cursor/assets/shining-stairs/movie/06.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/06.mp3",
+      "grammar": "I just want to…＝「我只是想…」。用 just 強調自己只想回房間，沒別的意思。",
+      "vocab": [
+        {
+          "w": "just",
+          "type": "adv.",
+          "zh": "只是",
+          "audio": "__cursor/assets/shining-stairs/tts/w-007.mp3"
+        },
+        {
+          "w": "go back to",
+          "type": "片語",
+          "zh": "回到…",
+          "audio": "__cursor/assets/shining-stairs/tts/w-008.mp3"
+        }
+      ],
+      "highlights": [
+        "just",
+        "go back to"
+      ],
+      "cardId": 3,
+      "card": {
+        "id": 3,
+        "cues": [
+          6
+        ],
+        "highlights": [
+          "go back to"
+        ],
+        "items": [
+          {
+            "phrase": "go back to ...",
+            "type": "片語動詞",
+            "zh": "回到……"
+          },
+          {
+            "phrase": "I just want to ...",
+            "type": "句型",
+            "zh": "我只是想……"
+          }
+        ],
+        "example": {
+          "en": "Let's go back to the hotel and get some rest.",
+          "zh": "我們回飯店休息一下吧。"
+        },
+        "exampleTts": "__cursor/assets/shining-stairs/tts/ex-03.mp3"
+      },
+      "explainAudio": "__cursor/assets/shining-stairs/explain/card-03.mp3",
+      "explainDuration": 12
+    },
+    {
+      "id": 7,
+      "start": 14.84,
+      "end": 15.36,
+      "clipStart": 14.69,
+      "clipEnd": 15.56,
+      "en": "Why?",
+      "zh": "為什麼？",
+      "movie": "__cursor/assets/shining-stairs/movie/07.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/07.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 8,
+      "start": 18.8,
+      "end": 20.2,
+      "clipStart": 18.65,
+      "clipEnd": 20.4,
+      "en": "I'm very confused.",
+      "zh": "我現在很混亂。",
+      "movie": "__cursor/assets/shining-stairs/movie/08.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/08.mp3",
+      "grammar": "confused 形容人「搞不清楚狀況」，讓人一頭霧水的事則用 confusing。",
+      "vocab": [
+        {
+          "w": "confused",
+          "type": "adj.",
+          "zh": "困惑的；腦子很亂的",
+          "audio": "__cursor/assets/shining-stairs/tts/w-009.mp3"
+        }
+      ],
+      "highlights": [
+        "confused"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 9,
+      "start": 21.86,
+      "end": 25.3,
+      "clipStart": 21.71,
+      "clipEnd": 25.5,
+      "en": "I just need a chance to think things over.",
+      "zh": "我只是需要一點時間把事情想清楚。",
+      "movie": "__cursor/assets/shining-stairs/movie/09.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/09.mp3",
+      "grammar": "a chance to + 原形動詞＝「做某事的機會」。這裡是想要一點時間把事情想清楚。",
+      "vocab": [
+        {
+          "w": "a chance to",
+          "type": "句型",
+          "zh": "做…的機會",
+          "audio": "__cursor/assets/shining-stairs/tts/w-010.mp3"
+        },
+        {
+          "w": "think things over",
+          "type": "片語",
+          "zh": "把事情仔細想一想",
+          "audio": "__cursor/assets/shining-stairs/tts/w-011.mp3"
+        }
+      ],
+      "highlights": [
+        "a chance to",
+        "think things over"
+      ],
+      "cardId": 4,
+      "card": {
+        "id": 4,
+        "cues": [
+          9
+        ],
+        "highlights": [
+          "a chance to",
+          "think things over"
+        ],
+        "items": [
+          {
+            "phrase": "a chance to + V",
+            "type": "句型",
+            "zh": "做……的機會"
+          },
+          {
+            "phrase": "think things over",
+            "type": "片語動詞",
+            "zh": "把事情仔細想一想"
+          }
+        ],
+        "example": {
+          "en": "Give me a chance to think it over before I decide.",
+          "zh": "先給我一點時間，讓我好好想想再決定。"
+        },
+        "exampleTts": "__cursor/assets/shining-stairs/tts/ex-04.mp3"
+      },
+      "explainAudio": "__cursor/assets/shining-stairs/explain/card-04.mp3",
+      "explainDuration": 16
+    },
+    {
+      "id": 10,
+      "start": 26.68,
+      "end": 30.62,
+      "clipStart": 26.53,
+      "clipEnd": 30.68,
+      "en": "You've had your whole fucking life to think things over.",
+      "zh": "你這輩子都有時間把事情想清楚。",
+      "movie": "__cursor/assets/shining-stairs/movie/10.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/10.mp3",
+      "grammar": "You’ve had 用現在完成式，從過去一路算到現在。說對方有一輩子的時間可以想，是在挖苦她早該想清楚了。",
+      "vocab": [
+        {
+          "w": "You've had",
+          "type": "句型",
+          "zh": "你到現在已經有了…",
+          "audio": "__cursor/assets/shining-stairs/tts/w-012.mp3"
+        },
+        {
+          "w": "whole",
+          "type": "adj.",
+          "zh": "整個的",
+          "audio": "__cursor/assets/shining-stairs/tts/w-013.mp3"
+        }
+      ],
+      "highlights": [
+        "You've had",
+        "whole",
+        "your whole",
+        "think things over"
+      ],
+      "cardId": 5,
+      "card": {
+        "id": 5,
+        "cues": [
+          10
+        ],
+        "highlights": [
+          "your whole",
+          "think things over"
+        ],
+        "items": [
+          {
+            "phrase": "your whole life",
+            "type": "片語",
+            "zh": "你的一生；你這輩子"
+          },
+          {
+            "phrase": "You've had ...",
+            "type": "句型",
+            "zh": "你一直都有……（現在完成式）"
+          }
+        ],
+        "example": {
+          "en": "You've had all week to finish this report.",
+          "zh": "你整個星期都有時間完成這份報告。"
+        },
+        "exampleTts": "__cursor/assets/shining-stairs/tts/ex-05.mp3"
+      },
+      "explainAudio": "__cursor/assets/shining-stairs/explain/card-05.mp3",
+      "explainDuration": 16
+    },
+    {
+      "id": 11,
+      "start": 30.74,
+      "end": 32.86,
+      "clipStart": 30.68,
+      "clipEnd": 33.06,
+      "en": "What good's a few minutes more gonna do you now?",
+      "zh": "現在再多給你幾分鐘又有什麼用？",
+      "movie": "__cursor/assets/shining-stairs/movie/11.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/11.mp3",
+      "grammar": "What good’s… 裡的 ’s 是 is，gonna 是 going to 的口語說法。整句反問「現在再多給你幾分鐘又有什麼用？」",
+      "vocab": [
+        {
+          "w": "What good",
+          "type": "句型",
+          "zh": "有什麼用",
+          "audio": "__cursor/assets/shining-stairs/tts/w-014.mp3"
+        },
+        {
+          "w": "a few minutes more",
+          "type": "片語",
+          "zh": "再多幾分鐘",
+          "audio": "__cursor/assets/shining-stairs/tts/w-015.mp3"
+        },
+        {
+          "w": "gonna",
+          "type": "口語",
+          "zh": "將要；打算",
+          "audio": "__cursor/assets/shining-stairs/tts/w-016.mp3"
+        }
+      ],
+      "highlights": [
+        "What good",
+        "a few minutes more",
+        "What good's"
+      ],
+      "cardId": 6,
+      "card": {
+        "id": 6,
+        "cues": [
+          11
+        ],
+        "highlights": [
+          "What good's",
+          "a few minutes more"
+        ],
+        "items": [
+          {
+            "phrase": "What good is ...?",
+            "type": "句型",
+            "zh": "……又有什麼用？"
+          },
+          {
+            "phrase": "gonna",
+            "type": "口語",
+            "zh": "going to 的口語說法"
+          }
+        ],
+        "example": {
+          "en": "What good is worrying? It won't change anything.",
+          "zh": "擔心又有什麼用？什麼也改變不了。"
+        },
+        "exampleTts": "__cursor/assets/shining-stairs/tts/ex-06.mp3"
+      },
+      "explainAudio": "__cursor/assets/shining-stairs/explain/card-06.mp3",
+      "explainDuration": 12
+    },
+    {
+      "id": 12,
+      "start": 34.34,
+      "end": 35.4,
+      "clipStart": 34.19,
+      "clipEnd": 35.6,
+      "en": "Stay away from me!",
+      "zh": "不要過來！",
+      "movie": "__cursor/assets/shining-stairs/movie/12.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/12.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 13,
+      "start": 36.34,
+      "end": 36.78,
+      "clipStart": 36.19,
+      "clipEnd": 36.98,
+      "en": "Please!",
+      "zh": "拜託！",
+      "movie": "__cursor/assets/shining-stairs/movie/13.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/13.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 14,
+      "start": 38.44,
+      "end": 39.26,
+      "clipStart": 38.29,
+      "clipEnd": 39.46,
+      "en": "Don't hurt me!",
+      "zh": "不要傷害我！",
+      "movie": "__cursor/assets/shining-stairs/movie/14.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/14.mp3",
+      "grammar": "Don’t + 原形動詞可以用來懇求對方別做某件事。這裡是在求對方別傷害自己。",
+      "vocab": [
+        {
+          "w": "hurt",
+          "type": "v.",
+          "zh": "傷害；弄痛",
+          "audio": "__cursor/assets/shining-stairs/tts/w-017.mp3"
+        }
+      ],
+      "highlights": [
+        "hurt"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 15,
+      "start": 39.84,
+      "end": 40.98,
+      "clipStart": 39.69,
+      "clipEnd": 41.03,
+      "en": "I'm not gonna hurt you.",
+      "zh": "我不會傷害你。",
+      "movie": "__cursor/assets/shining-stairs/movie/15.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/15.mp3",
+      "grammar": "I’m not gonna…＝「我不會…」。這裡聽起來像是在保證自己不會動手。",
+      "vocab": [
+        {
+          "w": "I'm not gonna",
+          "type": "口語",
+          "zh": "我不會…",
+          "audio": "__cursor/assets/shining-stairs/tts/w-018.mp3"
+        }
+      ],
+      "highlights": [
+        "I'm not gonna"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 16,
+      "start": 41.08,
+      "end": 42.04,
+      "clipStart": 41.03,
+      "clipEnd": 42.15,
+      "en": "Stay away from me!",
+      "zh": "不要過來！",
+      "movie": "__cursor/assets/shining-stairs/movie/16.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/16.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 17,
+      "start": 42.26,
+      "end": 42.7,
+      "clipStart": 42.15,
+      "clipEnd": 42.76,
+      "en": "Wendy.",
+      "zh": "溫蒂。",
+      "movie": "__cursor/assets/shining-stairs/movie/17.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/17.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 18,
+      "start": 42.82,
+      "end": 43.3,
+      "clipStart": 42.76,
+      "clipEnd": 43.5,
+      "en": "Stay away!",
+      "zh": "走開！",
+      "movie": "__cursor/assets/shining-stairs/movie/18.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/18.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 19,
+      "start": 43.72,
+      "end": 46.34,
+      "clipStart": 43.57,
+      "clipEnd": 46.39,
+      "en": "Darling, light of my life.",
+      "zh": "親愛的，我生命中的光芒。",
+      "movie": "__cursor/assets/shining-stairs/movie/19.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/19.mp3",
+      "grammar": "light of my life 直譯是「我生命中的光」，是很親暱的稱呼。這裡連用兩個暱稱，聽起來反而讓人不安。",
+      "vocab": [
+        {
+          "w": "Darling",
+          "type": "n.",
+          "zh": "親愛的",
+          "audio": "__cursor/assets/shining-stairs/tts/w-019.mp3"
+        },
+        {
+          "w": "light of my life",
+          "type": "片語",
+          "zh": "我最心愛的人",
+          "audio": "__cursor/assets/shining-stairs/tts/w-020.mp3"
+        }
+      ],
+      "highlights": [
+        "Darling",
+        "light of my life"
+      ],
+      "cardId": 7,
+      "card": {
+        "id": 7,
+        "cues": [
+          19
+        ],
+        "highlights": [
+          "Darling",
+          "light of my life"
+        ],
+        "items": [
+          {
+            "phrase": "light of my life",
+            "type": "片語",
+            "zh": "我生命中的光芒；我最心愛的人"
+          },
+          {
+            "phrase": "darling",
+            "type": "n.",
+            "zh": "親愛的（親暱稱呼）"
+          }
+        ],
+        "example": {
+          "en": "Goodnight, my darling. You are the light of my life.",
+          "zh": "晚安，親愛的。你是我生命中的光芒。"
+        },
+        "exampleTts": "__cursor/assets/shining-stairs/tts/ex-07.mp3"
+      },
+      "explainAudio": "__cursor/assets/shining-stairs/explain/card-07.mp3",
+      "explainDuration": 16
+    },
+    {
+      "id": 20,
+      "start": 46.44,
+      "end": 48.16,
+      "clipStart": 46.39,
+      "clipEnd": 48.25,
+      "en": "I'm not gonna hurt you.",
+      "zh": "我不會傷害你。",
+      "movie": "__cursor/assets/shining-stairs/movie/20.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/20.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 21,
+      "start": 48.34,
+      "end": 50.18,
+      "clipStart": 48.25,
+      "clipEnd": 50.34,
+      "en": "You didn't let me finish my sentence.",
+      "zh": "你沒讓我把話說完。",
+      "movie": "__cursor/assets/shining-stairs/movie/21.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/21.mp3",
+      "grammar": "let + 人 + 原形動詞＝「讓某人做…」。這裡是在怪對方沒讓他把話說完。",
+      "vocab": [
+        {
+          "w": "let me finish",
+          "type": "句型",
+          "zh": "讓我說完",
+          "audio": "__cursor/assets/shining-stairs/tts/w-021.mp3"
+        },
+        {
+          "w": "sentence",
+          "type": "n.",
+          "zh": "句子",
+          "audio": "__cursor/assets/shining-stairs/tts/w-022.mp3"
+        }
+      ],
+      "highlights": [
+        "let me finish",
+        "sentence"
+      ],
+      "cardId": 8,
+      "card": {
+        "id": 8,
+        "cues": [
+          21
+        ],
+        "highlights": [
+          "let me finish",
+          "sentence"
+        ],
+        "items": [
+          {
+            "phrase": "let someone finish",
+            "type": "句型",
+            "zh": "讓某人把話說完"
+          },
+          {
+            "phrase": "finish my sentence",
+            "type": "片語",
+            "zh": "把我的話說完"
+          }
+        ],
+        "example": {
+          "en": "Please let me finish my sentence before you answer.",
+          "zh": "請讓我把話說完，你再回答。"
+        },
+        "exampleTts": "__cursor/assets/shining-stairs/tts/ex-08.mp3"
+      },
+      "explainAudio": "__cursor/assets/shining-stairs/explain/card-08.mp3",
+      "explainDuration": 11
+    },
+    {
+      "id": 22,
+      "start": 50.5,
+      "end": 52.7,
+      "clipStart": 50.35,
+      "clipEnd": 52.83,
+      "en": "I said, I'm not gonna hurt you.",
+      "zh": "我說，我不會傷害你。",
+      "movie": "__cursor/assets/shining-stairs/movie/22.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/22.mp3",
+      "grammar": "I said 後面直接重複原話，語氣像「我都說了…」，透出不耐煩。",
+      "vocab": [
+        {
+          "w": "I said",
+          "type": "口語",
+          "zh": "我說了…",
+          "audio": "__cursor/assets/shining-stairs/tts/w-023.mp3"
+        }
+      ],
+      "highlights": [
+        "I said"
+      ],
+      "cardId": 9,
+      "card": {
+        "id": 9,
+        "cues": [
+          22,
+          23
+        ],
+        "highlights": [
+          "I said",
+          "bash your brains in"
+        ],
+        "items": [
+          {
+            "phrase": "I said, ...",
+            "type": "口語",
+            "zh": "我說了……；我都說了……"
+          },
+          {
+            "phrase": "bash someone's brains in",
+            "type": "片語",
+            "zh": "把某人的腦袋敲開"
+          }
+        ],
+        "example": {
+          "en": "I said I'll call you later, okay?",
+          "zh": "我說了我晚點會打給你，好嗎？"
+        },
+        "exampleTts": "__cursor/assets/shining-stairs/tts/ex-09.mp3"
+      },
+      "explainAudio": "__cursor/assets/shining-stairs/explain/card-09.mp3",
+      "explainDuration": 15
+    },
+    {
+      "id": 23,
+      "start": 52.96,
+      "end": 55.3,
+      "clipStart": 52.83,
+      "clipEnd": 55.5,
+      "en": "I'm just gonna bash your brains in.",
+      "zh": "我只是要把你的腦袋敲開。",
+      "movie": "__cursor/assets/shining-stairs/movie/23.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/23.mp3",
+      "grammar": "just 把殘暴的威脅說得像件小事，和前一句「不會傷害你」形成強烈反差。",
+      "vocab": [
+        {
+          "w": "bash your brains in",
+          "type": "片語",
+          "zh": "把你的腦袋砸爛",
+          "audio": "__cursor/assets/shining-stairs/tts/w-024.mp3"
+        }
+      ],
+      "highlights": [
+        "bash your brains in"
+      ],
+      "cardId": 9,
+      "card": {
+        "id": 9,
+        "cues": [
+          22,
+          23
+        ],
+        "highlights": [
+          "I said",
+          "bash your brains in"
+        ],
+        "items": [
+          {
+            "phrase": "I said, ...",
+            "type": "口語",
+            "zh": "我說了……；我都說了……"
+          },
+          {
+            "phrase": "bash someone's brains in",
+            "type": "片語",
+            "zh": "把某人的腦袋敲開"
+          }
+        ],
+        "example": {
+          "en": "I said I'll call you later, okay?",
+          "zh": "我說了我晚點會打給你，好嗎？"
+        },
+        "exampleTts": "__cursor/assets/shining-stairs/tts/ex-09.mp3"
+      },
+      "explainAudio": "__cursor/assets/shining-stairs/explain/card-09.mp3",
+      "explainDuration": 15
+    },
+    {
+      "id": 24,
+      "start": 56.16,
+      "end": 58.26,
+      "clipStart": 56.01,
+      "clipEnd": 58.46,
+      "en": "I'm gonna bash 'em right the fuck in.",
+      "zh": "我要把它整個敲爛。",
+      "movie": "__cursor/assets/shining-stairs/movie/24.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/24.mp3",
+      "grammar": "’em 是 them 的弱讀，指上一句的 brains。right 在這裡加強語氣，表示要狠狠地砸下去。",
+      "vocab": [
+        {
+          "w": "'em",
+          "type": "口語",
+          "zh": "them 的弱讀形式",
+          "audio": "__cursor/assets/shining-stairs/tts/w-025.mp3"
+        },
+        {
+          "w": "right",
+          "type": "adv.",
+          "zh": "徹底地；用來加強語氣",
+          "audio": "__cursor/assets/shining-stairs/tts/w-026.mp3"
+        }
+      ],
+      "highlights": [
+        "'em",
+        "right"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 25,
+      "start": 60.1,
+      "end": 61.2,
+      "clipStart": 59.95,
+      "clipEnd": 61.4,
+      "en": "Stay away from me!",
+      "zh": "不要過來！",
+      "movie": "__cursor/assets/shining-stairs/movie/25.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/25.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 26,
+      "start": 62.22,
+      "end": 63.04,
+      "clipStart": 62.07,
+      "clipEnd": 63.18,
+      "en": "Don't hurt me!",
+      "zh": "不要傷害我！",
+      "movie": "__cursor/assets/shining-stairs/movie/26.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/26.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 27,
+      "start": 63.32,
+      "end": 64.84,
+      "clipStart": 63.18,
+      "clipEnd": 65.04,
+      "en": "I'm not gonna hurt you.",
+      "zh": "我不會傷害你。",
+      "movie": "__cursor/assets/shining-stairs/movie/27.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/27.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 28,
+      "start": 66.0,
+      "end": 67.02,
+      "clipStart": 65.85,
+      "clipEnd": 67.22,
+      "en": "Stay away from me!",
+      "zh": "不要過來！",
+      "movie": "__cursor/assets/shining-stairs/movie/28.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/28.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 29,
+      "start": 67.58,
+      "end": 68.24,
+      "clipStart": 67.43,
+      "clipEnd": 68.44,
+      "en": "Stay away!",
+      "zh": "走開！",
+      "movie": "__cursor/assets/shining-stairs/movie/29.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/29.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 30,
+      "start": 69.74,
+      "end": 70.18,
+      "clipStart": 69.59,
+      "clipEnd": 70.38,
+      "en": "Please!",
+      "zh": "拜託！",
+      "movie": "__cursor/assets/shining-stairs/movie/30.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/30.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 31,
+      "start": 72.32,
+      "end": 73.52,
+      "clipStart": 72.17,
+      "clipEnd": 73.72,
+      "en": "Stop swinging the bat.",
+      "zh": "別再揮球棒了。",
+      "movie": "__cursor/assets/shining-stairs/movie/31.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/31.mp3",
+      "grammar": "stop + V-ing＝「停止正在做的事」。這裡是要她別再揮球棒。",
+      "vocab": [
+        {
+          "w": "Stop swinging",
+          "type": "句型",
+          "zh": "停止揮動",
+          "audio": "__cursor/assets/shining-stairs/tts/w-027.mp3"
+        },
+        {
+          "w": "bat",
+          "type": "n.",
+          "zh": "球棒",
+          "audio": "__cursor/assets/shining-stairs/tts/w-028.mp3"
+        }
+      ],
+      "highlights": [
+        "Stop swinging",
+        "bat"
+      ],
+      "cardId": 10,
+      "card": {
+        "id": 10,
+        "cues": [
+          31
+        ],
+        "highlights": [
+          "Stop swinging",
+          "bat"
+        ],
+        "items": [
+          {
+            "phrase": "stop + V-ing",
+            "type": "句型",
+            "zh": "停止做某件事"
+          },
+          {
+            "phrase": "swing",
+            "type": "v.",
+            "zh": "揮動；擺動"
+          }
+        ],
+        "example": {
+          "en": "Stop talking and listen to me.",
+          "zh": "別再說話了，聽我說。"
+        },
+        "exampleTts": "__cursor/assets/shining-stairs/tts/ex-10.mp3"
+      },
+      "explainAudio": "__cursor/assets/shining-stairs/explain/card-10.mp3",
+      "explainDuration": 11
+    },
+    {
+      "id": 32,
+      "start": 73.92,
+      "end": 74.74,
+      "clipStart": 73.77,
+      "clipEnd": 74.94,
+      "en": "Stay away from me!",
+      "zh": "不要過來！",
+      "movie": "__cursor/assets/shining-stairs/movie/32.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/32.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 33,
+      "start": 75.88,
+      "end": 77.22,
+      "clipStart": 75.73,
+      "clipEnd": 77.4,
+      "en": "Put the bat down, Wendy.",
+      "zh": "把球棒放下，溫蒂。",
+      "movie": "__cursor/assets/shining-stairs/movie/33.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/33.mp3",
+      "grammar": "put down 可以把受詞放在中間。換成代名詞 it 時，就得說 put it down。",
+      "vocab": [
+        {
+          "w": "Put the bat down",
+          "type": "片語",
+          "zh": "把球棒放下",
+          "audio": "__cursor/assets/shining-stairs/tts/w-029.mp3"
+        }
+      ],
+      "highlights": [
+        "Put the bat down"
+      ],
+      "cardId": 11,
+      "card": {
+        "id": 11,
+        "cues": [
+          33
+        ],
+        "highlights": [
+          "Put the bat down"
+        ],
+        "items": [
+          {
+            "phrase": "put something down",
+            "type": "片語動詞",
+            "zh": "把某物放下"
+          }
+        ],
+        "example": {
+          "en": "Put your phone down and eat your dinner.",
+          "zh": "把手機放下，好好吃晚餐。"
+        },
+        "exampleTts": "__cursor/assets/shining-stairs/tts/ex-11.mp3"
+      },
+      "explainAudio": "__cursor/assets/shining-stairs/explain/card-11.mp3",
+      "explainDuration": 11
+    },
+    {
+      "id": 34,
+      "start": 77.58,
+      "end": 78.26,
+      "clipStart": 77.43,
+      "clipEnd": 78.46,
+      "en": "Stop it!",
+      "zh": "住手！",
+      "movie": "__cursor/assets/shining-stairs/movie/34.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/34.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 35,
+      "start": 80.0,
+      "end": 81.38,
+      "clipStart": 79.85,
+      "clipEnd": 81.58,
+      "en": "Wendy, give me the bat.",
+      "zh": "溫蒂，把球棒給我。",
+      "movie": "__cursor/assets/shining-stairs/movie/35.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/35.mp3",
+      "grammar": "give + 人 + 東西＝「把某物給某人」。這裡直接用原形動詞開頭，命令她交出球棒。",
+      "vocab": [
+        {
+          "w": "give me the bat",
+          "type": "句型",
+          "zh": "把球棒給我",
+          "audio": "__cursor/assets/shining-stairs/tts/w-030.mp3"
+        }
+      ],
+      "highlights": [
+        "give me the bat"
+      ],
+      "cardId": 12,
+      "card": {
+        "id": 12,
+        "cues": [
+          35
+        ],
+        "highlights": [
+          "give me the bat"
+        ],
+        "items": [
+          {
+            "phrase": "give + 人 + 物",
+            "type": "句型",
+            "zh": "把某物給某人"
+          }
+        ],
+        "example": {
+          "en": "Give me the keys, please.",
+          "zh": "麻煩把鑰匙交給我。"
+        },
+        "exampleTts": "__cursor/assets/shining-stairs/tts/ex-12.mp3"
+      },
+      "explainAudio": "__cursor/assets/shining-stairs/explain/card-12.mp3",
+      "explainDuration": 10
+    },
+    {
+      "id": 36,
+      "start": 81.94,
+      "end": 82.38,
+      "clipStart": 81.79,
+      "clipEnd": 82.58,
+      "en": "Please!",
+      "zh": "拜託！",
+      "movie": "__cursor/assets/shining-stairs/movie/36.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/36.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 37,
+      "start": 83.22,
+      "end": 83.88,
+      "clipStart": 83.07,
+      "clipEnd": 84.02,
+      "en": "Stay away!",
+      "zh": "走開！",
+      "movie": "__cursor/assets/shining-stairs/movie/37.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/37.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 38,
+      "start": 84.16,
+      "end": 84.9,
+      "clipStart": 84.02,
+      "clipEnd": 85.1,
+      "en": "Give me the bat.",
+      "zh": "把球棒給我。",
+      "movie": "__cursor/assets/shining-stairs/movie/38.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/38.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 39,
+      "start": 85.42,
+      "end": 86.04,
+      "clipStart": 85.27,
+      "clipEnd": 86.24,
+      "en": "Stop it!",
+      "zh": "住手！",
+      "movie": "__cursor/assets/shining-stairs/movie/39.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/39.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 40,
+      "start": 86.76,
+      "end": 87.78,
+      "clipStart": 86.61,
+      "clipEnd": 87.85,
+      "en": "Give me the bat.",
+      "zh": "把球棒給我。",
+      "movie": "__cursor/assets/shining-stairs/movie/40.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/40.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 41,
+      "start": 87.92,
+      "end": 89.4,
+      "clipStart": 87.85,
+      "clipEnd": 89.43,
+      "en": "Stay away from me!",
+      "zh": "不要過來！",
+      "movie": "__cursor/assets/shining-stairs/movie/41.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/41.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 42,
+      "start": 89.46,
+      "end": 90.7,
+      "clipStart": 89.43,
+      "clipEnd": 90.78,
+      "en": "Stop swinging the bat.",
+      "zh": "別再揮球棒了。",
+      "movie": "__cursor/assets/shining-stairs/movie/42.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/42.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 43,
+      "start": 90.86,
+      "end": 91.28,
+      "clipStart": 90.78,
+      "clipEnd": 91.48,
+      "en": "Please stop!",
+      "zh": "拜託住手！",
+      "movie": "__cursor/assets/shining-stairs/movie/43.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/43.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 44,
+      "start": 91.92,
+      "end": 92.76,
+      "clipStart": 91.77,
+      "clipEnd": 92.96,
+      "en": "Give me the bat.",
+      "zh": "把球棒給我。",
+      "movie": "__cursor/assets/shining-stairs/movie/44.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/44.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 45,
+      "start": 93.4,
+      "end": 94.04,
+      "clipStart": 93.25,
+      "clipEnd": 94.16,
+      "en": "Stay away!",
+      "zh": "走開！",
+      "movie": "__cursor/assets/shining-stairs/movie/45.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/45.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 46,
+      "start": 94.28,
+      "end": 94.6,
+      "clipStart": 94.16,
+      "clipEnd": 94.8,
+      "en": "Wendy!",
+      "zh": "溫蒂！",
+      "movie": "__cursor/assets/shining-stairs/movie/46.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/46.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 47,
+      "start": 95.12,
+      "end": 95.7,
+      "clipStart": 94.97,
+      "clipEnd": 95.76,
+      "en": "Stay away!",
+      "zh": "走開！",
+      "movie": "__cursor/assets/shining-stairs/movie/47.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/47.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 48,
+      "start": 95.82,
+      "end": 96.48,
+      "clipStart": 95.76,
+      "clipEnd": 96.66,
+      "en": "Give me the bat.",
+      "zh": "把球棒給我。",
+      "movie": "__cursor/assets/shining-stairs/movie/48.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/48.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 49,
+      "start": 96.84,
+      "end": 97.18,
+      "clipStart": 96.69,
+      "clipEnd": 97.21,
+      "en": "Stay away!",
+      "zh": "走開！",
+      "movie": "__cursor/assets/shining-stairs/movie/49.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/49.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 50,
+      "start": 97.24,
+      "end": 97.86,
+      "clipStart": 97.21,
+      "clipEnd": 97.97,
+      "en": "Give me the bat.",
+      "zh": "把球棒給我。",
+      "movie": "__cursor/assets/shining-stairs/movie/50.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/50.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 51,
+      "start": 98.08,
+      "end": 98.98,
+      "clipStart": 97.97,
+      "clipEnd": 99.18,
+      "en": "Ah! Goddamn!",
+      "zh": "啊！該死！",
+      "movie": "__cursor/assets/shining-stairs/movie/51.mp3",
+      "tts": "__cursor/assets/shining-stairs/tts/51.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    }
+  ]
+}

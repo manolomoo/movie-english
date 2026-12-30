@@ -92,6 +92,19 @@
       "sentences": 51,
       "tagline": "傑克把揮著球棒的溫蒂逼上樓梯",
       "blurb": "《鬼店》樓梯名場面：傑克一步步逼近揮著球棒的溫蒂，溫柔的暱稱後藏著可怕的威脅。逐句聽原音、對中文、學警告、命令與口語句型。"
+    },
+    {
+      "id": "sky-rojo-surf",
+      "file": "data/sky-rojo-surf.json",
+      "lang": "es",
+      "title": "【西語】海邊的邀約",
+      "titleEn": "¿Te animas? (Sky Rojo)",
+      "film": "紅日狂花 Sky Rojo (S2)",
+      "year": 2021,
+      "duration": "1:07",
+      "sentences": 23,
+      "tagline": "西語｜Coral 在海邊被邀下水",
+      "blurb": "《紅日狂花》第二季海邊戲：Moisés 邀 Coral 下水，她嫌自己穿得不適合這個場合。之後背景響起 Lali 的〈Pa' que me quieras〉。逐句聽原音、對中文、學西班牙口語和虛擬式。"
     }
   ]
 }

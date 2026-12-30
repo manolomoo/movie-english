@@ -56,6 +56,18 @@
       "sentences": 57,
       "tagline": "喬登試探瑞士銀行的保密底線",
       "blurb": "喬登到日內瓦的瑞士銀行，試探銀行保密法能保護他多少，銀行家最後暗示可以用別人的名字開戶。逐句聽原音、對中文、學正式寒暄與商務談判英文。"
+    },
+    {
+      "id": "frozen-olaf",
+      "file": "data/frozen-olaf.json",
+      "title": "遇見雪寶",
+      "titleEn": "Meeting Olaf",
+      "film": "冰雪奇緣 Frozen",
+      "year": 2013,
+      "duration": "2:18",
+      "sentences": 66,
+      "blurb": "安娜和克斯托夫在雪林裡遇見會說話的雪人雪寶。逐句聽原音、對中文、學可愛又道地的日常口語。",
+      "tagline": "安娜在雪林遇見愛抱抱的雪寶"
     }
   ]
 }

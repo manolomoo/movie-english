@@ -1,0 +1,1967 @@
+{
+  "id": "frozen-olaf",
+  "title": "遇見雪寶",
+  "titleEn": "Meeting Olaf",
+  "film": "冰雪奇緣 Frozen",
+  "year": 2013,
+  "duration": "2:18",
+  "youtube": "https://www.youtube.com/watch?v=H-_Wx7VETxE",
+  "youtubeId": "H-_Wx7VETxE",
+  "youtubeShort": "https://youtu.be/H-_Wx7VETxE",
+  "sourceTitle": "Frozen- Meeting Olaf Clip (HD)",
+  "channel": "MrHDmovieclips",
+  "sentenceCount": 66,
+  "sentences": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 3.42,
+      "clipStart": 0,
+      "clipEnd": 3.62,
+      "en": "I never knew winter could be so beautiful.",
+      "zh": "我從來不知道冬天可以這麼美。",
+      "movie": "__cursor/assets/frozen-olaf/movie/01.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/01.mp3",
+      "grammar": "「never knew + 子句」表示「以前從來不知道」，帶點驚喜的語氣。could be 在這裡表示「竟然可以」。",
+      "vocab": [
+        {
+          "w": "never knew",
+          "type": "片語",
+          "zh": "從來不知道",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-001.mp3"
+        },
+        {
+          "w": "could be so...",
+          "type": "句型",
+          "zh": "竟然可以這麼⋯",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-002.mp3"
+        }
+      ],
+      "highlights": [
+        "never knew",
+        "could be so beautiful"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 2,
+      "start": 5.16,
+      "end": 8.4,
+      "clipStart": 5.01,
+      "clipEnd": 8.44,
+      "en": "Yeah, it really is beautiful, isn't it?",
+      "zh": "對啊，真的很美，對不對？",
+      "movie": "__cursor/assets/frozen-olaf/movie/02.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/02.mp3",
+      "grammar": "句尾的 isn't it? 是附加問句，用來徵求對方同意，意思接近「對吧？」。",
+      "vocab": [
+        {
+          "w": "isn't it?",
+          "type": "句型",
+          "zh": "不是嗎？／對吧？",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-003.mp3"
+        },
+        {
+          "w": "really",
+          "type": "adv.",
+          "zh": "真的、的確",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-004.mp3"
+        }
+      ],
+      "highlights": [
+        "isn't it?"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 3,
+      "start": 8.46,
+      "end": 10.2,
+      "clipStart": 8.42,
+      "clipEnd": 10.38,
+      "en": "But it's so white.",
+      "zh": "可是好白喔。",
+      "movie": "__cursor/assets/frozen-olaf/movie/03.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/03.mp3",
+      "grammar": "But 用來轉折，帶出前面讚美之後的小抱怨。so 加形容詞是在強調程度。",
+      "vocab": [
+        {
+          "w": "so + adj.",
+          "type": "句型",
+          "zh": "這麼⋯、好⋯",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-005.mp3"
+        },
+        {
+          "w": "white",
+          "type": "adj.",
+          "zh": "白色的",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-006.mp3"
+        }
+      ],
+      "highlights": [
+        "so white"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 4,
+      "start": 10.4,
+      "end": 12,
+      "clipStart": 10.25,
+      "clipEnd": 12.2,
+      "en": "You know, how about a little color?",
+      "zh": "欸，加點顏色怎麼樣？",
+      "movie": "__cursor/assets/frozen-olaf/movie/04.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/04.mp3",
+      "grammar": "「How about + 名詞？」是常用的提議句型，意思是「⋯怎麼樣？」。You know 只是口語的開場填充詞。",
+      "vocab": [
+        {
+          "w": "How about...?",
+          "type": "句型",
+          "zh": "⋯怎麼樣？（提議）",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-007.mp3"
+        },
+        {
+          "w": "you know",
+          "type": "口語",
+          "zh": "你知道嘛（填充詞）",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-008.mp3"
+        }
+      ],
+      "highlights": [
+        "how about a little color",
+        "how about"
+      ],
+      "cardId": 1,
+      "card": {
+        "id": 1,
+        "cues": [
+          4
+        ],
+        "highlights": [
+          "how about"
+        ],
+        "items": [
+          {
+            "phrase": "How about ...?",
+            "type": "建議句型",
+            "zh": "要不要試試……？"
+          }
+        ],
+        "example": {
+          "en": "How about taking the train so we can both relax?",
+          "zh": "我們搭火車好不好？這樣兩個人都能休息一下。"
+        },
+        "exampleTts": "__cursor/assets/frozen-olaf/tts/ex-01.mp3"
+      },
+      "explainAudio": "__cursor/assets/frozen-olaf/explain/card-01.mp3",
+      "explainDuration": 12
+    },
+    {
+      "id": 5,
+      "start": 12.28,
+      "end": 15.5,
+      "clipStart": 12.13,
+      "clipEnd": 15.58,
+      "en": "I'm thinking, like, maybe some crimson, chartreuse.",
+      "zh": "我在想，也許來點深紅、黃綠色。",
+      "movie": "__cursor/assets/frozen-olaf/movie/05.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/05.mp3",
+      "grammar": "like 和 maybe 都是口語裡讓語氣變柔和的填充詞，表示「大概、比如說」。",
+      "vocab": [
+        {
+          "w": "crimson",
+          "type": "n.",
+          "zh": "深紅色",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-009.mp3"
+        },
+        {
+          "w": "chartreuse",
+          "type": "n.",
+          "zh": "黃綠色",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-010.mp3"
+        },
+        {
+          "w": "like",
+          "type": "口語",
+          "zh": "像是、比如（填充詞）",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-011.mp3"
+        }
+      ],
+      "highlights": [
+        "crimson",
+        "chartreuse",
+        "I'm thinking"
+      ],
+      "cardId": 2,
+      "card": {
+        "id": 2,
+        "cues": [
+          5
+        ],
+        "highlights": [
+          "I'm thinking"
+        ],
+        "items": [
+          {
+            "phrase": "I'm thinking ...",
+            "type": "口語句型",
+            "zh": "我在想，要不要……"
+          }
+        ],
+        "example": {
+          "en": "I'm thinking we could invite your parents over for dinner.",
+          "zh": "我在想，要不要請你爸媽來家裡吃晚餐？"
+        },
+        "exampleTts": "__cursor/assets/frozen-olaf/tts/ex-02.mp3"
+      },
+      "explainAudio": "__cursor/assets/frozen-olaf/explain/card-02.mp3",
+      "explainDuration": 11
+    },
+    {
+      "id": 6,
+      "start": 15.6,
+      "end": 16.86,
+      "clipStart": 15.52,
+      "clipEnd": 17.06,
+      "en": "How about yellow?",
+      "zh": "那黃色呢？",
+      "movie": "__cursor/assets/frozen-olaf/movie/06.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/06.mp3",
+      "grammar": "How about 後面直接接名詞，用來提出建議。",
+      "vocab": [
+        {
+          "w": "How about...?",
+          "type": "句型",
+          "zh": "⋯怎麼樣？",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-012.mp3"
+        },
+        {
+          "w": "yellow",
+          "type": "n.",
+          "zh": "黃色",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-013.mp3"
+        }
+      ],
+      "highlights": [
+        "How about"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 7,
+      "start": 17.38,
+      "end": 18.66,
+      "clipStart": 17.23,
+      "clipEnd": 18.7,
+      "en": "No, not yellow.",
+      "zh": "不，不要黃色。",
+      "movie": "__cursor/assets/frozen-olaf/movie/07.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/07.mp3",
+      "grammar": "「not + 名詞」是省略句，完整說法是 Not yellow, please.，用來否定特定選項。",
+      "vocab": [
+        {
+          "w": "not...",
+          "type": "句型",
+          "zh": "不要⋯（否定特定選項）",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-014.mp3"
+        }
+      ],
+      "highlights": [
+        "not yellow"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 8,
+      "start": 18.72,
+      "end": 19.46,
+      "clipStart": 18.68,
+      "clipEnd": 19.66,
+      "en": "Yellow and snow?",
+      "zh": "黃色加雪？",
+      "movie": "__cursor/assets/frozen-olaf/movie/08.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/08.mp3",
+      "grammar": "用名詞片語加上揚的語調當問句，表示驚訝或質疑。這裡暗指「黃色的雪」很噁心。",
+      "vocab": [
+        {
+          "w": "snow",
+          "type": "n.",
+          "zh": "雪",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-015.mp3"
+        }
+      ],
+      "highlights": [
+        "Yellow and snow?"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 9,
+      "start": 20.28,
+      "end": 21.1,
+      "clipStart": 20.13,
+      "clipEnd": 21.3,
+      "en": "No go.",
+      "zh": "不行。",
+      "movie": "__cursor/assets/frozen-olaf/movie/09.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/09.mp3",
+      "grammar": "No go 是口語慣用語，意思是「不行、行不通」，這裡 go 和 snow 押韻。",
+      "vocab": [
+        {
+          "w": "no go",
+          "type": "口語",
+          "zh": "不行、行不通",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-016.mp3"
+        }
+      ],
+      "highlights": [
+        "No go"
+      ],
+      "cardId": 3,
+      "card": {
+        "id": 3,
+        "cues": [
+          9
+        ],
+        "highlights": [
+          "No go"
+        ],
+        "items": [
+          {
+            "phrase": "a no-go",
+            "type": "口語用法",
+            "zh": "行不通"
+          }
+        ],
+        "example": {
+          "en": "Friday's a no-go for me. Could we meet on Saturday instead?",
+          "zh": "我星期五沒辦法耶，能不能改成星期六呢？"
+        },
+        "exampleTts": "__cursor/assets/frozen-olaf/tts/ex-03.mp3"
+      },
+      "explainAudio": "__cursor/assets/frozen-olaf/explain/card-03.mp3",
+      "explainDuration": 13
+    },
+    {
+      "id": 10,
+      "start": 24.5,
+      "end": 25.38,
+      "clipStart": 24.35,
+      "clipEnd": 25.58,
+      "en": "Am I right?",
+      "zh": "我說得對吧？",
+      "movie": "__cursor/assets/frozen-olaf/movie/10.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/10.mp3",
+      "grammar": "Am I right? 用來向對方尋求認同，意思接近「我說得對吧？」。",
+      "vocab": [
+        {
+          "w": "Am I right?",
+          "type": "口語",
+          "zh": "我說得對吧？",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-017.mp3"
+        }
+      ],
+      "highlights": [
+        "Am I right?"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 11,
+      "start": 26.6,
+      "end": 27.12,
+      "clipStart": 26.45,
+      "clipEnd": 27.24,
+      "en": "Hi.",
+      "zh": "嗨。",
+      "movie": "__cursor/assets/frozen-olaf/movie/11.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/11.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 12,
+      "start": 27.26,
+      "end": 27.88,
+      "clipStart": 27.14,
+      "clipEnd": 28.08,
+      "en": "You're creepy.",
+      "zh": "你好恐怖。",
+      "movie": "__cursor/assets/frozen-olaf/movie/12.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/12.mp3",
+      "grammar": "creepy 形容讓人毛骨悚然、渾身不舒服的人或東西，口語很常用。",
+      "vocab": [
+        {
+          "w": "creepy",
+          "type": "adj.",
+          "zh": "令人毛骨悚然的、怪怪的",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-018.mp3"
+        }
+      ],
+      "highlights": [
+        "creepy"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 13,
+      "start": 28.14,
+      "end": 29.14,
+      "clipStart": 27.99,
+      "clipEnd": 29.14,
+      "en": "Whoa! I don't want it.",
+      "zh": "哇！我不要！",
+      "movie": "__cursor/assets/frozen-olaf/movie/13.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/13.mp3",
+      "grammar": "Whoa 是驚嚇或驚訝的感嘆詞。I don't want it 直接拒絕對方遞過來的東西。",
+      "vocab": [
+        {
+          "w": "whoa",
+          "type": "口語",
+          "zh": "哇！（驚訝、驚嚇）",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-019.mp3"
+        },
+        {
+          "w": "I don't want it.",
+          "type": "句型",
+          "zh": "我不要。",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-020.mp3"
+        }
+      ],
+      "highlights": [
+        "I don't want it"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 14,
+      "start": 29.14,
+      "end": 30.12,
+      "clipStart": 29.14,
+      "clipEnd": 30.12,
+      "en": "Whoa, back at you!",
+      "zh": "哇，丟回去給你！",
+      "movie": "__cursor/assets/frozen-olaf/movie/14.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/14.mp3",
+      "grammar": "back at you 字面是「丟回給你」，這裡是克里斯托夫把雪寶的頭丟回給安娜。平常別人對你說祝福或稱讚時，回一句 Back at you! 就是「你也一樣」。",
+      "vocab": [
+        {
+          "w": "back at you",
+          "type": "口語",
+          "zh": "丟回給你；你也一樣",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-021.mp3"
+        }
+      ],
+      "highlights": [
+        "back at you"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 15,
+      "start": 30.14,
+      "end": 30.9,
+      "clipStart": 30.14,
+      "clipEnd": 30.98,
+      "en": "Please don't drop me.",
+      "zh": "拜託別把我摔下去。",
+      "movie": "__cursor/assets/frozen-olaf/movie/15.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/15.mp3",
+      "grammar": "「Please don't + 動詞」是禮貌的否定請求，意思是「拜託不要⋯」。",
+      "vocab": [
+        {
+          "w": "drop",
+          "type": "v.",
+          "zh": "使掉落、弄掉",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-022.mp3"
+        },
+        {
+          "w": "Please don't...",
+          "type": "句型",
+          "zh": "拜託不要⋯",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-023.mp3"
+        }
+      ],
+      "highlights": [
+        "don't drop me"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 16,
+      "start": 31,
+      "end": 31.72,
+      "clipStart": 30.92,
+      "clipEnd": 31.88,
+      "en": "Come on, it's just a head.",
+      "zh": "拜託，只是一顆頭而已。",
+      "movie": "__cursor/assets/frozen-olaf/movie/16.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/16.mp3",
+      "grammar": "Come on 在這裡是「拜託，別這樣」，just 表示「只不過是」，用來淡化事情的嚴重性。",
+      "vocab": [
+        {
+          "w": "come on",
+          "type": "口語",
+          "zh": "拜託、別這樣",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-024.mp3"
+        },
+        {
+          "w": "just",
+          "type": "adv.",
+          "zh": "只不過",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-025.mp3"
+        }
+      ],
+      "highlights": [
+        "Come on",
+        "just a head"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 17,
+      "start": 31.9,
+      "end": 32.04,
+      "clipStart": 31.75,
+      "clipEnd": 32.1,
+      "en": "No!",
+      "zh": "不要！",
+      "movie": "__cursor/assets/frozen-olaf/movie/17.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/17.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 18,
+      "start": 32.12,
+      "end": 33.6,
+      "clipStart": 32.06,
+      "clipEnd": 33.66,
+      "en": "All right, we got off to a bad start.",
+      "zh": "好吧，我們一開始有點不愉快。",
+      "movie": "__cursor/assets/frozen-olaf/movie/18.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/18.mp3",
+      "grammar": "get off to a bad start 是慣用語，意思是「一開始就不順利」。口語常說 we got 而不用 we've got。",
+      "vocab": [
+        {
+          "w": "get off to a bad start",
+          "type": "片語",
+          "zh": "開頭不順、出師不利",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-026.mp3"
+        },
+        {
+          "w": "all right",
+          "type": "口語",
+          "zh": "好吧",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-027.mp3"
+        }
+      ],
+      "highlights": [
+        "got off to a bad start"
+      ],
+      "cardId": 4,
+      "card": {
+        "id": 4,
+        "cues": [
+          18
+        ],
+        "highlights": [
+          "got off to a bad start"
+        ],
+        "items": [
+          {
+            "phrase": "get off to a bad start",
+            "type": "慣用語",
+            "zh": "一開始就不太順利"
+          }
+        ],
+        "example": {
+          "en": "We got off to a bad start, but now we’re close friends.",
+          "zh": "我們剛認識的時候處得不太好，現在感情可好了。"
+        },
+        "exampleTts": "__cursor/assets/frozen-olaf/tts/ex-04.mp3"
+      },
+      "explainAudio": "__cursor/assets/frozen-olaf/explain/card-04.mp3",
+      "explainDuration": 14
+    },
+    {
+      "id": 19,
+      "start": 33.68,
+      "end": 34.52,
+      "clipStart": 33.62,
+      "clipEnd": 34.72,
+      "en": "Ew, ew, the body!",
+      "zh": "噁，噁，身體！",
+      "movie": "__cursor/assets/frozen-olaf/movie/19.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/19.mp3",
+      "grammar": "Ew 是表示噁心、嫌棄的感嘆詞，常重複說來加強語氣。",
+      "vocab": [
+        {
+          "w": "ew",
+          "type": "口語",
+          "zh": "噁！（嫌惡）",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-028.mp3"
+        },
+        {
+          "w": "body",
+          "type": "n.",
+          "zh": "身體",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-029.mp3"
+        }
+      ],
+      "highlights": [
+        "Ew, ew"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 20,
+      "start": 38.9,
+      "end": 40.54,
+      "clipStart": 38.75,
+      "clipEnd": 40.56,
+      "en": "Wait, what am I looking at right now?",
+      "zh": "等等，我現在看到的是什麼？",
+      "movie": "__cursor/assets/frozen-olaf/movie/20.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/20.mp3",
+      "grammar": "What am I looking at? 表示看到怪東西時的困惑，right now 強調「此時此刻」。",
+      "vocab": [
+        {
+          "w": "look at",
+          "type": "片語動詞",
+          "zh": "看著",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-030.mp3"
+        },
+        {
+          "w": "right now",
+          "type": "片語",
+          "zh": "現在、此刻",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-031.mp3"
+        }
+      ],
+      "highlights": [
+        "what am I looking at"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 21,
+      "start": 40.58,
+      "end": 42.16,
+      "clipStart": 40.56,
+      "clipEnd": 42.36,
+      "en": "Why are you hanging off the earth like a bat?",
+      "zh": "你為什麼像蝙蝠一樣倒掛在地上？",
+      "movie": "__cursor/assets/frozen-olaf/movie/21.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/21.mp3",
+      "grammar": "hang off 表示「從⋯垂掛下來」，like a bat 是比喻，「像蝙蝠一樣」。",
+      "vocab": [
+        {
+          "w": "hang off",
+          "type": "片語動詞",
+          "zh": "從⋯垂掛下來",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-032.mp3"
+        },
+        {
+          "w": "bat",
+          "type": "n.",
+          "zh": "蝙蝠",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-033.mp3"
+        }
+      ],
+      "highlights": [
+        "hanging off",
+        "like a bat"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 22,
+      "start": 43.06,
+      "end": 44.38,
+      "clipStart": 42.91,
+      "clipEnd": 44.58,
+      "en": "All right, wait one second.",
+      "zh": "好，等我一下。",
+      "movie": "__cursor/assets/frozen-olaf/movie/22.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/22.mp3",
+      "grammar": "wait one second 是口語，意思是「等一下」，也可以說 wait a second。",
+      "vocab": [
+        {
+          "w": "wait one second",
+          "type": "口語",
+          "zh": "等一下",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-034.mp3"
+        }
+      ],
+      "highlights": [
+        "wait one second"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 23,
+      "start": 44.6,
+      "end": 48.2,
+      "clipStart": 44.45,
+      "clipEnd": 48.36,
+      "en": "Oh! Thank you.",
+      "zh": "喔！謝謝你。",
+      "movie": "__cursor/assets/frozen-olaf/movie/23.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/23.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 24,
+      "start": 48.38,
+      "end": 48.98,
+      "clipStart": 48.23,
+      "clipEnd": 49.18,
+      "en": "You're welcome.",
+      "zh": "不客氣。",
+      "movie": "__cursor/assets/frozen-olaf/movie/24.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/24.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 25,
+      "start": 49.22,
+      "end": 49.98,
+      "clipStart": 49.07,
+      "clipEnd": 50.18,
+      "en": "Now I'm perfect.",
+      "zh": "現在我完美了。",
+      "movie": "__cursor/assets/frozen-olaf/movie/25.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/25.mp3",
+      "grammar": "句首的 Now 表示「這下子、現在」，強調狀態因為剛剛發生的事而改變。",
+      "vocab": [
+        {
+          "w": "perfect",
+          "type": "adj.",
+          "zh": "完美的",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-035.mp3"
+        },
+        {
+          "w": "now",
+          "type": "adv.",
+          "zh": "這下子",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-036.mp3"
+        }
+      ],
+      "highlights": [
+        "Now I'm perfect"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 26,
+      "start": 51.7,
+      "end": 52.42,
+      "clipStart": 51.55,
+      "clipEnd": 52.62,
+      "en": "Well, almost.",
+      "zh": "嗯，差不多啦。",
+      "movie": "__cursor/assets/frozen-olaf/movie/26.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/26.mp3",
+      "grammar": "Well 用來停頓、修正前面的話，almost 表示「幾乎、差一點」，等於推翻剛才說的「完美」。",
+      "vocab": [
+        {
+          "w": "almost",
+          "type": "adv.",
+          "zh": "幾乎、差一點",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-037.mp3"
+        },
+        {
+          "w": "well",
+          "type": "口語",
+          "zh": "嗯⋯（修正語氣）",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-038.mp3"
+        }
+      ],
+      "highlights": [
+        "almost"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 27,
+      "start": 52.94,
+      "end": 54.98,
+      "clipStart": 52.79,
+      "clipEnd": 55.18,
+      "en": "It was like my whole life got turned upside down.",
+      "zh": "我感覺整個人生都顛倒過來了。",
+      "movie": "__cursor/assets/frozen-olaf/movie/27.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/27.mp3",
+      "grammar": "「get + 過去分詞」是口語的被動語態。turn upside down 本義是上下顛倒，這裡一語雙關，Olaf 的身體真的倒過來了。",
+      "vocab": [
+        {
+          "w": "upside down",
+          "type": "片語",
+          "zh": "上下顛倒",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-039.mp3"
+        },
+        {
+          "w": "get turned",
+          "type": "句型",
+          "zh": "被翻轉（get 被動）",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-040.mp3"
+        },
+        {
+          "w": "whole life",
+          "type": "片語",
+          "zh": "整個人生",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-041.mp3"
+        }
+      ],
+      "highlights": [
+        "turned upside down",
+        "got turned upside down"
+      ],
+      "cardId": 5,
+      "card": {
+        "id": 5,
+        "cues": [
+          27
+        ],
+        "highlights": [
+          "got turned upside down"
+        ],
+        "items": [
+          {
+            "phrase": "get turned upside down",
+            "type": "慣用語",
+            "zh": "被徹底打亂"
+          }
+        ],
+        "example": {
+          "en": "My whole routine got turned upside down when I started working nights.",
+          "zh": "自從開始上夜班，我原本的作息就全亂了。"
+        },
+        "exampleTts": "__cursor/assets/frozen-olaf/tts/ex-05.mp3"
+      },
+      "explainAudio": "__cursor/assets/frozen-olaf/explain/card-05.mp3",
+      "explainDuration": 13
+    },
+    {
+      "id": 28,
+      "start": 55.4,
+      "end": 56.92,
+      "clipStart": 55.25,
+      "clipEnd": 57.12,
+      "en": "Oh, too hard. I'm sorry.",
+      "zh": "喔，太用力了，對不起。",
+      "movie": "__cursor/assets/frozen-olaf/movie/28.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/28.mp3",
+      "grammar": "too hard 是省略句，指「（插得）太用力了」。too 加形容詞表示「過度」。",
+      "vocab": [
+        {
+          "w": "too + adj.",
+          "type": "句型",
+          "zh": "太⋯（過度）",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-042.mp3"
+        },
+        {
+          "w": "hard",
+          "type": "adv.",
+          "zh": "用力地",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-043.mp3"
+        }
+      ],
+      "highlights": [
+        "too hard"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 29,
+      "start": 57.46,
+      "end": 58.14,
+      "clipStart": 57.31,
+      "clipEnd": 58.22,
+      "en": "Head rush!",
+      "zh": "頭好暈！",
+      "movie": "__cursor/assets/frozen-olaf/movie/29.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/29.mp3",
+      "grammar": "head rush 指突然起身或倒立後那種頭暈、血衝腦門的感覺。",
+      "vocab": [
+        {
+          "w": "head rush",
+          "type": "n.",
+          "zh": "頭暈、血衝腦門",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-044.mp3"
+        }
+      ],
+      "highlights": [
+        "Head rush"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 30,
+      "start": 58.24,
+      "end": 58.9,
+      "clipStart": 58.16,
+      "clipEnd": 59.1,
+      "en": "Are you okay?",
+      "zh": "你還好嗎？",
+      "movie": "__cursor/assets/frozen-olaf/movie/30.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/30.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 31,
+      "start": 59.14,
+      "end": 62.08,
+      "clipStart": 58.99,
+      "clipEnd": 62.28,
+      "en": "Are you kidding me? I am wonderful!",
+      "zh": "開什麼玩笑？我好得不得了！",
+      "movie": "__cursor/assets/frozen-olaf/movie/31.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/31.mp3",
+      "grammar": "Are you kidding me? 字面是「你在開玩笑嗎？」，這裡用來帶出「當然好得很」的意思。",
+      "vocab": [
+        {
+          "w": "Are you kidding me?",
+          "type": "口語",
+          "zh": "你在開玩笑吧？",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-045.mp3"
+        },
+        {
+          "w": "wonderful",
+          "type": "adj.",
+          "zh": "極好的",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-046.mp3"
+        }
+      ],
+      "highlights": [
+        "Are you kidding me?"
+      ],
+      "cardId": 6,
+      "card": {
+        "id": 6,
+        "cues": [
+          31
+        ],
+        "highlights": [
+          "Are you kidding me?"
+        ],
+        "items": [
+          {
+            "phrase": "Are you kidding me?",
+            "type": "口語問句",
+            "zh": "你開玩笑吧？"
+          }
+        ],
+        "example": {
+          "en": "Are you kidding me? You got us front-row seats?",
+          "zh": "你開玩笑吧？你居然幫我們買到第一排的票？"
+        },
+        "exampleTts": "__cursor/assets/frozen-olaf/tts/ex-06.mp3"
+      },
+      "explainAudio": "__cursor/assets/frozen-olaf/explain/card-06.mp3",
+      "explainDuration": 13
+    },
+    {
+      "id": 32,
+      "start": 62.56,
+      "end": 64,
+      "clipStart": 62.41,
+      "clipEnd": 64.2,
+      "en": "I've always wanted a nose.",
+      "zh": "我一直好想要一個鼻子。",
+      "movie": "__cursor/assets/frozen-olaf/movie/32.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/32.mp3",
+      "grammar": "現在完成式 have always wanted 表示「一直以來都很想要」，從過去延續到現在的願望。",
+      "vocab": [
+        {
+          "w": "have always wanted",
+          "type": "句型",
+          "zh": "一直都很想要",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-047.mp3"
+        },
+        {
+          "w": "nose",
+          "type": "n.",
+          "zh": "鼻子",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-048.mp3"
+        }
+      ],
+      "highlights": [
+        "I've always wanted"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 33,
+      "start": 64.26,
+      "end": 67.24,
+      "clipStart": 64.11,
+      "clipEnd": 67.44,
+      "en": "It's so cute. It's like a little baby unicorn.",
+      "zh": "好可愛喔，就像一隻小小的獨角獸寶寶。",
+      "movie": "__cursor/assets/frozen-olaf/movie/33.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/33.mp3",
+      "grammar": "It's like... 用來打比方，意思是「就像⋯一樣」。",
+      "vocab": [
+        {
+          "w": "cute",
+          "type": "adj.",
+          "zh": "可愛的",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-049.mp3"
+        },
+        {
+          "w": "unicorn",
+          "type": "n.",
+          "zh": "獨角獸",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-050.mp3"
+        },
+        {
+          "w": "It's like...",
+          "type": "句型",
+          "zh": "就像⋯一樣",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-051.mp3"
+        }
+      ],
+      "highlights": [
+        "little baby unicorn"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 34,
+      "start": 67.84,
+      "end": 71.56,
+      "clipStart": 67.69,
+      "clipEnd": 71.76,
+      "en": "What? Hey, whoa! Oh, I love it even more.",
+      "zh": "什麼？嘿，哇！喔，我更愛它了。",
+      "movie": "__cursor/assets/frozen-olaf/movie/34.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/34.mp3",
+      "grammar": "even more 用來加強比較，表示「更加、甚至更」。",
+      "vocab": [
+        {
+          "w": "even more",
+          "type": "片語",
+          "zh": "更加",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-052.mp3"
+        }
+      ],
+      "highlights": [
+        "I love it even more"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 35,
+      "start": 71.84,
+      "end": 74.38,
+      "clipStart": 71.69,
+      "clipEnd": 74.58,
+      "en": "All right, let's start this thing over.",
+      "zh": "好，我們重新來過。",
+      "movie": "__cursor/assets/frozen-olaf/movie/35.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/35.mp3",
+      "grammar": "start over 是「重新開始」。Let's 用來提議大家一起做某事。",
+      "vocab": [
+        {
+          "w": "start over",
+          "type": "片語動詞",
+          "zh": "重新開始",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-053.mp3"
+        },
+        {
+          "w": "let's...",
+          "type": "句型",
+          "zh": "我們來⋯吧",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-054.mp3"
+        }
+      ],
+      "highlights": [
+        "start this thing over"
+      ],
+      "cardId": 7,
+      "card": {
+        "id": 7,
+        "cues": [
+          35
+        ],
+        "highlights": [
+          "start this thing over"
+        ],
+        "items": [
+          {
+            "phrase": "start something over",
+            "type": "動詞片語",
+            "zh": "從頭再來一次"
+          }
+        ],
+        "example": {
+          "en": "Let's start the recording over. I forgot to turn on the mic.",
+          "zh": "我們從頭再錄一次吧，我剛剛忘了開麥克風。"
+        },
+        "exampleTts": "__cursor/assets/frozen-olaf/tts/ex-07.mp3"
+      },
+      "explainAudio": "__cursor/assets/frozen-olaf/explain/card-07.mp3",
+      "explainDuration": 13
+    },
+    {
+      "id": 36,
+      "start": 74.78,
+      "end": 78.22,
+      "clipStart": 74.63,
+      "clipEnd": 78.42,
+      "en": "Hi, everyone. I'm Olaf, and I like warm hugs.",
+      "zh": "大家好，我是雪寶，我喜歡溫暖的抱抱。",
+      "movie": "__cursor/assets/frozen-olaf/movie/36.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/36.mp3",
+      "grammar": "「I'm + 名字」是最自然的自我介紹方式，後面接 I like... 說自己的喜好。",
+      "vocab": [
+        {
+          "w": "warm",
+          "type": "adj.",
+          "zh": "溫暖的",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-055.mp3"
+        },
+        {
+          "w": "hug",
+          "type": "n.",
+          "zh": "擁抱",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-056.mp3"
+        }
+      ],
+      "highlights": [
+        "warm hugs"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 37,
+      "start": 79.66,
+      "end": 80.22,
+      "clipStart": 79.51,
+      "clipEnd": 80.42,
+      "en": "Olaf?",
+      "zh": "雪寶？",
+      "movie": "__cursor/assets/frozen-olaf/movie/37.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/37.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 38,
+      "start": 83.88,
+      "end": 85.82,
+      "clipStart": 83.73,
+      "clipEnd": 86.02,
+      "en": "That's right, Olaf!",
+      "zh": "沒錯，雪寶！",
+      "movie": "__cursor/assets/frozen-olaf/movie/38.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/38.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 39,
+      "start": 86.84,
+      "end": 88.34,
+      "clipStart": 86.69,
+      "clipEnd": 88.54,
+      "en": "And you are?",
+      "zh": "那你是？",
+      "movie": "__cursor/assets/frozen-olaf/movie/39.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/39.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 40,
+      "start": 89.56,
+      "end": 91.7,
+      "clipStart": 89.41,
+      "clipEnd": 91.88,
+      "en": "Oh, um... I'm Anna.",
+      "zh": "喔，嗯……我是安娜。",
+      "movie": "__cursor/assets/frozen-olaf/movie/40.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/40.mp3",
+      "grammar": "um 是口語裡思考時的猶豫填充詞，等於中文的「呃⋯」。",
+      "vocab": [
+        {
+          "w": "um",
+          "type": "口語",
+          "zh": "呃⋯（猶豫）",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-057.mp3"
+        }
+      ],
+      "highlights": [
+        "um"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 41,
+      "start": 91.9,
+      "end": 94.12,
+      "clipStart": 91.75,
+      "clipEnd": 94.32,
+      "en": "And who's the funky-looking donkey over there?",
+      "zh": "那邊那隻怪模怪樣的驢子是誰？",
+      "movie": "__cursor/assets/frozen-olaf/movie/41.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/41.mp3",
+      "grammar": "「Who's the...?」用來問某人是誰。funky-looking 是用連字號組成的複合形容詞，意思是「長得怪怪的」。",
+      "vocab": [
+        {
+          "w": "funky-looking",
+          "type": "adj.",
+          "zh": "長相古怪的",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-058.mp3"
+        },
+        {
+          "w": "donkey",
+          "type": "n.",
+          "zh": "驢子",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-059.mp3"
+        },
+        {
+          "w": "over there",
+          "type": "片語",
+          "zh": "那邊",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-060.mp3"
+        }
+      ],
+      "highlights": [
+        "funky-looking donkey",
+        "funky-looking"
+      ],
+      "cardId": 8,
+      "card": {
+        "id": 8,
+        "cues": [
+          41
+        ],
+        "highlights": [
+          "funky-looking"
+        ],
+        "items": [
+          {
+            "phrase": "funky-looking",
+            "type": "口語形容詞",
+            "zh": "外型有點怪的"
+          }
+        ],
+        "example": {
+          "en": "Where did you get that funky-looking lamp on your desk?",
+          "zh": "你桌上那個造型有點怪的燈是在哪裡買的啊？"
+        },
+        "exampleTts": "__cursor/assets/frozen-olaf/tts/ex-08.mp3"
+      },
+      "explainAudio": "__cursor/assets/frozen-olaf/explain/card-08.mp3",
+      "explainDuration": 12
+    },
+    {
+      "id": 42,
+      "start": 94.46,
+      "end": 95,
+      "clipStart": 94.31,
+      "clipEnd": 95.2,
+      "en": "That's Sven.",
+      "zh": "那是斯特。",
+      "movie": "__cursor/assets/frozen-olaf/movie/42.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/42.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 43,
+      "start": 95.32,
+      "end": 96.9,
+      "clipStart": 95.17,
+      "clipEnd": 97.1,
+      "en": "Uh-huh. And who's the reindeer?",
+      "zh": "喔，那這隻馴鹿是誰？",
+      "movie": "__cursor/assets/frozen-olaf/movie/43.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/43.mp3",
+      "grammar": "Uh-huh 表示「嗯嗯、了解」。Olaf 搞錯了，把馴鹿 Sven 和 Kristoff 的名字弄混。",
+      "vocab": [
+        {
+          "w": "uh-huh",
+          "type": "口語",
+          "zh": "嗯嗯（表示了解）",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-061.mp3"
+        },
+        {
+          "w": "reindeer",
+          "type": "n.",
+          "zh": "馴鹿",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-062.mp3"
+        }
+      ],
+      "highlights": [
+        "reindeer"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 44,
+      "start": 98,
+      "end": 98.48,
+      "clipStart": 97.85,
+      "clipEnd": 98.68,
+      "en": "Sven.",
+      "zh": "斯特。",
+      "movie": "__cursor/assets/frozen-olaf/movie/44.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/44.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 45,
+      "start": 98.84,
+      "end": 101.92,
+      "clipStart": 98.69,
+      "clipEnd": 102.12,
+      "en": "Oh, okay. Makes things easier for me.",
+      "zh": "喔，好，這樣我比較好記。",
+      "movie": "__cursor/assets/frozen-olaf/movie/45.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/45.mp3",
+      "grammar": "句子省略了主詞 That，完整是 That makes things easier for me。「make + 受詞 + 形容詞」表示「使⋯變得⋯」。",
+      "vocab": [
+        {
+          "w": "make things easier",
+          "type": "片語",
+          "zh": "讓事情變簡單",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-063.mp3"
+        },
+        {
+          "w": "make + O + adj.",
+          "type": "句型",
+          "zh": "使⋯變得⋯",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-064.mp3"
+        }
+      ],
+      "highlights": [
+        "Makes things easier"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 46,
+      "start": 102.86,
+      "end": 104.5,
+      "clipStart": 102.71,
+      "clipEnd": 104.64,
+      "en": "Oh, look at him trying to kiss my nose.",
+      "zh": "喔，你看他想親我的鼻子。",
+      "movie": "__cursor/assets/frozen-olaf/movie/46.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/46.mp3",
+      "grammar": "「look at + 人 + V-ing」表示「看看某人正在做某事」，常帶著覺得可愛或好笑的語氣。",
+      "vocab": [
+        {
+          "w": "look at sb. V-ing",
+          "type": "句型",
+          "zh": "看某人正在⋯",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-065.mp3"
+        },
+        {
+          "w": "kiss",
+          "type": "v.",
+          "zh": "親吻",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-066.mp3"
+        }
+      ],
+      "highlights": [
+        "look at him trying to"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 47,
+      "start": 104.66,
+      "end": 105.68,
+      "clipStart": 104.52,
+      "clipEnd": 105.88,
+      "en": "I like you, too.",
+      "zh": "我也喜歡你。",
+      "movie": "__cursor/assets/frozen-olaf/movie/47.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/47.mp3",
+      "grammar": "句尾的 too 表示「也」，用來回應對方的好意。",
+      "vocab": [
+        {
+          "w": "too",
+          "type": "adv.",
+          "zh": "也",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-067.mp3"
+        }
+      ],
+      "highlights": [
+        "too"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 48,
+      "start": 105.94,
+      "end": 108.26,
+      "clipStart": 105.79,
+      "clipEnd": 108.42,
+      "en": "Olaf, did Elsa build you?",
+      "zh": "雪寶，你是艾莎堆的嗎？",
+      "movie": "__cursor/assets/frozen-olaf/movie/48.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/48.mp3",
+      "grammar": "過去式問句「Did + 主詞 + 原形動詞？」，build 在這裡是「堆、做出」。",
+      "vocab": [
+        {
+          "w": "build",
+          "type": "v.",
+          "zh": "建造、堆（雪人）",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-068.mp3"
+        }
+      ],
+      "highlights": [
+        "did Elsa build you"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 49,
+      "start": 108.44,
+      "end": 108.96,
+      "clipStart": 108.29,
+      "clipEnd": 109.16,
+      "en": "Yeah, why?",
+      "zh": "對啊，怎麼了？",
+      "movie": "__cursor/assets/frozen-olaf/movie/49.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/49.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 50,
+      "start": 109.26,
+      "end": 110.26,
+      "clipStart": 109.11,
+      "clipEnd": 110.34,
+      "en": "Do you know where she is?",
+      "zh": "你知道她在哪裡嗎？",
+      "movie": "__cursor/assets/frozen-olaf/movie/50.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/50.mp3",
+      "grammar": "這是間接問句，where 後面用直述句語序 she is，不是 is she。",
+      "vocab": [
+        {
+          "w": "Do you know where...?",
+          "type": "句型",
+          "zh": "你知道⋯在哪裡嗎？",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-069.mp3"
+        }
+      ],
+      "highlights": [
+        "where she is"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 51,
+      "start": 110.36,
+      "end": 110.78,
+      "clipStart": 110.28,
+      "clipEnd": 110.78,
+      "en": "Fascinating.",
+      "zh": "真有意思。",
+      "movie": "__cursor/assets/frozen-olaf/movie/51.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/51.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 52,
+      "start": 110.76,
+      "end": 111.36,
+      "clipStart": 110.76,
+      "clipEnd": 111.56,
+      "en": "Yeah, why?",
+      "zh": "對啊，怎麼了？",
+      "movie": "__cursor/assets/frozen-olaf/movie/52.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/52.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 53,
+      "start": 111.6,
+      "end": 113.1,
+      "clipStart": 111.45,
+      "clipEnd": 113.3,
+      "en": "Do you think you could show us the way?",
+      "zh": "你可以幫我們帶路嗎？",
+      "movie": "__cursor/assets/frozen-olaf/movie/53.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/53.mp3",
+      "grammar": "Do you think you could...? 是很委婉的請求方式，比 Can you...? 更客氣。",
+      "vocab": [
+        {
+          "w": "Do you think you could...?",
+          "type": "句型",
+          "zh": "你覺得你可以⋯嗎？（委婉請求）",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-070.mp3"
+        },
+        {
+          "w": "show sb. the way",
+          "type": "片語",
+          "zh": "帶路、指路給某人",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-071.mp3"
+        }
+      ],
+      "highlights": [
+        "Do you think you could",
+        "show us the way"
+      ],
+      "cardId": 9,
+      "card": {
+        "id": 9,
+        "cues": [
+          53
+        ],
+        "highlights": [
+          "Do you think you could"
+        ],
+        "items": [
+          {
+            "phrase": "Do you think you could ...?",
+            "type": "委婉請求",
+            "zh": "可以麻煩你……嗎？"
+          }
+        ],
+        "example": {
+          "en": "Do you think you could pick me up at the station after work?",
+          "zh": "可以麻煩你下班後來車站接我一下嗎？"
+        },
+        "exampleTts": "__cursor/assets/frozen-olaf/tts/ex-09.mp3"
+      },
+      "explainAudio": "__cursor/assets/frozen-olaf/explain/card-09.mp3",
+      "explainDuration": 12
+    },
+    {
+      "id": 54,
+      "start": 113.34,
+      "end": 113.92,
+      "clipStart": 113.19,
+      "clipEnd": 114.12,
+      "en": "Yeah, why?",
+      "zh": "對啊，怎麼了？",
+      "movie": "__cursor/assets/frozen-olaf/movie/54.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/54.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 55,
+      "start": 114.18,
+      "end": 114.86,
+      "clipStart": 114.03,
+      "clipEnd": 114.86,
+      "en": "How does this work?",
+      "zh": "這是怎麼弄的？",
+      "movie": "__cursor/assets/frozen-olaf/movie/55.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/55.mp3",
+      "grammar": "How does this work? 用來問某樣東西怎麼運作或怎麼使用，work 在這裡是「運作」。",
+      "vocab": [
+        {
+          "w": "work",
+          "type": "v.",
+          "zh": "運作、起作用",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-072.mp3"
+        }
+      ],
+      "highlights": [
+        "How does this work"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 56,
+      "start": 114.86,
+      "end": 115.36,
+      "clipStart": 114.86,
+      "clipEnd": 115.56,
+      "en": "Ow!",
+      "zh": "好痛！",
+      "movie": "__cursor/assets/frozen-olaf/movie/56.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/56.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 57,
+      "start": 115.62,
+      "end": 116.5,
+      "clipStart": 115.47,
+      "clipEnd": 116.7,
+      "en": "Stop it, Sven.",
+      "zh": "斯特，別鬧了。",
+      "movie": "__cursor/assets/frozen-olaf/movie/57.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/57.mp3",
+      "grammar": "Stop it 是叫對方「住手、別鬧了」的命令句。",
+      "vocab": [
+        {
+          "w": "stop it",
+          "type": "口語",
+          "zh": "住手、別鬧了",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-073.mp3"
+        }
+      ],
+      "highlights": [
+        "Stop it"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 58,
+      "start": 116.74,
+      "end": 117.66,
+      "clipStart": 116.59,
+      "clipEnd": 117.86,
+      "en": "Trying to focus here.",
+      "zh": "我在專心耶。",
+      "movie": "__cursor/assets/frozen-olaf/movie/58.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/58.mp3",
+      "grammar": "省略了 I'm，完整是 I'm trying to focus here，口語常這樣省略主詞。here 表示「我這邊正在⋯」。",
+      "vocab": [
+        {
+          "w": "focus",
+          "type": "v.",
+          "zh": "專心、集中注意力",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-074.mp3"
+        },
+        {
+          "w": "try to",
+          "type": "片語",
+          "zh": "試著、努力",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-075.mp3"
+        }
+      ],
+      "highlights": [
+        "Trying to focus"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 59,
+      "start": 117.92,
+      "end": 118.82,
+      "clipStart": 117.77,
+      "clipEnd": 119.02,
+      "en": "Yeah, why?",
+      "zh": "對啊，怎麼了？",
+      "movie": "__cursor/assets/frozen-olaf/movie/59.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/59.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 60,
+      "start": 119.12,
+      "end": 119.96,
+      "clipStart": 118.97,
+      "clipEnd": 120.16,
+      "en": "I'll tell you why.",
+      "zh": "我告訴你為什麼。",
+      "movie": "__cursor/assets/frozen-olaf/movie/60.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/60.mp3",
+      "grammar": "I'll tell you why 用來帶出接下來要說的理由，will 表示說話當下決定要做的事。",
+      "vocab": [
+        {
+          "w": "I'll tell you why.",
+          "type": "句型",
+          "zh": "我來告訴你為什麼。",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-076.mp3"
+        }
+      ],
+      "highlights": [
+        "I'll tell you why"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 61,
+      "start": 120.36,
+      "end": 122.12,
+      "clipStart": 120.21,
+      "clipEnd": 122.32,
+      "en": "We need Elsa to bring back summer.",
+      "zh": "我們需要艾莎把夏天帶回來。",
+      "movie": "__cursor/assets/frozen-olaf/movie/61.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/61.mp3",
+      "grammar": "「need + 人 + to V」表示「需要某人去做某事」。bring back 是「帶回、恢復」。",
+      "vocab": [
+        {
+          "w": "need sb. to V",
+          "type": "句型",
+          "zh": "需要某人去做⋯",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-077.mp3"
+        },
+        {
+          "w": "bring back",
+          "type": "片語動詞",
+          "zh": "帶回、恢復",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-078.mp3"
+        }
+      ],
+      "highlights": [
+        "bring back summer"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 62,
+      "start": 122.72,
+      "end": 123.24,
+      "clipStart": 122.57,
+      "clipEnd": 123.44,
+      "en": "Summer?",
+      "zh": "夏天？",
+      "movie": "__cursor/assets/frozen-olaf/movie/62.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/62.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 63,
+      "start": 123.5,
+      "end": 132.42,
+      "clipStart": 123.35,
+      "clipEnd": 132.62,
+      "en": "Oh, I don't know why, but I've always loved the idea of summer, and sun, and all things hot.",
+      "zh": "喔，我也不知道為什麼，可是我一直好嚮往夏天、太陽，還有所有熱呼呼的東西。",
+      "movie": "__cursor/assets/frozen-olaf/movie/63.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/63.mp3",
+      "grammar": "現在完成式 have always loved 表示「一直都很喜歡」。the idea of... 是「⋯這個念頭、想像」。",
+      "vocab": [
+        {
+          "w": "the idea of...",
+          "type": "片語",
+          "zh": "⋯的想法、概念",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-079.mp3"
+        },
+        {
+          "w": "all things + adj.",
+          "type": "句型",
+          "zh": "所有⋯的東西",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-080.mp3"
+        },
+        {
+          "w": "have always loved",
+          "type": "句型",
+          "zh": "一直都很喜歡",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-081.mp3"
+        }
+      ],
+      "highlights": [
+        "the idea of summer",
+        "all things hot"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 64,
+      "start": 132.92,
+      "end": 133.26,
+      "clipStart": 132.77,
+      "clipEnd": 133.46,
+      "en": "Really?",
+      "zh": "真的嗎？",
+      "movie": "__cursor/assets/frozen-olaf/movie/64.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/64.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 65,
+      "start": 133.74,
+      "end": 135.86,
+      "clipStart": 133.59,
+      "clipEnd": 136.06,
+      "en": "I'm guessing you don't have much experience with heat.",
+      "zh": "我猜你對熱應該沒什麼經驗吧。",
+      "movie": "__cursor/assets/frozen-olaf/movie/65.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/65.mp3",
+      "grammar": "I'm guessing 是口語，語氣比 I guess 更委婉，意思是「我猜⋯」。have experience with 表示「有⋯的經驗」。",
+      "vocab": [
+        {
+          "w": "I'm guessing...",
+          "type": "口語",
+          "zh": "我猜⋯",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-082.mp3"
+        },
+        {
+          "w": "have experience with",
+          "type": "片語",
+          "zh": "有⋯的經驗",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-083.mp3"
+        },
+        {
+          "w": "heat",
+          "type": "n.",
+          "zh": "熱、高溫",
+          "audio": "__cursor/assets/frozen-olaf/tts/w-084.mp3"
+        }
+      ],
+      "highlights": [
+        "I'm guessing",
+        "much experience with heat"
+      ],
+      "cardId": 10,
+      "card": {
+        "id": 10,
+        "cues": [
+          65
+        ],
+        "highlights": [
+          "I'm guessing"
+        ],
+        "items": [
+          {
+            "phrase": "I'm guessing ...",
+            "type": "推測句型",
+            "zh": "我猜……"
+          }
+        ],
+        "example": {
+          "en": "I'm guessing you haven't had lunch yet. Want to grab a bite?",
+          "zh": "我猜你還沒吃午餐吧？要不要一起去吃點東西？"
+        },
+        "exampleTts": "__cursor/assets/frozen-olaf/tts/ex-10.mp3"
+      },
+      "explainAudio": "__cursor/assets/frozen-olaf/explain/card-10.mp3",
+      "explainDuration": 14
+    },
+    {
+      "id": 66,
+      "start": 136.52,
+      "end": 137.08,
+      "clipStart": 136.37,
+      "clipEnd": 137.28,
+      "en": "Nope.",
+      "zh": "沒有。",
+      "movie": "__cursor/assets/frozen-olaf/movie/66.mp3",
+      "tts": "__cursor/assets/frozen-olaf/tts/66.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    }
+  ]
+}

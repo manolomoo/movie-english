@@ -1,0 +1,1902 @@
+{
+  "id": "denver-shoot-me",
+  "lang": "es",
+  "title": "【西語】丹佛逼人質開槍",
+  "titleEn": "Denver Shoot Me Scene (La Casa de Papel)",
+  "film": "紙房子 La Casa de Papel (S1E2)",
+  "year": 2017,
+  "duration": "1:00",
+  "youtube": "https://www.youtube.com/watch?v=uo9za1DKJo0",
+  "youtubeId": "uo9za1DKJo0",
+  "youtubeShort": "https://youtu.be/uo9za1DKJo0",
+  "sourceTitle": "La Casa De Papel (Money Heist) - Denver Shoot Me Scene",
+  "channel": "Michael Yochpaz",
+  "sentenceCount": 28,
+  "sentences": [
+    {
+      "id": 1,
+      "start": 5.3,
+      "end": 5.66,
+      "clipStart": 5.15,
+      "clipEnd": 5.86,
+      "en": "¡Ah!",
+      "zh": "啊！",
+      "movie": "__cursor/assets/denver-shoot-me/movie/01.mp3",
+      "tts": "__cursor/assets/denver-shoot-me/tts/01.mp3",
+      "grammar": "¡Ah! 是驚嘆詞，表示驚訝、害怕或疼痛時發出的叫聲，相當於中文的「啊！」。西班牙文的驚嘆句前後都要加驚嘆號：前面是倒過來的 ¡，後面是 !。",
+      "vocab": [
+        {
+          "w": "¡Ah!",
+          "type": "interj.",
+          "zh": "啊！",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-001.mp3"
+        }
+      ],
+      "highlights": [
+        "¡Ah!"
+      ],
+      "cardId": 1,
+      "card": {
+        "id": 1,
+        "cues": [
+          1
+        ],
+        "highlights": [
+          "¡Ah!"
+        ],
+        "items": [
+          {
+            "phrase": "¡Ah!",
+            "type": "驚嘆詞",
+            "zh": "啊！"
+          }
+        ],
+        "example": {
+          "en": "¡Ah, qué sorpresa!",
+          "zh": "啊，真令人意外！"
+        },
+        "exampleTts": "__cursor/assets/denver-shoot-me/tts/ex-01.mp3"
+      },
+      "explainAudio": "__cursor/assets/denver-shoot-me/explain/card-01.mp3",
+      "explainDuration": 13
+    },
+    {
+      "id": 2,
+      "start": 10.3,
+      "end": 11.08,
+      "clipStart": 10.15,
+      "clipEnd": 11.28,
+      "en": "Coge la pistola.",
+      "zh": "拿起那把槍。",
+      "movie": "__cursor/assets/denver-shoot-me/movie/02.mp3",
+      "tts": "__cursor/assets/denver-shoot-me/tts/02.mp3",
+      "grammar": "Coge 是 coger（拿、拿起）的命令式，對象是 tú（你），用來直接叫對方做某事。la 是陰性單數定冠詞「那個」，pistola（手槍）是陰性名詞，所以用 la。",
+      "vocab": [
+        {
+          "w": "coger",
+          "type": "v.",
+          "zh": "拿；拿起",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-002.mp3"
+        },
+        {
+          "w": "coge",
+          "type": "v.",
+          "zh": "拿起（coger 的 tú 命令式）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-003.mp3"
+        },
+        {
+          "w": "la",
+          "type": "art.",
+          "zh": "那個（陰性單數定冠詞）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-004.mp3"
+        },
+        {
+          "w": "la pistola",
+          "type": "n. f.",
+          "zh": "手槍（陰性）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-005.mp3"
+        }
+      ],
+      "highlights": [
+        "Coge",
+        "la pistola"
+      ],
+      "cardId": 2,
+      "card": {
+        "id": 2,
+        "cues": [
+          2
+        ],
+        "highlights": [
+          "Coge",
+          "la pistola"
+        ],
+        "items": [
+          {
+            "phrase": "Coge la pistola",
+            "type": "tú 命令式",
+            "zh": "拿起那把槍"
+          }
+        ],
+        "example": {
+          "en": "Coge tu libro.",
+          "zh": "拿起你的書。"
+        },
+        "exampleTts": "__cursor/assets/denver-shoot-me/tts/ex-02.mp3"
+      },
+      "explainAudio": "__cursor/assets/denver-shoot-me/explain/card-02.mp3",
+      "explainDuration": 12
+    },
+    {
+      "id": 3,
+      "start": 12.84,
+      "end": 14.82,
+      "clipStart": 12.69,
+      "clipEnd": 14.83,
+      "en": "No te estoy preguntando si quieres coger la pistola.",
+      "zh": "我不是在問你想不想拿槍。",
+      "movie": "__cursor/assets/denver-shoot-me/movie/03.mp3",
+      "tts": "__cursor/assets/denver-shoot-me/tts/03.mp3",
+      "grammar": "No 放在動詞前面表示否定「不」。te estoy preguntando 是現在進行式：estar（estoy）＋ preguntar 的副動詞 preguntando，意思是「我正在問你」。te 是「你」，放在動詞前面。si 在這裡是「是否」，quieres 是 querer（想要）的 tú 現在式，後面接收 coger（拿）的原形。",
+      "vocab": [
+        {
+          "w": "no",
+          "type": "adv.",
+          "zh": "不",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-006.mp3"
+        },
+        {
+          "w": "te",
+          "type": "pron.",
+          "zh": "你（受詞）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-007.mp3"
+        },
+        {
+          "w": "estoy",
+          "type": "v.",
+          "zh": "我正在（estar 的 yo 現在式）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-008.mp3"
+        },
+        {
+          "w": "preguntar",
+          "type": "v.",
+          "zh": "問",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-009.mp3"
+        },
+        {
+          "w": "preguntando",
+          "type": "v.",
+          "zh": "問（preguntar 的副動詞）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-010.mp3"
+        },
+        {
+          "w": "si",
+          "type": "conj.",
+          "zh": "是否",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-011.mp3"
+        },
+        {
+          "w": "querer",
+          "type": "v.",
+          "zh": "想要",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-012.mp3"
+        },
+        {
+          "w": "quieres",
+          "type": "v.",
+          "zh": "你想要（querer 的 tú 現在式）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-013.mp3"
+        },
+        {
+          "w": "coger",
+          "type": "v.",
+          "zh": "拿；拿起",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-002.mp3"
+        }
+      ],
+      "highlights": [
+        "No te estoy preguntando",
+        "si quieres"
+      ],
+      "cardId": 3,
+      "card": {
+        "id": 3,
+        "cues": [
+          3
+        ],
+        "highlights": [
+          "No te estoy preguntando",
+          "si quieres"
+        ],
+        "items": [
+          {
+            "phrase": "estar + 副動詞",
+            "type": "現在進行式",
+            "zh": "正在…"
+          },
+          {
+            "phrase": "preguntar si",
+            "type": "間接問句",
+            "zh": "問是否…"
+          }
+        ],
+        "example": {
+          "en": "Estoy comiendo ahora.",
+          "zh": "我現在正在吃東西。"
+        },
+        "exampleTts": "__cursor/assets/denver-shoot-me/tts/ex-03.mp3"
+      },
+      "explainAudio": "__cursor/assets/denver-shoot-me/explain/card-03.mp3",
+      "explainDuration": 15
+    },
+    {
+      "id": 4,
+      "start": 14.84,
+      "end": 16.02,
+      "clipStart": 14.83,
+      "clipEnd": 16.03,
+      "en": "Te estoy diciendo que cojas la pistola.",
+      "zh": "我是在叫你把槍拿起來。",
+      "movie": "__cursor/assets/denver-shoot-me/movie/04.mp3",
+      "tts": "__cursor/assets/denver-shoot-me/tts/04.mp3",
+      "grammar": "Te estoy diciendo 是現在進行式「我正在跟你說」。decir que… 是「說要…」。que 後面的 cojas 是 coger（拿）的虛擬式，因為這是在叫別人做某事：decir que ＋ 虛擬式＝叫某人做某事。主詞是 tú，所以字尾是 -as。",
+      "vocab": [
+        {
+          "w": "decir",
+          "type": "v.",
+          "zh": "說",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-014.mp3"
+        },
+        {
+          "w": "diciendo",
+          "type": "v.",
+          "zh": "說（decir 的副動詞）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-015.mp3"
+        },
+        {
+          "w": "que",
+          "type": "conj.",
+          "zh": "（連接後面的句子）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-016.mp3"
+        },
+        {
+          "w": "cojas",
+          "type": "v.",
+          "zh": "拿（coger 的虛擬式，tú）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-017.mp3"
+        },
+        {
+          "w": "la pistola",
+          "type": "n. f.",
+          "zh": "手槍（陰性）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-005.mp3"
+        }
+      ],
+      "highlights": [
+        "Te estoy diciendo",
+        "que cojas"
+      ],
+      "cardId": 4,
+      "card": {
+        "id": 4,
+        "cues": [
+          4
+        ],
+        "highlights": [
+          "Te estoy diciendo",
+          "que cojas"
+        ],
+        "items": [
+          {
+            "phrase": "decir que + 虛擬式",
+            "type": "叫某人做某事",
+            "zh": "叫某人…"
+          }
+        ],
+        "example": {
+          "en": "Te digo que vengas.",
+          "zh": "我叫你過來。"
+        },
+        "exampleTts": "__cursor/assets/denver-shoot-me/tts/ex-04.mp3"
+      },
+      "explainAudio": "__cursor/assets/denver-shoot-me/explain/card-04.mp3",
+      "explainDuration": 12
+    },
+    {
+      "id": 5,
+      "start": 16.04,
+      "end": 16.68,
+      "clipStart": 16.03,
+      "clipEnd": 16.88,
+      "en": "Coge la pistola.",
+      "zh": "拿起那把槍。",
+      "movie": "__cursor/assets/denver-shoot-me/movie/05.mp3",
+      "tts": "__cursor/assets/denver-shoot-me/tts/05.mp3",
+      "grammar": "重複第 2 句的命令。Coge 是 coger 的 tú 命令式「拿起」，語氣一次比一次急。la pistola 是「那把槍」，pistola 是陰性名詞。",
+      "vocab": [
+        {
+          "w": "coge",
+          "type": "v.",
+          "zh": "拿起（coger 的 tú 命令式）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-003.mp3"
+        },
+        {
+          "w": "la pistola",
+          "type": "n. f.",
+          "zh": "手槍（陰性）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-005.mp3"
+        }
+      ],
+      "highlights": [
+        "Coge la pistola"
+      ],
+      "cardId": 5,
+      "card": {
+        "id": 5,
+        "cues": [
+          5,
+          6
+        ],
+        "highlights": [
+          "Coge la pistola"
+        ],
+        "items": [
+          {
+            "phrase": "Coge la pistola",
+            "type": "重複命令",
+            "zh": "拿起那把槍"
+          }
+        ],
+        "example": {
+          "en": "¡Ven, ven aquí!",
+          "zh": "來，來這裡！"
+        },
+        "exampleTts": "__cursor/assets/denver-shoot-me/tts/ex-05.mp3"
+      },
+      "explainAudio": "__cursor/assets/denver-shoot-me/explain/card-05.mp3",
+      "explainDuration": 11
+    },
+    {
+      "id": 6,
+      "start": 17.08,
+      "end": 17.9,
+      "clipStart": 16.93,
+      "clipEnd": 18.1,
+      "en": "Coge la pistola.",
+      "zh": "拿起那把槍。",
+      "movie": "__cursor/assets/denver-shoot-me/movie/06.mp3",
+      "tts": "__cursor/assets/denver-shoot-me/tts/06.mp3",
+      "grammar": "再次重複命令「拿起那把槍」。西班牙文常用重複來加強語氣，表示不耐煩或堅持。",
+      "vocab": [
+        {
+          "w": "coger",
+          "type": "v.",
+          "zh": "拿；拿起",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-002.mp3"
+        },
+        {
+          "w": "la",
+          "type": "art.",
+          "zh": "那個（陰性單數定冠詞）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-004.mp3"
+        },
+        {
+          "w": "pistola",
+          "type": "n. f.",
+          "zh": "手槍（陰性）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-018.mp3"
+        }
+      ],
+      "highlights": [
+        "Coge la pistola"
+      ],
+      "cardId": 5,
+      "card": {
+        "id": 5,
+        "cues": [
+          5,
+          6
+        ],
+        "highlights": [
+          "Coge la pistola"
+        ],
+        "items": [
+          {
+            "phrase": "Coge la pistola",
+            "type": "重複命令",
+            "zh": "拿起那把槍"
+          }
+        ],
+        "example": {
+          "en": "¡Ven, ven aquí!",
+          "zh": "來，來這裡！"
+        },
+        "exampleTts": "__cursor/assets/denver-shoot-me/tts/ex-05.mp3"
+      },
+      "explainAudio": "__cursor/assets/denver-shoot-me/explain/card-05.mp3",
+      "explainDuration": 11
+    },
+    {
+      "id": 7,
+      "start": 21.42,
+      "end": 22.58,
+      "clipStart": 21.27,
+      "clipEnd": 22.65,
+      "en": "Y ahora me apuntas.",
+      "zh": "現在，用槍指著我。",
+      "movie": "__cursor/assets/denver-shoot-me/movie/07.mp3",
+      "tts": "__cursor/assets/denver-shoot-me/tts/07.mp3",
+      "grammar": "Y 是「而、然後」，ahora 是「現在」。me 是「我」，放在動詞前面。apuntas 是 apuntar（瞄準、用槍指著）的 tú 現在式。這裡用現在式來下命令，語氣像「你現在給我指著我」。",
+      "vocab": [
+        {
+          "w": "y",
+          "type": "conj.",
+          "zh": "而；然後",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-019.mp3"
+        },
+        {
+          "w": "ahora",
+          "type": "adv.",
+          "zh": "現在",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-020.mp3"
+        },
+        {
+          "w": "me",
+          "type": "pron.",
+          "zh": "我（受詞）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-021.mp3"
+        },
+        {
+          "w": "apuntar",
+          "type": "v.",
+          "zh": "瞄準；用槍指著",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-022.mp3"
+        },
+        {
+          "w": "apuntas",
+          "type": "v.",
+          "zh": "你瞄準（apuntar 的 tú 現在式）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-023.mp3"
+        }
+      ],
+      "highlights": [
+        "Y ahora",
+        "me apuntas"
+      ],
+      "cardId": 6,
+      "card": {
+        "id": 6,
+        "cues": [
+          7
+        ],
+        "highlights": [
+          "Y ahora",
+          "me apuntas"
+        ],
+        "items": [
+          {
+            "phrase": "me + 動詞",
+            "type": "受詞代名詞",
+            "zh": "對我…"
+          }
+        ],
+        "example": {
+          "en": "Ahora me escuchas.",
+          "zh": "現在你聽我說。"
+        },
+        "exampleTts": "__cursor/assets/denver-shoot-me/tts/ex-06.mp3"
+      },
+      "explainAudio": "__cursor/assets/denver-shoot-me/explain/card-06.mp3",
+      "explainDuration": 12
+    },
+    {
+      "id": 8,
+      "start": 22.72,
+      "end": 23.42,
+      "clipStart": 22.65,
+      "clipEnd": 23.45,
+      "en": "No, por favor.",
+      "zh": "不，拜託。",
+      "movie": "__cursor/assets/denver-shoot-me/movie/08.mp3",
+      "tts": "__cursor/assets/denver-shoot-me/tts/08.mp3",
+      "grammar": "No 是「不」。por favor 是固定說法「請、拜託」，請求或拒絕時都很常用。",
+      "vocab": [
+        {
+          "w": "no",
+          "type": "adv.",
+          "zh": "不",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-006.mp3"
+        },
+        {
+          "w": "por favor",
+          "type": "片語",
+          "zh": "請；拜託",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-024.mp3"
+        }
+      ],
+      "highlights": [
+        "por favor"
+      ],
+      "cardId": 7,
+      "card": {
+        "id": 7,
+        "cues": [
+          8
+        ],
+        "highlights": [
+          "por favor"
+        ],
+        "items": [
+          {
+            "phrase": "por favor",
+            "type": "固定說法",
+            "zh": "請；拜託"
+          }
+        ],
+        "example": {
+          "en": "Un café, por favor.",
+          "zh": "請給我一杯咖啡。"
+        },
+        "exampleTts": "__cursor/assets/denver-shoot-me/tts/ex-07.mp3"
+      },
+      "explainAudio": "__cursor/assets/denver-shoot-me/explain/card-07.mp3",
+      "explainDuration": 11
+    },
+    {
+      "id": 9,
+      "start": 23.48,
+      "end": 24.64,
+      "clipStart": 23.45,
+      "clipEnd": 24.84,
+      "en": "Te estoy diciendo que me apuntes.",
+      "zh": "我是在叫你用槍指著我。",
+      "movie": "__cursor/assets/denver-shoot-me/movie/09.mp3",
+      "tts": "__cursor/assets/denver-shoot-me/tts/09.mp3",
+      "grammar": "和前面的句型一樣：Te estoy diciendo que… ＝「我是在叫你…」。que 後面用虛擬式 apuntes（apuntar 的 tú 虛擬式）。me 是「我」，放在 apuntes 前面，所以 me apuntes ＝「指著我」。",
+      "vocab": [
+        {
+          "w": "te",
+          "type": "pron.",
+          "zh": "你（受詞）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-007.mp3"
+        },
+        {
+          "w": "estoy",
+          "type": "v.",
+          "zh": "我正在（estar 的 yo 現在式）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-008.mp3"
+        },
+        {
+          "w": "diciendo",
+          "type": "v.",
+          "zh": "說（decir 的副動詞）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-015.mp3"
+        },
+        {
+          "w": "que",
+          "type": "conj.",
+          "zh": "（連接後面的句子）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-016.mp3"
+        },
+        {
+          "w": "me",
+          "type": "pron.",
+          "zh": "我（受詞）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-021.mp3"
+        },
+        {
+          "w": "apuntes",
+          "type": "v.",
+          "zh": "瞄準（apuntar 的虛擬式，tú）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-025.mp3"
+        }
+      ],
+      "highlights": [
+        "que me apuntes"
+      ],
+      "cardId": 8,
+      "card": {
+        "id": 8,
+        "cues": [
+          9
+        ],
+        "highlights": [
+          "que me apuntes"
+        ],
+        "items": [
+          {
+            "phrase": "que me apuntes",
+            "type": "虛擬式命令",
+            "zh": "叫你指著我"
+          }
+        ],
+        "example": {
+          "en": "Te digo que me esperes.",
+          "zh": "我叫你等我。"
+        },
+        "exampleTts": "__cursor/assets/denver-shoot-me/tts/ex-08.mp3"
+      },
+      "explainAudio": "__cursor/assets/denver-shoot-me/explain/card-08.mp3",
+      "explainDuration": 11
+    },
+    {
+      "id": 10,
+      "start": 26.12,
+      "end": 27.06,
+      "clipStart": 25.97,
+      "clipEnd": 27.1,
+      "en": "Es una puta orden.",
+      "zh": "這他媽的是命令。",
+      "movie": "__cursor/assets/denver-shoot-me/movie/10.mp3",
+      "tts": "__cursor/assets/denver-shoot-me/tts/10.mp3",
+      "grammar": "Es 是 ser（是）的第三人稱單數。una 是陰性不定冠詞「一個」。orden 在這裡是陰性名詞「命令」。puta 是粗俗的髒話，放在名詞前加強語氣，相當於「該死的、他媽的」。",
+      "vocab": [
+        {
+          "w": "es",
+          "type": "v.",
+          "zh": "是（ser 的第三人稱單數）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-026.mp3"
+        },
+        {
+          "w": "una",
+          "type": "art.",
+          "zh": "一個（陰性不定冠詞）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-027.mp3"
+        },
+        {
+          "w": "puta",
+          "type": "adj.",
+          "zh": "該死的（粗俗語）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-028.mp3"
+        },
+        {
+          "w": "la orden",
+          "type": "n. f.",
+          "zh": "命令（陰性）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-029.mp3"
+        }
+      ],
+      "highlights": [
+        "Es una",
+        "orden"
+      ],
+      "cardId": 9,
+      "card": {
+        "id": 9,
+        "cues": [
+          10
+        ],
+        "highlights": [
+          "Es una",
+          "orden"
+        ],
+        "items": [
+          {
+            "phrase": "Es una orden",
+            "type": "ser + 名詞",
+            "zh": "這是命令"
+          }
+        ],
+        "example": {
+          "en": "Es una buena idea.",
+          "zh": "這是個好主意。"
+        },
+        "exampleTts": "__cursor/assets/denver-shoot-me/tts/ex-09.mp3"
+      },
+      "explainAudio": "__cursor/assets/denver-shoot-me/explain/card-09.mp3",
+      "explainDuration": 14
+    },
+    {
+      "id": 11,
+      "start": 27.14,
+      "end": 27.96,
+      "clipStart": 27.1,
+      "clipEnd": 28.16,
+      "en": "Apúntame, coño.",
+      "zh": "指著我，靠！",
+      "movie": "__cursor/assets/denver-shoot-me/movie/11.mp3",
+      "tts": "__cursor/assets/denver-shoot-me/tts/11.mp3",
+      "grammar": "Apúntame 是命令式 apunta（apuntar 的 tú 命令式）＋ me（我），代名詞直接黏在肯定命令式的後面，所以要加重音符號：Apúntame ＝「指著我」。coño 是西班牙很常見的粗俗語，用來發洩情緒，相當於「靠！」。",
+      "vocab": [
+        {
+          "w": "apuntar",
+          "type": "v.",
+          "zh": "瞄準；用槍指著",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-022.mp3"
+        },
+        {
+          "w": "apunta",
+          "type": "v.",
+          "zh": "瞄準（apuntar 的 tú 命令式）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-030.mp3"
+        },
+        {
+          "w": "me",
+          "type": "pron.",
+          "zh": "我（受詞）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-021.mp3"
+        },
+        {
+          "w": "coño",
+          "type": "interj.",
+          "zh": "靠！（粗俗語）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-031.mp3"
+        }
+      ],
+      "highlights": [
+        "Apúntame"
+      ],
+      "cardId": 10,
+      "card": {
+        "id": 10,
+        "cues": [
+          11
+        ],
+        "highlights": [
+          "Apúntame"
+        ],
+        "items": [
+          {
+            "phrase": "Apúntame",
+            "type": "命令式 + 代名詞",
+            "zh": "指著我"
+          }
+        ],
+        "example": {
+          "en": "Mírame.",
+          "zh": "看著我。"
+        },
+        "exampleTts": "__cursor/assets/denver-shoot-me/tts/ex-10.mp3"
+      },
+      "explainAudio": "__cursor/assets/denver-shoot-me/explain/card-10.mp3",
+      "explainDuration": 13
+    },
+    {
+      "id": 12,
+      "start": 28.2,
+      "end": 28.56,
+      "clipStart": 28.05,
+      "clipEnd": 28.76,
+      "en": "Aquí.",
+      "zh": "這裡。",
+      "movie": "__cursor/assets/denver-shoot-me/movie/12.mp3",
+      "tts": "__cursor/assets/denver-shoot-me/tts/12.mp3",
+      "grammar": "Aquí 是「這裡」，指近的地方。相對的「那裡」是 allí 或 ahí。",
+      "vocab": [
+        {
+          "w": "aquí",
+          "type": "adv.",
+          "zh": "這裡",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-032.mp3"
+        }
+      ],
+      "highlights": [
+        "Aquí"
+      ],
+      "cardId": 11,
+      "card": {
+        "id": 11,
+        "cues": [
+          12,
+          13
+        ],
+        "highlights": [
+          "Aquí",
+          "Bien"
+        ],
+        "items": [
+          {
+            "phrase": "Aquí",
+            "type": "地方副詞",
+            "zh": "這裡"
+          },
+          {
+            "phrase": "Bien",
+            "type": "副詞",
+            "zh": "好；很好"
+          }
+        ],
+        "example": {
+          "en": "Ven aquí.",
+          "zh": "來這裡。"
+        },
+        "exampleTts": "__cursor/assets/denver-shoot-me/tts/ex-11.mp3"
+      },
+      "explainAudio": "__cursor/assets/denver-shoot-me/explain/card-11.mp3",
+      "explainDuration": 11
+    },
+    {
+      "id": 13,
+      "start": 28.82,
+      "end": 29.18,
+      "clipStart": 28.67,
+      "clipEnd": 29.38,
+      "en": "Bien.",
+      "zh": "很好。",
+      "movie": "__cursor/assets/denver-shoot-me/movie/13.mp3",
+      "tts": "__cursor/assets/denver-shoot-me/tts/13.mp3",
+      "grammar": "Bien 是「好、很好」。表示同意或事情做得對時常用。",
+      "vocab": [
+        {
+          "w": "bien",
+          "type": "adv.",
+          "zh": "好；很好地",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-033.mp3"
+        }
+      ],
+      "highlights": [
+        "Bien"
+      ],
+      "cardId": 11,
+      "card": {
+        "id": 11,
+        "cues": [
+          12,
+          13
+        ],
+        "highlights": [
+          "Aquí",
+          "Bien"
+        ],
+        "items": [
+          {
+            "phrase": "Aquí",
+            "type": "地方副詞",
+            "zh": "這裡"
+          },
+          {
+            "phrase": "Bien",
+            "type": "副詞",
+            "zh": "好；很好"
+          }
+        ],
+        "example": {
+          "en": "Ven aquí.",
+          "zh": "來這裡。"
+        },
+        "exampleTts": "__cursor/assets/denver-shoot-me/tts/ex-11.mp3"
+      },
+      "explainAudio": "__cursor/assets/denver-shoot-me/explain/card-11.mp3",
+      "explainDuration": 11
+    },
+    {
+      "id": 14,
+      "start": 30.32,
+      "end": 31.72,
+      "clipStart": 30.17,
+      "clipEnd": 31.8,
+      "en": "Y ahora me disparas.",
+      "zh": "現在，開槍打我。",
+      "movie": "__cursor/assets/denver-shoot-me/movie/14.mp3",
+      "tts": "__cursor/assets/denver-shoot-me/tts/14.mp3",
+      "grammar": "句型和第 7 句一樣：Y ahora ＋ me ＋ 動詞現在式。disparas 是 disparar（開槍、射擊）的 tú 現在式，這裡用來下命令：「現在開槍打我」。",
+      "vocab": [
+        {
+          "w": "y",
+          "type": "conj.",
+          "zh": "而；然後",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-019.mp3"
+        },
+        {
+          "w": "ahora",
+          "type": "adv.",
+          "zh": "現在",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-020.mp3"
+        },
+        {
+          "w": "me",
+          "type": "pron.",
+          "zh": "我（受詞）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-021.mp3"
+        },
+        {
+          "w": "disparar",
+          "type": "v.",
+          "zh": "開槍；射擊",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-034.mp3"
+        },
+        {
+          "w": "disparas",
+          "type": "v.",
+          "zh": "你開槍（disparar 的 tú 現在式）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-035.mp3"
+        }
+      ],
+      "highlights": [
+        "me disparas"
+      ],
+      "cardId": 12,
+      "card": {
+        "id": 12,
+        "cues": [
+          14
+        ],
+        "highlights": [
+          "me disparas"
+        ],
+        "items": [
+          {
+            "phrase": "Y ahora me disparas",
+            "type": "現在式當命令",
+            "zh": "現在開槍打我"
+          }
+        ],
+        "example": {
+          "en": "Y ahora me llamas.",
+          "zh": "然後現在你打電話給我。"
+        },
+        "exampleTts": "__cursor/assets/denver-shoot-me/tts/ex-12.mp3"
+      },
+      "explainAudio": "__cursor/assets/denver-shoot-me/explain/card-12.mp3",
+      "explainDuration": 11
+    },
+    {
+      "id": 15,
+      "start": 31.88,
+      "end": 32.36,
+      "clipStart": 31.73,
+      "clipEnd": 32.56,
+      "en": "¿Cómo?",
+      "zh": "什麼？",
+      "movie": "__cursor/assets/denver-shoot-me/movie/15.mp3",
+      "tts": "__cursor/assets/denver-shoot-me/tts/15.mp3",
+      "grammar": "¿Cómo? 原意是「怎麼？」，沒聽清楚或不敢相信時說，相當於「什麼？」「你說什麼？」。疑問句前後都要加問號：前面是倒過來的 ¿。",
+      "vocab": [
+        {
+          "w": "¿cómo?",
+          "type": "疑問詞",
+          "zh": "怎麼？什麼？",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-036.mp3"
+        }
+      ],
+      "highlights": [
+        "¿Cómo?"
+      ],
+      "cardId": 13,
+      "card": {
+        "id": 13,
+        "cues": [
+          15
+        ],
+        "highlights": [
+          "¿Cómo?"
+        ],
+        "items": [
+          {
+            "phrase": "¿Cómo?",
+            "type": "疑問詞",
+            "zh": "什麼？你說什麼？"
+          }
+        ],
+        "example": {
+          "en": "¿Cómo? No te oigo.",
+          "zh": "什麼？我聽不到你說什麼。"
+        },
+        "exampleTts": "__cursor/assets/denver-shoot-me/tts/ex-13.mp3"
+      },
+      "explainAudio": "__cursor/assets/denver-shoot-me/explain/card-13.mp3",
+      "explainDuration": 14
+    },
+    {
+      "id": 16,
+      "start": 32.56,
+      "end": 33.42,
+      "clipStart": 32.41,
+      "clipEnd": 33.62,
+      "en": "Que me dispares.",
+      "zh": "叫你開槍打我。",
+      "movie": "__cursor/assets/denver-shoot-me/movie/16.mp3",
+      "tts": "__cursor/assets/denver-shoot-me/tts/16.mp3",
+      "grammar": "Que ＋ 虛擬式可以單獨用來重複命令。dispares 是 disparar（開槍）的 tú 虛擬式。Que me dispares ＝「（我說）叫你開槍打我」，帶著不耐煩的語氣。",
+      "vocab": [
+        {
+          "w": "que",
+          "type": "conj.",
+          "zh": "（引出命令）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-016.mp3"
+        },
+        {
+          "w": "me",
+          "type": "pron.",
+          "zh": "我（受詞）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-021.mp3"
+        },
+        {
+          "w": "dispares",
+          "type": "v.",
+          "zh": "開槍（disparar 的虛擬式，tú）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-037.mp3"
+        }
+      ],
+      "highlights": [
+        "Que me dispares"
+      ],
+      "cardId": 14,
+      "card": {
+        "id": 14,
+        "cues": [
+          16
+        ],
+        "highlights": [
+          "Que me dispares"
+        ],
+        "items": [
+          {
+            "phrase": "Que + 虛擬式",
+            "type": "重複命令",
+            "zh": "叫你…"
+          }
+        ],
+        "example": {
+          "en": "¡Que te calles!",
+          "zh": "叫你閉嘴！"
+        },
+        "exampleTts": "__cursor/assets/denver-shoot-me/tts/ex-14.mp3"
+      },
+      "explainAudio": "__cursor/assets/denver-shoot-me/explain/card-14.mp3",
+      "explainDuration": 11
+    },
+    {
+      "id": 17,
+      "start": 34.56,
+      "end": 35.04,
+      "clipStart": 34.41,
+      "clipEnd": 35.1,
+      "en": "Dispárame.",
+      "zh": "開槍打我。",
+      "movie": "__cursor/assets/denver-shoot-me/movie/17.mp3",
+      "tts": "__cursor/assets/denver-shoot-me/tts/17.mp3",
+      "grammar": "Dispárame ＝ Dispara（disparar 的 tú 命令式）＋ me（我），代名詞黏在肯定命令式後面，並加重音符號。意思是「開槍打我」。",
+      "vocab": [
+        {
+          "w": "disparar",
+          "type": "v.",
+          "zh": "開槍；射擊",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-034.mp3"
+        },
+        {
+          "w": "dispara",
+          "type": "v.",
+          "zh": "開槍（disparar 的 tú 命令式）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-038.mp3"
+        },
+        {
+          "w": "me",
+          "type": "pron.",
+          "zh": "我（受詞）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-021.mp3"
+        }
+      ],
+      "highlights": [
+        "Dispárame"
+      ],
+      "cardId": 15,
+      "card": {
+        "id": 15,
+        "cues": [
+          17
+        ],
+        "highlights": [
+          "Dispárame"
+        ],
+        "items": [
+          {
+            "phrase": "Dispárame",
+            "type": "命令式 + 代名詞",
+            "zh": "開槍打我"
+          }
+        ],
+        "example": {
+          "en": "Ayúdame, por favor.",
+          "zh": "請幫幫我。"
+        },
+        "exampleTts": "__cursor/assets/denver-shoot-me/tts/ex-15.mp3"
+      },
+      "explainAudio": "__cursor/assets/denver-shoot-me/explain/card-15.mp3",
+      "explainDuration": 11
+    },
+    {
+      "id": 18,
+      "start": 35.16,
+      "end": 35.48,
+      "clipStart": 35.1,
+      "clipEnd": 35.68,
+      "en": "Por favor.",
+      "zh": "拜託。",
+      "movie": "__cursor/assets/denver-shoot-me/movie/18.mp3",
+      "tts": "__cursor/assets/denver-shoot-me/tts/18.mp3",
+      "grammar": "Por favor 是「請、拜託」。這裡是人質害怕地求饒。",
+      "vocab": [
+        {
+          "w": "por",
+          "type": "prep.",
+          "zh": "經由；為了",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-039.mp3"
+        },
+        {
+          "w": "favor",
+          "type": "n. m.",
+          "zh": "幫忙；恩惠（陽性）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-040.mp3"
+        },
+        {
+          "w": "por favor",
+          "type": "片語",
+          "zh": "請；拜託",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-024.mp3"
+        }
+      ],
+      "highlights": [
+        "Por favor"
+      ],
+      "cardId": 16,
+      "card": {
+        "id": 16,
+        "cues": [
+          18,
+          19
+        ],
+        "highlights": [
+          "Por favor",
+          "no"
+        ],
+        "items": [
+          {
+            "phrase": "¡Por favor, no!",
+            "type": "求饒",
+            "zh": "拜託，不要！"
+          }
+        ],
+        "example": {
+          "en": "No, por favor, espera.",
+          "zh": "不，拜託，等一下。"
+        },
+        "exampleTts": "__cursor/assets/denver-shoot-me/tts/ex-16.mp3"
+      },
+      "explainAudio": "__cursor/assets/denver-shoot-me/explain/card-16.mp3",
+      "explainDuration": 11
+    },
+    {
+      "id": 19,
+      "start": 36.2,
+      "end": 37.06,
+      "clipStart": 36.05,
+      "clipEnd": 37.26,
+      "en": "¡Por favor, no!",
+      "zh": "拜託，不要！",
+      "movie": "__cursor/assets/denver-shoot-me/movie/19.mp3",
+      "tts": "__cursor/assets/denver-shoot-me/tts/19.mp3",
+      "grammar": "Por favor 是「拜託」，no 是「不、不要」。加上驚嘆號表示情緒強烈：「拜託，不要！」",
+      "vocab": [
+        {
+          "w": "por favor",
+          "type": "片語",
+          "zh": "請；拜託",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-024.mp3"
+        },
+        {
+          "w": "no",
+          "type": "adv.",
+          "zh": "不；不要",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-006.mp3"
+        }
+      ],
+      "highlights": [
+        "Por favor",
+        "no"
+      ],
+      "cardId": 16,
+      "card": {
+        "id": 16,
+        "cues": [
+          18,
+          19
+        ],
+        "highlights": [
+          "Por favor",
+          "no"
+        ],
+        "items": [
+          {
+            "phrase": "¡Por favor, no!",
+            "type": "求饒",
+            "zh": "拜託，不要！"
+          }
+        ],
+        "example": {
+          "en": "No, por favor, espera.",
+          "zh": "不，拜託，等一下。"
+        },
+        "exampleTts": "__cursor/assets/denver-shoot-me/tts/ex-16.mp3"
+      },
+      "explainAudio": "__cursor/assets/denver-shoot-me/explain/card-16.mp3",
+      "explainDuration": 11
+    },
+    {
+      "id": 20,
+      "start": 37.36,
+      "end": 39.36,
+      "clipStart": 37.21,
+      "clipEnd": 39.38,
+      "en": "Si me disparas tú, te disparo yo.",
+      "zh": "你開槍打我，我就開槍打你。",
+      "movie": "__cursor/assets/denver-shoot-me/movie/20.mp3",
+      "tts": "__cursor/assets/denver-shoot-me/tts/20.mp3",
+      "grammar": "Si 是「如果」。me disparas tú ＝「你開槍打我」，tú（你）放在後面加強對比。te disparo yo ＝「我就開槍打你」，yo（我）也放在後面強調。注意：對 tú 說話用 te，對 yo 說話用 me。",
+      "vocab": [
+        {
+          "w": "si",
+          "type": "conj.",
+          "zh": "如果",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-011.mp3"
+        },
+        {
+          "w": "me",
+          "type": "pron.",
+          "zh": "我（受詞）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-021.mp3"
+        },
+        {
+          "w": "disparas",
+          "type": "v.",
+          "zh": "你開槍（disparar 的 tú 現在式）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-035.mp3"
+        },
+        {
+          "w": "tú",
+          "type": "pron.",
+          "zh": "你",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-041.mp3"
+        },
+        {
+          "w": "te",
+          "type": "pron.",
+          "zh": "你（受詞）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-007.mp3"
+        },
+        {
+          "w": "disparo",
+          "type": "v.",
+          "zh": "我開槍（disparar 的 yo 現在式）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-042.mp3"
+        },
+        {
+          "w": "yo",
+          "type": "pron.",
+          "zh": "我",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-043.mp3"
+        }
+      ],
+      "highlights": [
+        "Si me disparas tú",
+        "te disparo yo"
+      ],
+      "cardId": 17,
+      "card": {
+        "id": 17,
+        "cues": [
+          20
+        ],
+        "highlights": [
+          "Si me disparas tú",
+          "te disparo yo"
+        ],
+        "items": [
+          {
+            "phrase": "Si + 現在式",
+            "type": "條件句",
+            "zh": "如果…"
+          },
+          {
+            "phrase": "me / te",
+            "type": "受詞代名詞",
+            "zh": "我／你"
+          }
+        ],
+        "example": {
+          "en": "Si vienes, te espero.",
+          "zh": "如果你來，我就等你。"
+        },
+        "exampleTts": "__cursor/assets/denver-shoot-me/tts/ex-17.mp3"
+      },
+      "explainAudio": "__cursor/assets/denver-shoot-me/explain/card-17.mp3",
+      "explainDuration": 17
+    },
+    {
+      "id": 21,
+      "start": 39.4,
+      "end": 40.32,
+      "clipStart": 39.38,
+      "clipEnd": 40.52,
+      "en": "Te regalo 10 segundos.",
+      "zh": "我給你十秒鐘。",
+      "movie": "__cursor/assets/denver-shoot-me/movie/21.mp3",
+      "tts": "__cursor/assets/denver-shoot-me/tts/21.mp3",
+      "grammar": "Te 是「給你」。regalo 是 regalar（贈送）的 yo 現在式「我送」。Te regalo ＝「我給你」。10 segundos：segundo 是陽性名詞「秒」，複數加 -s。",
+      "vocab": [
+        {
+          "w": "te",
+          "type": "pron.",
+          "zh": "給你",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-007.mp3"
+        },
+        {
+          "w": "regalar",
+          "type": "v.",
+          "zh": "贈送",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-044.mp3"
+        },
+        {
+          "w": "regalo",
+          "type": "v.",
+          "zh": "我送（regalar 的 yo 現在式）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-045.mp3"
+        },
+        {
+          "w": "diez",
+          "type": "num.",
+          "zh": "十",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-046.mp3"
+        },
+        {
+          "w": "el segundo",
+          "type": "n. m.",
+          "zh": "秒（陽性）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-047.mp3"
+        }
+      ],
+      "highlights": [
+        "Te regalo",
+        "10 segundos"
+      ],
+      "cardId": 18,
+      "card": {
+        "id": 18,
+        "cues": [
+          21
+        ],
+        "highlights": [
+          "Te regalo",
+          "10 segundos"
+        ],
+        "items": [
+          {
+            "phrase": "Te regalo",
+            "type": "間接受詞",
+            "zh": "我給你"
+          }
+        ],
+        "example": {
+          "en": "Te regalo un libro.",
+          "zh": "我送你一本書。"
+        },
+        "exampleTts": "__cursor/assets/denver-shoot-me/tts/ex-18.mp3"
+      },
+      "explainAudio": "__cursor/assets/denver-shoot-me/explain/card-18.mp3",
+      "explainDuration": 12
+    },
+    {
+      "id": 22,
+      "start": 40.6,
+      "end": 46.4,
+      "clipStart": 40.45,
+      "clipEnd": 46.6,
+      "en": "Uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve.",
+      "zh": "一、二、三、四、五、六、七、八、九。",
+      "movie": "__cursor/assets/denver-shoot-me/movie/22.mp3",
+      "tts": "__cursor/assets/denver-shoot-me/tts/22.mp3",
+      "grammar": "數字一到九：uno 一、dos 二、tres 三、cuatro 四、cinco 五、seis 六、siete 七、ocho 八、nueve 九。uno 放在陽性名詞前會變成 un，例如 un segundo（一秒）。",
+      "vocab": [
+        {
+          "w": "uno",
+          "type": "num.",
+          "zh": "一",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-048.mp3"
+        },
+        {
+          "w": "dos",
+          "type": "num.",
+          "zh": "二",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-049.mp3"
+        },
+        {
+          "w": "tres",
+          "type": "num.",
+          "zh": "三",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-050.mp3"
+        },
+        {
+          "w": "cuatro",
+          "type": "num.",
+          "zh": "四",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-051.mp3"
+        },
+        {
+          "w": "cinco",
+          "type": "num.",
+          "zh": "五",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-052.mp3"
+        },
+        {
+          "w": "seis",
+          "type": "num.",
+          "zh": "六",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-053.mp3"
+        },
+        {
+          "w": "siete",
+          "type": "num.",
+          "zh": "七",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-054.mp3"
+        },
+        {
+          "w": "ocho",
+          "type": "num.",
+          "zh": "八",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-055.mp3"
+        },
+        {
+          "w": "nueve",
+          "type": "num.",
+          "zh": "九",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-056.mp3"
+        }
+      ],
+      "highlights": [
+        "Uno",
+        "nueve"
+      ],
+      "cardId": 19,
+      "card": {
+        "id": 19,
+        "cues": [
+          22
+        ],
+        "highlights": [
+          "Uno",
+          "nueve"
+        ],
+        "items": [
+          {
+            "phrase": "uno … nueve",
+            "type": "數字",
+            "zh": "一到九"
+          }
+        ],
+        "example": {
+          "en": "Tengo dos hermanos.",
+          "zh": "我有兩個兄弟。"
+        },
+        "exampleTts": "__cursor/assets/denver-shoot-me/tts/ex-19.mp3"
+      },
+      "explainAudio": "__cursor/assets/denver-shoot-me/explain/card-19.mp3",
+      "explainDuration": 17
+    },
+    {
+      "id": 23,
+      "start": 52.38,
+      "end": 53.84,
+      "clipStart": 52.23,
+      "clipEnd": 53.88,
+      "en": "Son falsas, Arturito.",
+      "zh": "是假的啦，小阿圖羅。",
+      "movie": "__cursor/assets/denver-shoot-me/movie/23.mp3",
+      "tts": "__cursor/assets/denver-shoot-me/tts/23.mp3",
+      "grammar": "Son 是 ser（是）的第三人稱複數「（它們）是」。falsas 是 falso（假的）的陰性複數，因為指的是陰性複數的 balas（子彈），所以用 falsas。Arturito 是 Arturo 加上 -ito，表示暱稱或帶點調侃。",
+      "vocab": [
+        {
+          "w": "son",
+          "type": "v.",
+          "zh": "是（ser 的第三人稱複數）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-057.mp3"
+        },
+        {
+          "w": "falso",
+          "type": "adj.",
+          "zh": "假的",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-058.mp3"
+        },
+        {
+          "w": "falsas",
+          "type": "adj.",
+          "zh": "假的（陰性複數）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-059.mp3"
+        },
+        {
+          "w": "Arturito",
+          "type": "n.",
+          "zh": "小阿圖羅（Arturo 的暱稱）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-060.mp3"
+        }
+      ],
+      "highlights": [
+        "Son falsas",
+        "Arturito"
+      ],
+      "cardId": 20,
+      "card": {
+        "id": 20,
+        "cues": [
+          23
+        ],
+        "highlights": [
+          "Son falsas",
+          "Arturito"
+        ],
+        "items": [
+          {
+            "phrase": "Son falsas",
+            "type": "形容詞性數一致",
+            "zh": "（它們）是假的"
+          },
+          {
+            "phrase": "-ito",
+            "type": "暱稱字尾",
+            "zh": "小…"
+          }
+        ],
+        "example": {
+          "en": "Estas flores son bonitas.",
+          "zh": "這些花很漂亮。"
+        },
+        "exampleTts": "__cursor/assets/denver-shoot-me/tts/ex-20.mp3"
+      },
+      "explainAudio": "__cursor/assets/denver-shoot-me/explain/card-20.mp3",
+      "explainDuration": 16
+    },
+    {
+      "id": 24,
+      "start": 53.92,
+      "end": 54.8,
+      "clipStart": 53.88,
+      "clipEnd": 54.85,
+      "en": "Pero lo has hecho muy bien.",
+      "zh": "不過你表現得很好。",
+      "movie": "__cursor/assets/denver-shoot-me/movie/24.mp3",
+      "tts": "__cursor/assets/denver-shoot-me/tts/24.mp3",
+      "grammar": "Pero 是「但是、不過」。lo 是「它」，指剛才那件事。has hecho 是現在完成式：haber（has，tú）＋ hacer 的過去分詞 hecho，意思是「你做了」。muy bien ＝「很好」。",
+      "vocab": [
+        {
+          "w": "pero",
+          "type": "conj.",
+          "zh": "但是；不過",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-061.mp3"
+        },
+        {
+          "w": "lo",
+          "type": "pron.",
+          "zh": "它（指那件事）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-062.mp3"
+        },
+        {
+          "w": "has",
+          "type": "v.",
+          "zh": "（haber 的 tú 現在式，用於完成式）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-063.mp3"
+        },
+        {
+          "w": "hecho",
+          "type": "v.",
+          "zh": "做了（hacer 的過去分詞）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-064.mp3"
+        },
+        {
+          "w": "muy",
+          "type": "adv.",
+          "zh": "很",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-065.mp3"
+        },
+        {
+          "w": "bien",
+          "type": "adv.",
+          "zh": "好",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-033.mp3"
+        }
+      ],
+      "highlights": [
+        "Pero",
+        "lo has hecho muy bien"
+      ],
+      "cardId": 21,
+      "card": {
+        "id": 21,
+        "cues": [
+          24,
+          25
+        ],
+        "highlights": [
+          "lo has hecho muy bien"
+        ],
+        "items": [
+          {
+            "phrase": "haber + 過去分詞",
+            "type": "現在完成式",
+            "zh": "已經做了"
+          }
+        ],
+        "example": {
+          "en": "Has hecho un buen trabajo.",
+          "zh": "你做得很好。"
+        },
+        "exampleTts": "__cursor/assets/denver-shoot-me/tts/ex-21.mp3"
+      },
+      "explainAudio": "__cursor/assets/denver-shoot-me/explain/card-21.mp3",
+      "explainDuration": 12
+    },
+    {
+      "id": 25,
+      "start": 54.9,
+      "end": 55.86,
+      "clipStart": 54.85,
+      "clipEnd": 56.06,
+      "en": "Lo has hecho muy bien.",
+      "zh": "你表現得很好。",
+      "movie": "__cursor/assets/denver-shoot-me/movie/25.mp3",
+      "tts": "__cursor/assets/denver-shoot-me/tts/25.mp3",
+      "grammar": "重複上一句，去掉 Pero。lo has hecho muy bien ＝「你做得很好」，用來稱讚對方。has 是 haber 的 tú 形式，hecho 是 hacer 的不規則過去分詞。",
+      "vocab": [
+        {
+          "w": "lo",
+          "type": "pron.",
+          "zh": "它（指那件事）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-062.mp3"
+        },
+        {
+          "w": "has hecho",
+          "type": "v.",
+          "zh": "你做了（現在完成式，tú）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-066.mp3"
+        },
+        {
+          "w": "muy bien",
+          "type": "片語",
+          "zh": "很好",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-067.mp3"
+        }
+      ],
+      "highlights": [
+        "Lo has hecho muy bien",
+        "lo has hecho muy bien"
+      ],
+      "cardId": 21,
+      "card": {
+        "id": 21,
+        "cues": [
+          24,
+          25
+        ],
+        "highlights": [
+          "lo has hecho muy bien"
+        ],
+        "items": [
+          {
+            "phrase": "haber + 過去分詞",
+            "type": "現在完成式",
+            "zh": "已經做了"
+          }
+        ],
+        "example": {
+          "en": "Has hecho un buen trabajo.",
+          "zh": "你做得很好。"
+        },
+        "exampleTts": "__cursor/assets/denver-shoot-me/tts/ex-21.mp3"
+      },
+      "explainAudio": "__cursor/assets/denver-shoot-me/explain/card-21.mp3",
+      "explainDuration": 12
+    },
+    {
+      "id": 26,
+      "start": 56.36,
+      "end": 57.16,
+      "clipStart": 56.21,
+      "clipEnd": 57.16,
+      "en": "Te la regalo.",
+      "zh": "這把槍送你。",
+      "movie": "__cursor/assets/denver-shoot-me/movie/26.mp3",
+      "tts": "__cursor/assets/denver-shoot-me/tts/26.mp3",
+      "grammar": "Te 是「給你」，la 是「它」，指陰性的 la pistola（槍）。regalo 是 regalar（贈送）的 yo 現在式。兩個代名詞的順序是 te 在前、la 在後：Te la regalo ＝「我把它送給你」。",
+      "vocab": [
+        {
+          "w": "te",
+          "type": "pron.",
+          "zh": "給你",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-007.mp3"
+        },
+        {
+          "w": "la",
+          "type": "pron.",
+          "zh": "它（陰性，指槍）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-004.mp3"
+        },
+        {
+          "w": "regalar",
+          "type": "v.",
+          "zh": "贈送",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-044.mp3"
+        },
+        {
+          "w": "regalo",
+          "type": "v.",
+          "zh": "我送（regalar 的 yo 現在式）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-045.mp3"
+        }
+      ],
+      "highlights": [
+        "Te la regalo"
+      ],
+      "cardId": 22,
+      "card": {
+        "id": 22,
+        "cues": [
+          26
+        ],
+        "highlights": [
+          "Te la regalo"
+        ],
+        "items": [
+          {
+            "phrase": "te + la",
+            "type": "兩個代名詞",
+            "zh": "把它給你"
+          }
+        ],
+        "example": {
+          "en": "Te lo doy mañana.",
+          "zh": "我明天把它給你。"
+        },
+        "exampleTts": "__cursor/assets/denver-shoot-me/tts/ex-22.mp3"
+      },
+      "explainAudio": "__cursor/assets/denver-shoot-me/explain/card-22.mp3",
+      "explainDuration": 12
+    },
+    {
+      "id": 27,
+      "start": 57.16,
+      "end": 57.78,
+      "clipStart": 57.16,
+      "clipEnd": 57.98,
+      "en": "Te la puedes quedar.",
+      "zh": "你可以留著。",
+      "movie": "__cursor/assets/denver-shoot-me/movie/27.mp3",
+      "tts": "__cursor/assets/denver-shoot-me/tts/27.mp3",
+      "grammar": "Te la puedes quedar ＝「你可以把它留下」。puedes 是 poder（可以）的 tú 現在式，後面原形 quedar 變成 quedarte（留下），te 和 la 一起移到 puedes 前面。quedarse con algo ＝「留下某物、保有某物」。",
+      "vocab": [
+        {
+          "w": "te",
+          "type": "pron.",
+          "zh": "你（quedarse 的反身代名詞）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-007.mp3"
+        },
+        {
+          "w": "la",
+          "type": "pron.",
+          "zh": "它（陰性，指槍）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-004.mp3"
+        },
+        {
+          "w": "poder",
+          "type": "v.",
+          "zh": "可以；能夠",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-068.mp3"
+        },
+        {
+          "w": "puedes",
+          "type": "v.",
+          "zh": "你可以（poder 的 tú 現在式）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-069.mp3"
+        },
+        {
+          "w": "quedarse",
+          "type": "v.",
+          "zh": "留下；保有",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-070.mp3"
+        }
+      ],
+      "highlights": [
+        "Te la puedes quedar"
+      ],
+      "cardId": 23,
+      "card": {
+        "id": 23,
+        "cues": [
+          27
+        ],
+        "highlights": [
+          "Te la puedes quedar"
+        ],
+        "items": [
+          {
+            "phrase": "poder + 原形",
+            "type": "可以…",
+            "zh": "你可以…"
+          },
+          {
+            "phrase": "quedarse con",
+            "type": "反身動詞",
+            "zh": "留下；保有"
+          }
+        ],
+        "example": {
+          "en": "Puedes quedarte aquí.",
+          "zh": "你可以留在這裡。"
+        },
+        "exampleTts": "__cursor/assets/denver-shoot-me/tts/ex-23.mp3"
+      },
+      "explainAudio": "__cursor/assets/denver-shoot-me/explain/card-23.mp3",
+      "explainDuration": 12
+    },
+    {
+      "id": 28,
+      "start": 58.08,
+      "end": 59.44,
+      "clipStart": 57.93,
+      "clipEnd": 59.59,
+      "en": "Ahora les vamos a repartir.",
+      "zh": "現在我們要發給你們。",
+      "movie": "__cursor/assets/denver-shoot-me/movie/28.mp3",
+      "tts": "__cursor/assets/denver-shoot-me/tts/28.mp3",
+      "grammar": "Ahora 是「現在」。les 是「給你們（大家）」。vamos a ＋ 原形是「我們將要…」，vamos 是 ir（去）的 nosotros 現在式。repartir 是「分發」。句尾沒說完，後面省略了「槍」。",
+      "vocab": [
+        {
+          "w": "ahora",
+          "type": "adv.",
+          "zh": "現在",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-020.mp3"
+        },
+        {
+          "w": "les",
+          "type": "pron.",
+          "zh": "給你們；給他們",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-071.mp3"
+        },
+        {
+          "w": "vamos",
+          "type": "v.",
+          "zh": "我們去（ir 的 nosotros 現在式）",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-072.mp3"
+        },
+        {
+          "w": "vamos a",
+          "type": "片語",
+          "zh": "我們將要…",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-073.mp3"
+        },
+        {
+          "w": "repartir",
+          "type": "v.",
+          "zh": "分發",
+          "audio": "__cursor/assets/denver-shoot-me/tts/w-074.mp3"
+        }
+      ],
+      "highlights": [
+        "Ahora",
+        "les vamos a repartir"
+      ],
+      "cardId": 24,
+      "card": {
+        "id": 24,
+        "cues": [
+          28
+        ],
+        "highlights": [
+          "Ahora",
+          "les vamos a repartir"
+        ],
+        "items": [
+          {
+            "phrase": "ir a + 原形",
+            "type": "未來",
+            "zh": "將要…"
+          }
+        ],
+        "example": {
+          "en": "Vamos a comer.",
+          "zh": "我們要去吃飯了。"
+        },
+        "exampleTts": "__cursor/assets/denver-shoot-me/tts/ex-24.mp3"
+      },
+      "explainAudio": "__cursor/assets/denver-shoot-me/explain/card-24.mp3",
+      "explainDuration": 14
+    }
+  ]
+}

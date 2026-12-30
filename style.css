@@ -55,9 +55,6 @@ h1{font-size:26px;line-height:1.4}
 .lesson button:disabled{opacity:.42;cursor:default}
 #screen{position:relative;background:black}
 .frame{width:100%;aspect-ratio:16/9;position:relative;container-type:inline-size}
-@media (min-width:768px) and (orientation:landscape) and (max-height:850px){
-  #screen:not(.theater) .frame{max-width:calc(57dvh * 16 / 9);margin-inline:auto}
-}
 #player{position:absolute;inset:0;width:100%;height:100%;border:0}
 
 .failed{position:absolute;inset:0;background:radial-gradient(ellipse at top,#282933,#090a0d 80%);text-align:center;padding:6px 48px;font-size:clamp(12px,3.3vw,17px);color:var(--muted)}
@@ -176,3 +173,18 @@ dialog::backdrop{background:#000a}
 .toast{position:fixed;bottom:calc(85px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);background:#eee;color:#111;padding:8px 16px;border-radius:12px;opacity:0;pointer-events:none;z-index:5;width:max-content;max-width:90%}
 .toast.show{opacity:1}
 .err{color:#ffa8a8}
+
+@media (orientation: landscape) and (min-width: 640px) and (min-aspect-ratio: 1.15) {
+  .lesson main{flex-direction:row;max-width:1400px}
+  #bar{width:min(56%,100% - 306px,(100dvh - 44px) * 16 / 9);align-self:center}
+  #panel{min-width:0;container-type:inline-size;padding-inline:clamp(6px,4vw - 21px,24px);font-size:clamp(16px,2vw,20px)}
+  @container (max-width:400px){
+    .teaching{padding:10px}
+    .teaching header{font-size:clamp(11px,3.7cqw,13px);gap:4px}
+    .teaching strong,.teaching header button{padding-inline:4px}
+  }
+  @container (max-width:310px){
+    .teaching header{margin-inline:-5px;gap:2px}
+    .teaching strong,.teaching header button{padding-inline:2px}
+  }
+}

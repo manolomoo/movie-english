@@ -23,23 +23,36 @@
       "zh": "怎樣？你要不要一起？",
       "movie": "__cursor/assets/sky-rojo-surf/movie/01.mp3",
       "tts": "__cursor/assets/sky-rojo-surf/tts/01.mp3",
-      "grammar": "¿Te animas? 是 animarse（提起勁、敢去做）的 tú 形式，口語用來邀約：「你要不要一起？」「你敢不敢？」。animarse a + 原形動詞＝鼓起勇氣去做某事。",
+      "grammar": "¿Qué? 是「什麼？」，這裡口語上是「怎樣？」。animas 是 animarse（提起勁、敢去做）的現在式，主詞是 tú（你）。前面的 te 是反身代名詞，跟 tú 搭配。¿Te animas? 是口語邀約：「你要不要一起？」。",
       "vocab": [
+        {
+          "w": "¿qué?",
+          "type": "疑問詞",
+          "zh": "什麼？怎樣？",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-038.mp3"
+        },
+        {
+          "w": "animarse",
+          "type": "v.",
+          "zh": "提起勁；敢去做",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-039.mp3"
+        },
+        {
+          "w": "te",
+          "type": "pron.",
+          "zh": "你自己（tú 的反身代名詞）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-040.mp3"
+        },
         {
           "w": "¿Te animas?",
           "type": "口語",
-          "zh": "你要不要一起？你有興趣嗎？",
+          "zh": "你要不要一起？",
           "audio": "__cursor/assets/sky-rojo-surf/tts/w-001.mp3"
-        },
-        {
-          "w": "animarse a + 原形",
-          "type": "片語",
-          "zh": "鼓起勇氣去做…",
-          "audio": "__cursor/assets/sky-rojo-surf/tts/w-002.mp3"
         }
       ],
       "highlights": [
-        "¿Te animas?"
+        "¿Te animas?",
+        "¿Qué?"
       ],
       "cardId": 1,
       "card": {
@@ -76,29 +89,60 @@
       "zh": "我覺得我穿的衣服不太適合這個場合。",
       "movie": "__cursor/assets/sky-rojo-surf/movie/02.mp3",
       "tts": "__cursor/assets/sky-rojo-surf/tts/02.mp3",
-      "grammar": "Me parece que + 句子＝「我覺得…」。vestida 是 vestirse（穿衣）的過去分詞陰性，因為說話者是女生；男生要說 vestido。",
+      "grammar": "Me parece que + 句子＝「我覺得…」，parece 是 parecer 的第三人稱單數。no 表示否定。voy 是 ir（去）的第一人稱單數「我」，ir vestida 在這裡是「穿著…」。vestida 是 vestirse（穿衣服）的過去分詞，用陰性是因為說話的人是女生。para＝「為了；適合」。",
       "vocab": [
         {
           "w": "me parece que",
           "type": "句型",
-          "zh": "我覺得…；我看…",
+          "zh": "我覺得…",
           "audio": "__cursor/assets/sky-rojo-surf/tts/w-003.mp3"
+        },
+        {
+          "w": "parecer",
+          "type": "v.",
+          "zh": "看起來；覺得",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-041.mp3"
+        },
+        {
+          "w": "no",
+          "type": "adv.",
+          "zh": "不",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-042.mp3"
+        },
+        {
+          "w": "ir",
+          "type": "v.",
+          "zh": "去",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-043.mp3"
+        },
+        {
+          "w": "voy",
+          "type": "v.",
+          "zh": "我去（ir 的 yo 形式）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-044.mp3"
         },
         {
           "w": "vestida",
           "type": "adj.",
-          "zh": "穿著…衣服的（陰性）",
+          "zh": "穿著衣服的（陰性）",
           "audio": "__cursor/assets/sky-rojo-surf/tts/w-004.mp3"
         },
         {
+          "w": "para",
+          "type": "prep.",
+          "zh": "為了；適合",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-045.mp3"
+        },
+        {
           "w": "la ocasión",
-          "type": "n.",
-          "zh": "場合；時機",
+          "type": "n. f.",
+          "zh": "場合；時機（陰性）",
           "audio": "__cursor/assets/sky-rojo-surf/tts/w-005.mp3"
         }
       ],
       "highlights": [
         "Me parece que",
+        "vestida",
         "para la ocasión"
       ],
       "cardId": 2,
@@ -136,8 +180,14 @@
       "zh": "說真的，我也是。",
       "movie": "__cursor/assets/sky-rojo-surf/movie/03.mp3",
       "tts": "__cursor/assets/sky-rojo-surf/tts/03.mp3",
-      "grammar": "tampoco＝「也（不）」，用在否定的情況，和 también（肯定的「也」）相對。la verdad 放句尾是口語的「說真的」。",
+      "grammar": "Yo＝「我」，放在句首加強語氣。tampoco＝「也不」，只用在否定的情況；肯定句的「也」要用 también。這句省略了動詞，意思是「我也（沒穿適合的衣服）」。la verdad 字面是「事實」，口語放在句尾表示「說真的」。",
       "vocab": [
+        {
+          "w": "yo",
+          "type": "pron.",
+          "zh": "我",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-046.mp3"
+        },
         {
           "w": "tampoco",
           "type": "adv.",
@@ -145,15 +195,22 @@
           "audio": "__cursor/assets/sky-rojo-surf/tts/w-006.mp3"
         },
         {
+          "w": "también",
+          "type": "adv.",
+          "zh": "也（用在肯定句）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-047.mp3"
+        },
+        {
           "w": "la verdad",
-          "type": "口語",
-          "zh": "說真的；老實說",
+          "type": "n. f.",
+          "zh": "事實；真相（陰性）；口語：說真的",
           "audio": "__cursor/assets/sky-rojo-surf/tts/w-007.mp3"
         }
       ],
       "highlights": [
-        "tampoco",
-        "la verdad"
+        "Yo tampoco",
+        "la verdad",
+        "tampoco"
       ],
       "cardId": 3,
       "card": {
@@ -196,22 +253,72 @@
       "zh": "不過現在的內衣就跟比基尼差不多，對吧？",
       "movie": "__cursor/assets/sky-rojo-surf/movie/04.mp3",
       "tts": "__cursor/assets/sky-rojo-surf/tts/04.mp3",
-      "grammar": "ser como＝「就像…一樣」。句尾的 ¿no? 是附加問句，用來徵求對方同意，相當於「對吧？」。",
+      "grammar": "Pero＝「但是、不過」。la ropa interior＝「內衣」，陰性。de hoy＝「現在的、如今的」，de 表示「的」。son 是 ser（是）的第三人稱複數，como＝「像」。句尾 ¿no? 用來確認對方同意：「對吧？」。",
       "vocab": [
         {
+          "w": "pero",
+          "type": "conj.",
+          "zh": "但是；不過",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-048.mp3"
+        },
+        {
           "w": "la ropa interior",
-          "type": "n.",
-          "zh": "內衣",
+          "type": "n. f.",
+          "zh": "內衣（陰性）",
           "audio": "__cursor/assets/sky-rojo-surf/tts/w-008.mp3"
+        },
+        {
+          "w": "la ropa",
+          "type": "n. f.",
+          "zh": "衣服（陰性）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-049.mp3"
+        },
+        {
+          "w": "hoy",
+          "type": "adv.",
+          "zh": "今天",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-050.mp3"
+        },
+        {
+          "w": "de hoy",
+          "type": "片語",
+          "zh": "現在的；如今的",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-051.mp3"
+        },
+        {
+          "w": "son",
+          "type": "v.",
+          "zh": "是（ser 的第三人稱複數）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-052.mp3"
+        },
+        {
+          "w": "como",
+          "type": "conj.",
+          "zh": "像；如同",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-053.mp3"
+        },
+        {
+          "w": "el bikini",
+          "type": "n. m.",
+          "zh": "比基尼（陽性）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-011.mp3"
         },
         {
           "w": "¿no?",
           "type": "口語",
-          "zh": "對吧？不是嗎？",
+          "zh": "對吧？",
           "audio": "__cursor/assets/sky-rojo-surf/tts/w-009.mp3"
+        },
+        {
+          "w": "los bikinis",
+          "type": "n. m. pl.",
+          "zh": "比基尼（陽性複數）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-055.mp3"
         }
       ],
       "highlights": [
+        "Pero",
+        "la ropa interior",
         "son como",
         "¿no?"
       ],
@@ -250,26 +357,61 @@
       "zh": "乳膠衣就跟比基尼一樣。",
       "movie": "__cursor/assets/sky-rojo-surf/movie/05.mp3",
       "tts": "__cursor/assets/sky-rojo-surf/tts/05.mp3",
-      "grammar": "el látex 原指乳膠材質，這裡指貼身的乳膠衣。A es como B＝「A 就跟 B 一樣」。",
+      "grammar": "El látex 是陽性名詞，原指乳膠材質，這裡指貼身的乳膠衣。es 是 ser（是）的第三人稱單數。A es como B＝「A 就像 B 一樣」。los 是陽性複數定冠詞，相當於英文的 the。",
       "vocab": [
         {
           "w": "el látex",
-          "type": "n.",
-          "zh": "乳膠；乳膠衣",
+          "type": "n. m.",
+          "zh": "乳膠；乳膠衣（陽性）",
           "audio": "__cursor/assets/sky-rojo-surf/tts/w-010.mp3"
         },
         {
-          "w": "el bikini",
-          "type": "n.",
-          "zh": "比基尼",
-          "audio": "__cursor/assets/sky-rojo-surf/tts/w-011.mp3"
+          "w": "es",
+          "type": "v.",
+          "zh": "是（ser 的第三人稱單數）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-054.mp3"
+        },
+        {
+          "w": "como",
+          "type": "conj.",
+          "zh": "像；如同",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-053.mp3"
+        },
+        {
+          "w": "los bikinis",
+          "type": "n. m. pl.",
+          "zh": "比基尼（陽性複數）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-055.mp3"
         }
       ],
       "highlights": [
+        "El látex",
         "es como"
       ],
-      "cardId": null,
-      "card": null
+      "cardId": 12,
+      "card": {
+        "id": 12,
+        "cues": [
+          5
+        ],
+        "highlights": [
+          "es como"
+        ],
+        "items": [
+          {
+            "phrase": "A es como B",
+            "type": "比較",
+            "zh": "A 就像 B 一樣"
+          }
+        ],
+        "example": {
+          "en": "Mi casa es como un hotel.",
+          "zh": "我家就像飯店一樣。"
+        },
+        "exampleTts": "__cursor/assets/sky-rojo-surf/tts/ex-12.mp3"
+      },
+      "explainAudio": "__cursor/assets/sky-rojo-surf/explain/card-12.mp3",
+      "explainDuration": 12
     },
     {
       "id": 6,
@@ -281,12 +423,56 @@
       "zh": "乳膠、亮片、金蔥粉……",
       "movie": "__cursor/assets/sky-rojo-surf/movie/06.mp3",
       "tts": "__cursor/assets/sky-rojo-surf/tts/06.mp3",
-      "grammar": "",
-      "vocab": [],
-      "highlights": [],
-      "cardId": null,
-      "card": null,
-      "skip": true
+      "grammar": "這句只是把三個名詞排出來，沒有動詞。el 是陽性單數定冠詞，la 是陰性單數定冠詞。brillo 是陽性，purpurina 是陰性。最後的刪節號表示「還有很多」，語氣是「這些都可以」。",
+      "vocab": [
+        {
+          "w": "el látex",
+          "type": "n. m.",
+          "zh": "乳膠；乳膠衣（陽性）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-010.mp3"
+        },
+        {
+          "w": "el brillo",
+          "type": "n. m.",
+          "zh": "光澤；亮片（陽性）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-056.mp3"
+        },
+        {
+          "w": "la purpurina",
+          "type": "n. f.",
+          "zh": "金蔥粉；亮粉（陰性）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-057.mp3"
+        }
+      ],
+      "highlights": [
+        "el brillo",
+        "la purpurina"
+      ],
+      "cardId": 13,
+      "card": {
+        "id": 13,
+        "cues": [
+          6
+        ],
+        "highlights": [
+          "el brillo",
+          "la purpurina"
+        ],
+        "items": [
+          {
+            "phrase": "el / la",
+            "type": "定冠詞",
+            "zh": "陽性用 el，陰性用 la"
+          }
+        ],
+        "example": {
+          "en": "el libro, la mesa",
+          "zh": "書（陽性），桌子（陰性）"
+        },
+        "exampleTts": "__cursor/assets/sky-rojo-surf/tts/ex-13.mp3"
+      },
+      "explainAudio": "__cursor/assets/sky-rojo-surf/explain/card-13.mp3",
+      "explainDuration": 15
     },
     {
       "id": 7,
@@ -298,8 +484,26 @@
       "zh": "都可以啦。",
       "movie": "__cursor/assets/sky-rojo-surf/movie/07.mp3",
       "tts": "__cursor/assets/sky-rojo-surf/tts/07.mp3",
-      "grammar": "Todo vale 字面是「全部都有效」，口語意思是「怎樣都可以、什麼都行」，常用來表示不挑、隨興。",
+      "grammar": "Todo＝「全部、一切」。vale 是 valer（有價值、有效）的第三人稱單數。Todo vale 字面是「全部都算數」，口語意思是「都可以、怎樣都行」。",
       "vocab": [
+        {
+          "w": "todo",
+          "type": "pron.",
+          "zh": "全部；一切",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-032.mp3"
+        },
+        {
+          "w": "valer",
+          "type": "v.",
+          "zh": "有價值；有效",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-058.mp3"
+        },
+        {
+          "w": "vale",
+          "type": "v.",
+          "zh": "可以；行（valer 的第三人稱單數）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-059.mp3"
+        },
         {
           "w": "Todo vale.",
           "type": "口語",
@@ -345,13 +549,19 @@
       "zh": "來吧，過來。",
       "movie": "__cursor/assets/sky-rojo-surf/movie/08.mp3",
       "tts": "__cursor/assets/sky-rojo-surf/tts/08.mp3",
-      "grammar": "venga 是 venir 的虛擬式，西班牙口語常拿來催促、鼓勵對方：「來吧！」「好啦！」。後面再接命令式 ven（過來）。",
+      "grammar": "Venga 是 venir（來）的虛擬式，西班牙口語常用來催促或鼓勵對方：「來吧！」「快點！」。ven 是 venir 的 tú 命令式：「（你）過來」。兩個都跟「來」有關，連在一起是「來吧，過來」。",
       "vocab": [
         {
           "w": "¡Venga!",
           "type": "口語",
-          "zh": "來吧！好啦！（西班牙常用）",
+          "zh": "來吧！快點！（西班牙常用）",
           "audio": "__cursor/assets/sky-rojo-surf/tts/w-013.mp3"
+        },
+        {
+          "w": "venir",
+          "type": "v.",
+          "zh": "來",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-060.mp3"
         },
         {
           "w": "ven",
@@ -361,7 +571,8 @@
         }
       ],
       "highlights": [
-        "Venga"
+        "Venga",
+        "ven"
       ],
       "cardId": 6,
       "card": {
@@ -398,12 +609,54 @@
       "zh": "過來嘛。",
       "movie": "__cursor/assets/sky-rojo-surf/movie/09.mp3",
       "tts": "__cursor/assets/sky-rojo-surf/tts/09.mp3",
-      "grammar": "",
-      "vocab": [],
-      "highlights": [],
-      "cardId": null,
-      "card": null,
-      "skip": true
+      "grammar": "Vente 是 ven（過來）加上 te。te 是反身代名詞，口語裡加上它，語氣比較親切，像「過來嘛」。venir 加上反身代名詞變成 venirse，意思還是「來」。",
+      "vocab": [
+        {
+          "w": "vente",
+          "type": "v.",
+          "zh": "過來嘛（ven + te）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-061.mp3"
+        },
+        {
+          "w": "ven",
+          "type": "v.",
+          "zh": "過來（venir 的 tú 命令式）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-014.mp3"
+        },
+        {
+          "w": "venirse",
+          "type": "v.",
+          "zh": "來（口語，venir 加反身代名詞）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-062.mp3"
+        }
+      ],
+      "highlights": [
+        "Vente"
+      ],
+      "cardId": 14,
+      "card": {
+        "id": 14,
+        "cues": [
+          9
+        ],
+        "highlights": [
+          "Vente"
+        ],
+        "items": [
+          {
+            "phrase": "vente",
+            "type": "命令式",
+            "zh": "過來嘛（ven + te）"
+          }
+        ],
+        "example": {
+          "en": "¡Vente conmigo!",
+          "zh": "跟我一起走嘛！"
+        },
+        "exampleTts": "__cursor/assets/sky-rojo-surf/tts/ex-14.mp3"
+      },
+      "explainAudio": "__cursor/assets/sky-rojo-surf/explain/card-14.mp3",
+      "explainDuration": 9
     },
     {
       "id": 10,
@@ -415,16 +668,42 @@
       "zh": "而你應該要有……",
       "movie": "__cursor/assets/sky-rojo-surf/movie/10.mp3",
       "tts": "__cursor/assets/sky-rojo-surf/tts/10.mp3",
-      "grammar": "deberías 是 deber 的條件式 tú 形式，語氣比 debes 委婉：「你應該…」。deberías + 原形動詞。",
+      "grammar": "Y＝「而、而且」。tú＝「你」。deberías 是 deber（應該）的條件式，主詞是 tú，語氣比 debes 委婉：「你應該…」。deberías 後面接受詞原形 tener（有）。句尾刪節號表示話還沒說完，下一句接著講。",
       "vocab": [
+        {
+          "w": "y",
+          "type": "conj.",
+          "zh": "和；而",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-063.mp3"
+        },
+        {
+          "w": "tú",
+          "type": "pron.",
+          "zh": "你",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-064.mp3"
+        },
+        {
+          "w": "deber",
+          "type": "v.",
+          "zh": "應該",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-065.mp3"
+        },
         {
           "w": "deberías",
           "type": "v.",
-          "zh": "你應該（deber 的條件式）",
+          "zh": "你應該（deber 的條件式 tú 形式）",
           "audio": "__cursor/assets/sky-rojo-surf/tts/w-015.mp3"
+        },
+        {
+          "w": "tener",
+          "type": "v.",
+          "zh": "有",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-066.mp3"
         }
       ],
       "highlights": [
+        "Y tú",
+        "deberías tener",
         "deberías"
       ],
       "cardId": 7,
@@ -462,22 +741,47 @@
       "zh": "一個不會拋下你的人，",
       "movie": "__cursor/assets/sky-rojo-surf/movie/11.mp3",
       "tts": "__cursor/assets/sky-rojo-surf/tts/11.mp3",
-      "grammar": "alguien que + 虛擬式：當「某個人」是還沒確定、只是想像中的人時，關係子句的動詞要用虛擬式，所以是 abandone，不是 abandona。",
+      "grammar": "Alguien＝「某人、一個人」。que＝「…的」，連接後面的說明。no＝「不」。te＝「你」，是動詞的受詞，放在動詞前面。abandone 是 abandonar（拋棄）的虛擬式。當 alguien 是還沒確定、只是想像中的人時，後面的動詞要用虛擬式，所以是 abandone，不是 abandona。",
       "vocab": [
+        {
+          "w": "alguien",
+          "type": "pron.",
+          "zh": "某人；一個人",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-067.mp3"
+        },
+        {
+          "w": "que",
+          "type": "rel.",
+          "zh": "…的（關係代名詞）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-068.mp3"
+        },
+        {
+          "w": "no",
+          "type": "adv.",
+          "zh": "不",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-042.mp3"
+        },
+        {
+          "w": "te",
+          "type": "pron.",
+          "zh": "你（受詞）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-040.mp3"
+        },
         {
           "w": "abandonar",
           "type": "v.",
-          "zh": "拋棄；離開",
+          "zh": "拋棄；丟下",
           "audio": "__cursor/assets/sky-rojo-surf/tts/w-016.mp3"
         },
         {
-          "w": "alguien que + 虛擬式",
-          "type": "句型",
-          "zh": "一個會…的人（未確定的對象）",
-          "audio": "__cursor/assets/sky-rojo-surf/tts/w-017.mp3"
+          "w": "abandone",
+          "type": "v.",
+          "zh": "拋棄（abandonar 的虛擬式）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-069.mp3"
         }
       ],
       "highlights": [
+        "Alguien",
         "que no te abandone"
       ],
       "cardId": 8,
@@ -517,16 +821,49 @@
       "zh": "一個不想失去你的人，",
       "movie": "__cursor/assets/sky-rojo-surf/movie/12.mp3",
       "tts": "__cursor/assets/sky-rojo-surf/tts/12.mp3",
-      "grammar": "quiera 是 querer 的虛擬式。和上一句一樣，alguien que no quiera perderte＝「一個不想失去你的人」，對象是理想中的人，所以用虛擬式。",
+      "grammar": "這句接上一句，結構一樣：alguien que + 虛擬式。quiera 是 querer（想要）的虛擬式。perderte＝perder（失去）+ te（你），受詞代名詞接在原形動詞後面，意思是「失去你」。",
       "vocab": [
+        {
+          "w": "alguien",
+          "type": "pron.",
+          "zh": "某人；一個人",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-067.mp3"
+        },
+        {
+          "w": "querer",
+          "type": "v.",
+          "zh": "想要；愛",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-020.mp3"
+        },
+        {
+          "w": "quiera",
+          "type": "v.",
+          "zh": "想要（querer 的虛擬式）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-070.mp3"
+        },
+        {
+          "w": "perder",
+          "type": "v.",
+          "zh": "失去",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-071.mp3"
+        },
         {
           "w": "perderte",
           "type": "v.",
           "zh": "失去你（perder + te）",
           "audio": "__cursor/assets/sky-rojo-surf/tts/w-018.mp3"
+        },
+        {
+          "w": "no",
+          "type": "adv.",
+          "zh": "不",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-042.mp3"
         }
       ],
       "highlights": [
+        "alguien que",
+        "no quiera",
+        "perderte",
         "que no quiera perderte"
       ],
       "cardId": 8,
@@ -566,26 +903,85 @@
       "zh": "一個會因為擁有你而開心、真心愛你的人。",
       "movie": "__cursor/assets/sky-rojo-surf/movie/13.mp3",
       "tts": "__cursor/assets/sky-rojo-surf/tts/13.mp3",
-      "grammar": "alegrarse de + 原形＝「因為…而高興」。前面省略了 alguien，que se alegre 和 que te quiera 都延續虛擬式。con cojones 是西班牙很粗的口語，用來加強語氣，表示「非常、真心真意」。",
+      "grammar": "這句前面省略了 alguien，que 繼續用虛擬式。se alegre 是 alegrarse（感到高興）的虛擬式，se 是反身代名詞。alegrarse de + 原形＝「因為…而高興」。tenerte＝tener + te，「擁有你」。y＝「而且」。te quiera 的 quiera 是 querer（愛）的虛擬式。con cojones 是西班牙很粗的口語，用來加強語氣，表示「非常、真心真意」。",
       "vocab": [
         {
           "w": "alegrarse de",
           "type": "片語",
-          "zh": "因…而高興",
+          "zh": "因為…而高興",
           "audio": "__cursor/assets/sky-rojo-surf/tts/w-019.mp3"
+        },
+        {
+          "w": "se alegre",
+          "type": "v.",
+          "zh": "高興（alegrarse 的虛擬式）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-072.mp3"
+        },
+        {
+          "w": "tenerte",
+          "type": "v.",
+          "zh": "擁有你（tener + te）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-073.mp3"
+        },
+        {
+          "w": "y",
+          "type": "conj.",
+          "zh": "和；而且",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-063.mp3"
         },
         {
           "w": "querer",
           "type": "v.",
           "zh": "愛；想要",
           "audio": "__cursor/assets/sky-rojo-surf/tts/w-020.mp3"
+        },
+        {
+          "w": "con cojones",
+          "type": "口語（粗）",
+          "zh": "非常；真心真意地（加強語氣）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-074.mp3"
+        },
+        {
+          "w": "quiera",
+          "type": "v.",
+          "zh": "愛（querer 的虛擬式）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-070.mp3"
+        },
+        {
+          "w": "que",
+          "type": "conj.",
+          "zh": "（連接詞，延續前面的 alguien que）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-068.mp3"
         }
       ],
       "highlights": [
-        "se alegre de tenerte"
+        "se alegre de tenerte",
+        "te quiera"
       ],
-      "cardId": null,
-      "card": null
+      "cardId": 15,
+      "card": {
+        "id": 15,
+        "cues": [
+          13
+        ],
+        "highlights": [
+          "se alegre de tenerte"
+        ],
+        "items": [
+          {
+            "phrase": "alegrarse de + 原形動詞",
+            "type": "片語",
+            "zh": "因為…而高興"
+          }
+        ],
+        "example": {
+          "en": "Me alegro de verte.",
+          "zh": "很高興見到你。"
+        },
+        "exampleTts": "__cursor/assets/sky-rojo-surf/tts/ex-15.mp3"
+      },
+      "explainAudio": "__cursor/assets/sky-rojo-surf/explain/card-15.mp3",
+      "explainDuration": 12
     },
     {
       "id": 14,
@@ -597,24 +993,67 @@
       "zh": "我跟你說這些，都是為了讓你愛我。",
       "movie": "__cursor/assets/sky-rojo-surf/movie/14.mp3",
       "tts": "__cursor/assets/sky-rojo-surf/tts/14.mp3",
-      "grammar": "pa' que 是 para que 的口語縮讀。para que（為了讓…）後面的動詞要用虛擬式，所以是 quieras。te lo digo：te 是「對你」，lo 是「這件事」。",
+      "grammar": "Todo esto＝「這一切」。te lo digo：digo 是 decir（說）的第一人稱單數「我說」；te＝「對你」，lo＝「這件事」，兩個代名詞都放在動詞前面。pa' 是 para 的口語縮讀。para que＝「為了讓…」，後面的動詞要用虛擬式，所以是 quieras（querer 的虛擬式 tú 形式）。",
       "vocab": [
         {
-          "w": "para que + 虛擬式",
-          "type": "句型",
-          "zh": "為了讓…",
-          "audio": "__cursor/assets/sky-rojo-surf/tts/w-021.mp3"
+          "w": "todo esto",
+          "type": "片語",
+          "zh": "這一切",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-075.mp3"
+        },
+        {
+          "w": "decir",
+          "type": "v.",
+          "zh": "說",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-076.mp3"
+        },
+        {
+          "w": "digo",
+          "type": "v.",
+          "zh": "我說（decir 的 yo 形式）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-077.mp3"
+        },
+        {
+          "w": "te",
+          "type": "pron.",
+          "zh": "對你",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-040.mp3"
+        },
+        {
+          "w": "lo",
+          "type": "pron.",
+          "zh": "這件事；它",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-078.mp3"
         },
         {
           "w": "pa'",
           "type": "口語",
           "zh": "para 的縮讀",
           "audio": "__cursor/assets/sky-rojo-surf/tts/w-022.mp3"
+        },
+        {
+          "w": "para que",
+          "type": "句型",
+          "zh": "為了讓…",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-079.mp3"
+        },
+        {
+          "w": "quieras",
+          "type": "v.",
+          "zh": "你愛（querer 的虛擬式 tú 形式）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-080.mp3"
+        },
+        {
+          "w": "me",
+          "type": "pron.",
+          "zh": "我（受詞）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-096.mp3"
         }
       ],
       "highlights": [
-        "pa' que me quieras",
-        "te lo digo"
+        "Todo esto",
+        "te lo digo",
+        "pa' que me quieras"
       ],
       "cardId": 9,
       "card": {
@@ -651,7 +1090,7 @@
       "zh": "我會跟你一起逃走，只為了讓你愛我。",
       "movie": "__cursor/assets/sky-rojo-surf/movie/15.mp3",
       "tts": "__cursor/assets/sky-rojo-surf/tts/15.mp3",
-      "grammar": "escaparía 是 escaparse 的條件式「我會逃走」，用來講假設或想像的事。me escaparía contigo＝「我會跟你一起逃走」。",
+      "grammar": "Me escaparía：escaparía 是 escaparse（逃走）的條件式第一人稱，「我會逃走」，用來講假設或想像的事。條件式的字尾是 -ría。me 是反身代名詞。contigo＝「和你一起」，是 con（和）+ ti（你）合在一起的說法。",
       "vocab": [
         {
           "w": "escaparse",
@@ -660,14 +1099,33 @@
           "audio": "__cursor/assets/sky-rojo-surf/tts/w-023.mp3"
         },
         {
+          "w": "me escaparía",
+          "type": "v.",
+          "zh": "我會逃走（escaparse 的條件式 yo 形式）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-081.mp3"
+        },
+        {
           "w": "contigo",
           "type": "pron.",
           "zh": "和你一起",
           "audio": "__cursor/assets/sky-rojo-surf/tts/w-024.mp3"
+        },
+        {
+          "w": "pa' que",
+          "type": "句型",
+          "zh": "為了讓…（para que 的口語縮讀）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-082.mp3"
+        },
+        {
+          "w": "me quieras",
+          "type": "片語",
+          "zh": "你愛我（querer 的虛擬式）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-097.mp3"
         }
       ],
       "highlights": [
-        "Me escaparía contigo"
+        "Me escaparía contigo",
+        "pa' que me quieras"
       ],
       "cardId": 10,
       "card": {
@@ -706,12 +1164,48 @@
       "zh": "只要你願意試試看，",
       "movie": "__cursor/assets/sky-rojo-surf/movie/16.mp3",
       "tts": "__cursor/assets/sky-rojo-surf/tts/16.mp3",
-      "grammar": "estar dispuesto/dispuesta a + 原形＝「願意做…」。女生用 dispuesta。歌詞這裡用條件式 estarías，帶有「如果你願意的話」的假設語氣。",
+      "grammar": "Solo＝「只、只要」。si＝「如果」。tú＝「你」。estarías 是 estar（處於某種狀態）的條件式 tú 形式。estar dispuesto a + 原形＝「願意做…」；說話對象是女生，所以用陰性 dispuesta。intentar＝「嘗試」。",
       "vocab": [
+        {
+          "w": "solo",
+          "type": "adv.",
+          "zh": "只；只要",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-083.mp3"
+        },
+        {
+          "w": "si",
+          "type": "conj.",
+          "zh": "如果",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-084.mp3"
+        },
+        {
+          "w": "tú",
+          "type": "pron.",
+          "zh": "你",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-064.mp3"
+        },
+        {
+          "w": "estar",
+          "type": "v.",
+          "zh": "處於；是（狀態）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-085.mp3"
+        },
+        {
+          "w": "estarías",
+          "type": "v.",
+          "zh": "你會（estar 的條件式 tú 形式）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-086.mp3"
+        },
+        {
+          "w": "dispuesta",
+          "type": "adj.",
+          "zh": "願意的（陰性）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-087.mp3"
+        },
         {
           "w": "estar dispuesto a",
           "type": "片語",
-          "zh": "願意…；準備好…",
+          "zh": "願意…",
           "audio": "__cursor/assets/sky-rojo-surf/tts/w-025.mp3"
         },
         {
@@ -722,10 +1216,34 @@
         }
       ],
       "highlights": [
+        "Solo si",
+        "estarías dispuesta a intentar",
         "dispuesta a intentar"
       ],
-      "cardId": null,
-      "card": null
+      "cardId": 16,
+      "card": {
+        "id": 16,
+        "cues": [
+          16
+        ],
+        "highlights": [
+          "dispuesta a intentar"
+        ],
+        "items": [
+          {
+            "phrase": "estar dispuesto a + 原形動詞",
+            "type": "片語",
+            "zh": "願意做…"
+          }
+        ],
+        "example": {
+          "en": "Estoy dispuesto a ayudarte.",
+          "zh": "我願意幫你。"
+        },
+        "exampleTts": "__cursor/assets/sky-rojo-surf/tts/ex-16.mp3"
+      },
+      "explainAudio": "__cursor/assets/sky-rojo-surf/explain/card-16.mp3",
+      "explainDuration": 13
     },
     {
       "id": 17,
@@ -737,27 +1255,94 @@
       "zh": "我就能讓你也愛上我。",
       "movie": "__cursor/assets/sky-rojo-surf/movie/17.mp3",
       "tts": "__cursor/assets/sky-rojo-surf/tts/17.mp3",
-      "grammar": "podría 是 poder 的條件式「我就能」。lograr que + 虛擬式＝「設法讓某人做某事」，所以後面是 me quisieras（你愛我）。口語多加了 de，標準說法是 lograr que。",
+      "grammar": "yo＝「我」。podría 是 poder（能夠）的條件式：「我就能」。lograr＝「達成、成功做到」。標準說法是 lograr que，歌詞多加了 de，意思不變。lograr que 後面用虛擬式，所以是 quisieras。quisieras 是 querer 的虛擬式過去式 tú 形式。también＝「也」。me＝「我」，是受詞。",
       "vocab": [
         {
-          "w": "lograr que + 虛擬式",
-          "type": "句型",
-          "zh": "設法讓…；成功使…",
-          "audio": "__cursor/assets/sky-rojo-surf/tts/w-027.mp3"
+          "w": "yo",
+          "type": "pron.",
+          "zh": "我",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-046.mp3"
+        },
+        {
+          "w": "poder",
+          "type": "v.",
+          "zh": "能夠",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-088.mp3"
         },
         {
           "w": "podría",
           "type": "v.",
-          "zh": "我就能；我可以（poder 條件式）",
+          "zh": "我就能（poder 的條件式）",
           "audio": "__cursor/assets/sky-rojo-surf/tts/w-028.mp3"
+        },
+        {
+          "w": "lograr",
+          "type": "v.",
+          "zh": "達成；成功做到",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-089.mp3"
+        },
+        {
+          "w": "lograr que",
+          "type": "句型",
+          "zh": "設法讓…",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-090.mp3"
+        },
+        {
+          "w": "tú",
+          "type": "pron.",
+          "zh": "你",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-064.mp3"
+        },
+        {
+          "w": "también",
+          "type": "adv.",
+          "zh": "也",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-047.mp3"
+        },
+        {
+          "w": "quisieras",
+          "type": "v.",
+          "zh": "你愛（querer 的虛擬式過去式 tú 形式）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-037.mp3"
+        },
+        {
+          "w": "me",
+          "type": "pron.",
+          "zh": "我（受詞）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-096.mp3"
         }
       ],
       "highlights": [
+        "yo podría",
         "lograr de que",
+        "también",
         "podría"
       ],
-      "cardId": null,
-      "card": null
+      "cardId": 17,
+      "card": {
+        "id": 17,
+        "cues": [
+          17
+        ],
+        "highlights": [
+          "podría",
+          "lograr de que"
+        ],
+        "items": [
+          {
+            "phrase": "lograr que + 虛擬式",
+            "type": "句型",
+            "zh": "設法讓…"
+          }
+        ],
+        "example": {
+          "en": "Quiero lograr que mi hijo estudie más.",
+          "zh": "我想讓我兒子多用功一點。"
+        },
+        "exampleTts": "__cursor/assets/sky-rojo-surf/tts/ex-17.mp3"
+      },
+      "explainAudio": "__cursor/assets/sky-rojo-surf/explain/card-17.mp3",
+      "explainDuration": 20
     },
     {
       "id": 18,
@@ -769,8 +1354,20 @@
       "zh": "我也會跟你一起走，只為了讓你愛我。",
       "movie": "__cursor/assets/sky-rojo-surf/movie/18.mp3",
       "tts": "__cursor/assets/sky-rojo-surf/tts/18.mp3",
-      "grammar": "me iría 是 irse（離開、走）的條件式：「我會離開」。yo también＝「我也是」。",
+      "grammar": "Yo también＝「我也是」。me iría 是 irse（離開、走掉）的條件式第一人稱：「我會離開」。irse 是 ir（去）加上反身代名詞，意思變成「離開」。contigo＝「和你一起」。",
       "vocab": [
+        {
+          "w": "yo",
+          "type": "pron.",
+          "zh": "我",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-046.mp3"
+        },
+        {
+          "w": "también",
+          "type": "adv.",
+          "zh": "也",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-047.mp3"
+        },
         {
           "w": "irse",
           "type": "v.",
@@ -780,15 +1377,56 @@
         {
           "w": "me iría",
           "type": "v.",
-          "zh": "我會離開（irse 條件式）",
+          "zh": "我會離開（irse 的條件式 yo 形式）",
           "audio": "__cursor/assets/sky-rojo-surf/tts/w-030.mp3"
+        },
+        {
+          "w": "contigo",
+          "type": "pron.",
+          "zh": "和你一起",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-024.mp3"
+        },
+        {
+          "w": "pa' que me quieras",
+          "type": "句型",
+          "zh": "為了讓你愛我",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-098.mp3"
         }
       ],
       "highlights": [
+        "Yo también",
         "me iría contigo"
       ],
-      "cardId": null,
-      "card": null
+      "cardId": 18,
+      "card": {
+        "id": 18,
+        "cues": [
+          18
+        ],
+        "highlights": [
+          "Yo también",
+          "me iría contigo"
+        ],
+        "items": [
+          {
+            "phrase": "irse",
+            "type": "v.",
+            "zh": "離開；走掉"
+          },
+          {
+            "phrase": "yo también",
+            "type": "片語",
+            "zh": "我也是"
+          }
+        ],
+        "example": {
+          "en": "Yo también me voy a casa.",
+          "zh": "我也要回家了。"
+        },
+        "exampleTts": "__cursor/assets/sky-rojo-surf/tts/ex-18.mp3"
+      },
+      "explainAudio": "__cursor/assets/sky-rojo-surf/explain/card-18.mp3",
+      "explainDuration": 13
     },
     {
       "id": 19,
@@ -800,8 +1438,14 @@
       "zh": "我會把一切都給你，只為了讓你愛我。",
       "movie": "__cursor/assets/sky-rojo-surf/movie/19.mp3",
       "tts": "__cursor/assets/sky-rojo-surf/tts/19.mp3",
-      "grammar": "entregaría 是 entregar 的條件式「我會交出」。entregar todo＝「付出一切」。",
+      "grammar": "Te＝「給你」，放在動詞前面。entregaría 是 entregar（交出）的條件式第一人稱：「我會交出」。todo＝「一切」。Te entregaría todo＝「我會把一切都交給你」。",
       "vocab": [
+        {
+          "w": "te",
+          "type": "pron.",
+          "zh": "給你",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-040.mp3"
+        },
         {
           "w": "entregar",
           "type": "v.",
@@ -809,10 +1453,22 @@
           "audio": "__cursor/assets/sky-rojo-surf/tts/w-031.mp3"
         },
         {
+          "w": "entregaría",
+          "type": "v.",
+          "zh": "我會交出（entregar 的條件式）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-091.mp3"
+        },
+        {
           "w": "todo",
           "type": "pron.",
           "zh": "一切",
           "audio": "__cursor/assets/sky-rojo-surf/tts/w-032.mp3"
+        },
+        {
+          "w": "pa' que me quieras",
+          "type": "句型",
+          "zh": "為了讓你愛我",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-098.mp3"
         }
       ],
       "highlights": [
@@ -855,30 +1511,66 @@
       "zh": "我怕的是自己又搞砸了，",
       "movie": "__cursor/assets/sky-rojo-surf/movie/20.mp3",
       "tts": "__cursor/assets/sky-rojo-surf/tts/20.mp3",
-      "grammar": "volver a + 原形＝「再次做某事」。mi miedo es que + 虛擬式：表達害怕的內容時，que 後面用虛擬式，所以是 vuelva。",
+      "grammar": "Mi＝「我的」。miedo 是陽性名詞「害怕」。es 是 ser 的第三人稱單數。mi miedo es que＝「我怕的是…」，表達害怕時，que 後面的動詞用虛擬式，所以是 vuelva。vuelva 是 volver 的虛擬式。volver a + 原形＝「再次做某事」。fallar＝「失敗、搞砸」。",
       "vocab": [
         {
-          "w": "volver a + 原形",
+          "w": "mi",
+          "type": "adj.",
+          "zh": "我的",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-092.mp3"
+        },
+        {
+          "w": "el miedo",
+          "type": "n. m.",
+          "zh": "害怕；恐懼（陽性）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-035.mp3"
+        },
+        {
+          "w": "es",
+          "type": "v.",
+          "zh": "是（ser 的第三人稱單數）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-054.mp3"
+        },
+        {
+          "w": "volver a",
           "type": "句型",
           "zh": "再次…",
-          "audio": "__cursor/assets/sky-rojo-surf/tts/w-033.mp3"
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-093.mp3"
+        },
+        {
+          "w": "vuelva",
+          "type": "v.",
+          "zh": "返回（volver 的虛擬式）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-094.mp3"
         },
         {
           "w": "fallar",
           "type": "v.",
-          "zh": "失敗；辜負",
+          "zh": "失敗；搞砸；辜負",
           "audio": "__cursor/assets/sky-rojo-surf/tts/w-034.mp3"
         },
         {
-          "w": "el miedo",
-          "type": "n.",
-          "zh": "害怕",
-          "audio": "__cursor/assets/sky-rojo-surf/tts/w-035.mp3"
+          "w": "yo",
+          "type": "pron.",
+          "zh": "我",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-046.mp3"
+        },
+        {
+          "w": "me",
+          "type": "pron.",
+          "zh": "我自己（反身代名詞）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-096.mp3"
+        },
+        {
+          "w": "que",
+          "type": "conj.",
+          "zh": "（連接詞）引導後面的內容",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-068.mp3"
         }
       ],
       "highlights": [
-        "me vuelva a fallar",
-        "Mi miedo es que"
+        "Mi miedo es que",
+        "me vuelva a fallar"
       ],
       "cardId": 11,
       "card": {
@@ -915,12 +1607,61 @@
       "zh": "但我還是想試一試。",
       "movie": "__cursor/assets/sky-rojo-surf/movie/21.mp3",
       "tts": "__cursor/assets/sky-rojo-surf/tts/21.mp3",
-      "grammar": "",
-      "vocab": [],
-      "highlights": [],
-      "cardId": null,
-      "card": null,
-      "skip": true
+      "grammar": "Pero＝「但是」。quiero 是 querer（想要）的第一人稱單數：「我想要」。querer + 原形＝「想要做某事」，所以後面直接接原形 intentar（嘗試）。",
+      "vocab": [
+        {
+          "w": "pero",
+          "type": "conj.",
+          "zh": "但是",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-048.mp3"
+        },
+        {
+          "w": "querer",
+          "type": "v.",
+          "zh": "想要",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-020.mp3"
+        },
+        {
+          "w": "quiero",
+          "type": "v.",
+          "zh": "我想要（querer 的 yo 形式）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-095.mp3"
+        },
+        {
+          "w": "intentar",
+          "type": "v.",
+          "zh": "嘗試",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-026.mp3"
+        }
+      ],
+      "highlights": [
+        "pero",
+        "quiero intentar"
+      ],
+      "cardId": 19,
+      "card": {
+        "id": 19,
+        "cues": [
+          21
+        ],
+        "highlights": [
+          "quiero intentar"
+        ],
+        "items": [
+          {
+            "phrase": "querer + 原形動詞",
+            "type": "句型",
+            "zh": "想要做…"
+          }
+        ],
+        "example": {
+          "en": "Quiero aprender español.",
+          "zh": "我想學西班牙文。"
+        },
+        "exampleTts": "__cursor/assets/sky-rojo-surf/tts/ex-19.mp3"
+      },
+      "explainAudio": "__cursor/assets/sky-rojo-surf/explain/card-19.mp3",
+      "explainDuration": 11
     },
     {
       "id": 22,
@@ -932,27 +1673,78 @@
       "zh": "告訴我，你是不是也願意。",
       "movie": "__cursor/assets/sky-rojo-surf/movie/22.mp3",
       "tts": "__cursor/assets/sky-rojo-surf/tts/22.mp3",
-      "grammar": "dime 是 decir 的 tú 命令式加 me：「告訴我」。si 在這裡是「是否」。quisieras 是 querer 的虛擬式過去式，語氣比 quieres 更委婉。",
+      "grammar": "Dime＝di + me。di 是 decir（說）的 tú 命令式，me＝「對我」，合起來是「告訴我」。si 在這裡是「是否」。tú＝「你」。también＝「也」。quisieras 是 querer 的虛擬式過去式 tú 形式，語氣比 quieres 委婉：「你願意」。",
       "vocab": [
+        {
+          "w": "decir",
+          "type": "v.",
+          "zh": "說",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-076.mp3"
+        },
         {
           "w": "dime",
           "type": "v.",
-          "zh": "告訴我（decir 命令式）",
+          "zh": "告訴我（decir 的命令式 + me）",
           "audio": "__cursor/assets/sky-rojo-surf/tts/w-036.mp3"
+        },
+        {
+          "w": "si",
+          "type": "conj.",
+          "zh": "是否",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-084.mp3"
+        },
+        {
+          "w": "tú",
+          "type": "pron.",
+          "zh": "你",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-064.mp3"
+        },
+        {
+          "w": "también",
+          "type": "adv.",
+          "zh": "也",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-047.mp3"
         },
         {
           "w": "quisieras",
           "type": "v.",
-          "zh": "你願意（querer 虛擬式過去式）",
+          "zh": "你願意（querer 的虛擬式過去式）",
           "audio": "__cursor/assets/sky-rojo-surf/tts/w-037.mp3"
         }
       ],
       "highlights": [
         "Dime si",
-        "quisieras"
+        "también quisieras"
       ],
-      "cardId": null,
-      "card": null
+      "cardId": 20,
+      "card": {
+        "id": 20,
+        "cues": [
+          22
+        ],
+        "highlights": [
+          "Dime si"
+        ],
+        "items": [
+          {
+            "phrase": "dime",
+            "type": "命令式",
+            "zh": "告訴我（di + me）"
+          },
+          {
+            "phrase": "si",
+            "type": "conj.",
+            "zh": "是否"
+          }
+        ],
+        "example": {
+          "en": "Dime si tienes tiempo.",
+          "zh": "請告訴我，你明天有沒有空。"
+        },
+        "exampleTts": "__cursor/assets/sky-rojo-surf/tts/ex-20.mp3"
+      },
+      "explainAudio": "__cursor/assets/sky-rojo-surf/explain/card-20.mp3",
+      "explainDuration": 15
     },
     {
       "id": 23,
@@ -964,12 +1756,65 @@
       "zh": "為了讓你愛我，為了讓你愛我，為了讓你愛我。",
       "movie": "__cursor/assets/sky-rojo-surf/movie/23.mp3",
       "tts": "__cursor/assets/sky-rojo-surf/tts/23.mp3",
-      "grammar": "",
-      "vocab": [],
-      "highlights": [],
-      "cardId": null,
-      "card": null,
-      "skip": true
+      "grammar": "Pa' 是 para 的口語縮讀。pa' que＝para que＝「為了讓…」。後面的 me quieras 是虛擬式：me＝「我」（受詞），quieras 是 querer（愛）的虛擬式 tú 形式。整句重複三次，是副歌。",
+      "vocab": [
+        {
+          "w": "pa'",
+          "type": "口語",
+          "zh": "para 的縮讀",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-022.mp3"
+        },
+        {
+          "w": "para que",
+          "type": "句型",
+          "zh": "為了讓…",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-079.mp3"
+        },
+        {
+          "w": "me",
+          "type": "pron.",
+          "zh": "我（受詞）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-096.mp3"
+        },
+        {
+          "w": "quieras",
+          "type": "v.",
+          "zh": "你愛（querer 的虛擬式 tú 形式）",
+          "audio": "__cursor/assets/sky-rojo-surf/tts/w-080.mp3"
+        }
+      ],
+      "highlights": [
+        "Pa' que me quieras"
+      ],
+      "cardId": 21,
+      "card": {
+        "id": 21,
+        "cues": [
+          23
+        ],
+        "highlights": [
+          "Pa' que me quieras"
+        ],
+        "items": [
+          {
+            "phrase": "pa' = para",
+            "type": "口語縮讀",
+            "zh": "為了"
+          },
+          {
+            "phrase": "me quieras",
+            "type": "虛擬式",
+            "zh": "你愛我"
+          }
+        ],
+        "example": {
+          "en": "Lo hago para que estés contenta.",
+          "zh": "我這麼做是為了讓你開心。"
+        },
+        "exampleTts": "__cursor/assets/sky-rojo-surf/tts/ex-21.mp3"
+      },
+      "explainAudio": "__cursor/assets/sky-rojo-surf/explain/card-21.mp3",
+      "explainDuration": 14
     }
   ]
 }

@@ -1,0 +1,1198 @@
+{
+  "id": "ted2-trix",
+  "title": "連恩尼遜買兒童麥片",
+  "titleEn": "Trix Are for Kids (Ted 2)",
+  "film": "熊麻吉 2 Ted 2",
+  "year": 2015,
+  "duration": "2:37",
+  "youtube": "https://www.youtube.com/watch?v=z6ViDZpVoYc",
+  "youtubeId": "z6ViDZpVoYc",
+  "youtubeShort": "https://youtu.be/z6ViDZpVoYc",
+  "sourceTitle": "Ted 2 (1/10) Movie CLIP - Trix Are for Kids (2015) HD",
+  "channel": "Movieclips",
+  "sentenceCount": 39,
+  "sentences": [
+    {
+      "id": 1,
+      "start": 1.76,
+      "end": 2.65,
+      "clipStart": 1.61,
+      "clipEnd": 2.85,
+      "en": "There we go.",
+      "zh": "好了，搞定。",
+      "movie": "__cursor/assets/ted2-trix/movie/01.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/01.mp3",
+      "grammar": "1. 「There we go.」在完成一個小動作、把東西遞給對方或結帳完畢時超常用，語氣輕鬆自然。\n2. 和「Here you go.」很像，但「There we go.」更偏向「好了、搞定了」。",
+      "vocab": [
+        {
+          "w": "there we go",
+          "type": "phr.",
+          "zh": "好了、搞定了（常用於完成動作或遞東西時）",
+          "audio": "__cursor/assets/ted2-trix/tts/w-001.mp3"
+        }
+      ],
+      "highlights": [
+        "There we go"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 2,
+      "start": 3.08,
+      "end": 3.85,
+      "clipStart": 2.93,
+      "clipEnd": 3.87,
+      "en": "Thanks a lot.",
+      "zh": "多謝啦。",
+      "movie": "__cursor/assets/ted2-trix/movie/02.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/02.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 3,
+      "start": 3.88,
+      "end": 4.55,
+      "clipStart": 3.87,
+      "clipEnd": 4.75,
+      "en": "Come again.",
+      "zh": "歡迎再度光臨。",
+      "movie": "__cursor/assets/ted2-trix/movie/03.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/03.mp3",
+      "grammar": "1. 「Come again.」在商店、餐廳結帳後由店員說出，固定表示「歡迎再度光臨」。\n2. 若用在沒聽清楚對方說什麼時（語調上揚 Come again?），則是「麻煩再說一次？」。",
+      "vocab": [
+        {
+          "w": "come again",
+          "type": "phr.",
+          "zh": "歡迎再度光臨；再說一次",
+          "audio": "__cursor/assets/ted2-trix/tts/w-002.mp3"
+        }
+      ],
+      "highlights": [
+        "Come again"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 4,
+      "start": 11.1,
+      "end": 11.8,
+      "clipStart": 10.95,
+      "clipEnd": 12.0,
+      "en": "Hey.",
+      "zh": "嗨。",
+      "movie": "__cursor/assets/ted2-trix/movie/04.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/04.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 5,
+      "start": 12.5,
+      "end": 13.3,
+      "clipStart": 12.35,
+      "clipEnd": 13.5,
+      "en": "Hello.",
+      "zh": "你好。",
+      "movie": "__cursor/assets/ted2-trix/movie/05.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/05.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 6,
+      "start": 14.15,
+      "end": 17.75,
+      "clipStart": 14.0,
+      "clipEnd": 17.95,
+      "en": "I'd, uh, like to ask a few questions about this breakfast cereal.",
+      "zh": "我、呃，想請問幾個關於這款早餐麥片的問題。",
+      "movie": "__cursor/assets/ted2-trix/movie/06.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/06.mp3",
+      "grammar": "1. 「I'd like to + V」是「I would like to + V」的縮寫，比「I want to」更禮貌、正式。\n2. 「a few questions about ...」表示「關於……的幾個問題」，a few 後面接可數名詞複數。",
+      "vocab": [
+        {
+          "w": "breakfast cereal",
+          "type": "n.",
+          "zh": "早餐麥片",
+          "audio": "__cursor/assets/ted2-trix/tts/w-003.mp3"
+        },
+        {
+          "w": "a few",
+          "type": "det.",
+          "zh": "幾個、一些（接可數名詞複數）",
+          "audio": "__cursor/assets/ted2-trix/tts/w-004.mp3"
+        }
+      ],
+      "highlights": [
+        "I'd, uh, like to ask",
+        "breakfast cereal"
+      ],
+      "cardId": 1,
+      "card": {
+        "id": 1,
+        "cues": [
+          6
+        ],
+        "highlights": [
+          "I'd, uh, like to ask"
+        ],
+        "items": [
+          {
+            "phrase": "I'd like to ask a few questions about ...",
+            "type": "禮貌提問",
+            "zh": "我想請問幾個關於……的問題"
+          }
+        ],
+        "example": {
+          "en": "I'd like to ask a few questions about this plan.",
+          "zh": "我想請問幾個關於這個方案的問題。"
+        },
+        "exampleTts": "__cursor/assets/ted2-trix/tts/ex-01.mp3"
+      },
+      "explainAudio": "__cursor/assets/ted2-trix/explain/card-01.mp3",
+      "explainDuration": 14
+    },
+    {
+      "id": 7,
+      "start": 18.45,
+      "end": 20.55,
+      "clipStart": 18.3,
+      "clipEnd": 20.75,
+      "en": "Uh, yeah. Yeah. Box of Trix.",
+      "zh": "呃，好啊，一盒 Trix 麥片。",
+      "movie": "__cursor/assets/ted2-trix/movie/07.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/07.mp3",
+      "grammar": "1. 口語裡常省略開頭的冠詞與主詞，完整句是「It's a box of Trix.」。\n2. 「a box of + 物品」用來計算盒裝商品，像麥片、面紙、餅乾都用 box。",
+      "vocab": [
+        {
+          "w": "box of",
+          "type": "phr.",
+          "zh": "一盒……",
+          "audio": "__cursor/assets/ted2-trix/tts/w-005.mp3"
+        }
+      ],
+      "highlights": [
+        "Box of Trix"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 8,
+      "start": 21.2,
+      "end": 21.85,
+      "clipStart": 21.05,
+      "clipEnd": 21.88,
+      "en": "That's right.",
+      "zh": "沒錯。",
+      "movie": "__cursor/assets/ted2-trix/movie/08.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/08.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 9,
+      "start": 21.9,
+      "end": 26.2,
+      "clipStart": 21.88,
+      "clipEnd": 26.27,
+      "en": "I've been led to understand that Trix are exclusively for children.",
+      "zh": "據我所知，Trix 是專門給兒童吃的。",
+      "movie": "__cursor/assets/ted2-trix/movie/09.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/09.mp3",
+      "grammar": "1. 「be led to understand (that) ...」是很正式的說法，意思是「據我了解／有人讓我理解為……」。\n2. 這裡用現在完成被動「I've been led to understand」，營造連恩尼遜超嚴肅的語氣反差。\n3. 「exclusively for ...」表示「專屬於、僅供……使用」。",
+      "vocab": [],
+      "highlights": [
+        "I've been led to understand",
+        "exclusively for children"
+      ],
+      "cardId": 2,
+      "card": {
+        "id": 2,
+        "cues": [
+          9
+        ],
+        "highlights": [
+          "I've been led to understand",
+          "exclusively for children"
+        ],
+        "items": [
+          {
+            "phrase": "be led to understand (that)",
+            "type": "正式表達",
+            "zh": "據我了解、有人告訴我"
+          },
+          {
+            "phrase": "exclusively for ...",
+            "type": "副詞片語",
+            "zh": "專門給……的、僅限於"
+          }
+        ],
+        "example": {
+          "en": "I've been led to understand that this lounge is exclusively for members.",
+          "zh": "據我了解，這個貴賓室是專門給會員使用的。"
+        },
+        "exampleTts": "__cursor/assets/ted2-trix/tts/ex-02.mp3"
+      },
+      "explainAudio": "__cursor/assets/ted2-trix/explain/card-02.mp3",
+      "explainDuration": 18
+    },
+    {
+      "id": 10,
+      "start": 26.35,
+      "end": 27.35,
+      "clipStart": 26.27,
+      "clipEnd": 27.55,
+      "en": "Is that correct?",
+      "zh": "這樣說沒錯吧？",
+      "movie": "__cursor/assets/ted2-trix/movie/10.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/10.mp3",
+      "grammar": "1. 「Is that correct?」比「Is that right?」更正式，常用在核對資訊或商務場合。",
+      "vocab": [
+        {
+          "w": "correct",
+          "type": "adj.",
+          "zh": "正確的、無誤的",
+          "audio": "__cursor/assets/ted2-trix/tts/w-008.mp3"
+        }
+      ],
+      "highlights": [
+        "Is that correct"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 11,
+      "start": 28.05,
+      "end": 31.75,
+      "clipStart": 27.9,
+      "clipEnd": 31.95,
+      "en": "Well, I mean, they say, uh, Trix are for kids in the commercials.",
+      "zh": "這個嘛，我是說，廣告裡確實都說 Trix 是給小孩吃的。",
+      "movie": "__cursor/assets/ted2-trix/movie/11.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/11.mp3",
+      "grammar": "1. 「Well, I mean, ...」是英文口語最常見的緩衝開場，用來補充說明或緩和語氣。\n2. 「they say ...」這裡的 they 指泛指的人們或廣告商，中文翻成「大家都說／廣告裡說」。",
+      "vocab": [
+        {
+          "w": "commercial",
+          "type": "n.",
+          "zh": "（電視或廣播）廣告",
+          "audio": "__cursor/assets/ted2-trix/tts/w-009.mp3"
+        }
+      ],
+      "highlights": [
+        "I mean",
+        "in the commercials"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 12,
+      "start": 32.15,
+      "end": 32.9,
+      "clipStart": 32.0,
+      "clipEnd": 33.1,
+      "en": "Uh-huh.",
+      "zh": "嗯哼。",
+      "movie": "__cursor/assets/ted2-trix/movie/12.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/12.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 13,
+      "start": 33.45,
+      "end": 35.6,
+      "clipStart": 33.3,
+      "clipEnd": 35.8,
+      "en": "And is that enforced by law?",
+      "zh": "那這是受法律強制執行的規定嗎？",
+      "movie": "__cursor/assets/ted2-trix/movie/13.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/13.mp3",
+      "grammar": "1. 「be enforced by law」是被動語態，表示「受法律強制執行」。\n2. enforce 是動詞「執行、強制實施」，常和 law（法律）、rule（規定）、policy（政策）搭配。",
+      "vocab": [],
+      "highlights": [
+        "enforced by law"
+      ],
+      "cardId": 3,
+      "card": {
+        "id": 3,
+        "cues": [
+          13
+        ],
+        "highlights": [
+          "enforced by law"
+        ],
+        "items": [
+          {
+            "phrase": "enforced by law",
+            "type": "被動片語",
+            "zh": "受法律強制執行"
+          }
+        ],
+        "example": {
+          "en": "Wearing a seat belt is strictly enforced by law.",
+          "zh": "繫安全帶是受法律嚴格強制執行的。"
+        },
+        "exampleTts": "__cursor/assets/ted2-trix/tts/ex-03.mp3"
+      },
+      "explainAudio": "__cursor/assets/ted2-trix/explain/card-03.mp3",
+      "explainDuration": 14
+    },
+    {
+      "id": 14,
+      "start": 36.2,
+      "end": 38.25,
+      "clipStart": 36.05,
+      "clipEnd": 38.45,
+      "en": "Uh, not to my knowledge. No.",
+      "zh": "呃，據我所知不是。沒有。",
+      "movie": "__cursor/assets/ted2-trix/movie/14.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/14.mp3",
+      "grammar": "1. 「Not to my knowledge.」是超實用的正式回答，意思是「據我所知不是／沒有」。\n2. 完整句概念是「It is not enforced by law, to my knowledge.」，口語直接講後半段就好。",
+      "vocab": [],
+      "highlights": [
+        "not to my knowledge"
+      ],
+      "cardId": 4,
+      "card": {
+        "id": 4,
+        "cues": [
+          14
+        ],
+        "highlights": [
+          "not to my knowledge"
+        ],
+        "items": [
+          {
+            "phrase": "not to my knowledge",
+            "type": "常用回應",
+            "zh": "據我所知沒有／不是"
+          }
+        ],
+        "example": {
+          "en": "Has the meeting been canceled? Not to my knowledge.",
+          "zh": "會議取消了嗎？據我所知沒有喔。"
+        },
+        "exampleTts": "__cursor/assets/ted2-trix/tts/ex-04.mp3"
+      },
+      "explainAudio": "__cursor/assets/ted2-trix/explain/card-04.mp3",
+      "explainDuration": 14
+    },
+    {
+      "id": 15,
+      "start": 38.8,
+      "end": 42.65,
+      "clipStart": 38.65,
+      "clipEnd": 42.83,
+      "en": "So if I purchase these Trix, there'll be no trouble?",
+      "zh": "所以如果我買下這些 Trix，不會有什麼麻煩吧？",
+      "movie": "__cursor/assets/ted2-trix/movie/15.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/15.mp3",
+      "grammar": "1. 「if + 現在式, there'll be ...」是條件句，談論未來可能發生的結果。\n2. 「purchase」是 buy 的正式說法，連恩尼遜連買盒麥片都用 purchase，製造喜劇反差。\n3. 「there'll be no trouble」＝「there will be no trouble」，表示「不會有麻煩」。",
+      "vocab": [
+        {
+          "w": "purchase",
+          "type": "v.",
+          "zh": "購買（比 buy 正式）",
+          "audio": "__cursor/assets/ted2-trix/tts/w-013.mp3"
+        },
+        {
+          "w": "trouble",
+          "type": "n.",
+          "zh": "麻煩、問題",
+          "audio": "__cursor/assets/ted2-trix/tts/w-014.mp3"
+        }
+      ],
+      "highlights": [
+        "purchase",
+        "there'll be no trouble"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 16,
+      "start": 43,
+      "end": 45.3,
+      "clipStart": 42.85,
+      "clipEnd": 45.5,
+      "en": "No, no. You should be fine.",
+      "zh": "不會不會，你應該沒事的。",
+      "movie": "__cursor/assets/ted2-trix/movie/16.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/16.mp3",
+      "grammar": "1. 「You should be fine.」裡的 should 表示推測「應該」，用來安撫對方「你應該沒問題的」。",
+      "vocab": [
+        {
+          "w": "should be fine",
+          "type": "phr.",
+          "zh": "應該沒問題、應該沒事",
+          "audio": "__cursor/assets/ted2-trix/tts/w-015.mp3"
+        }
+      ],
+      "highlights": [
+        "should be fine"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 17,
+      "start": 45.8,
+      "end": 48.55,
+      "clipStart": 45.65,
+      "clipEnd": 48.7,
+      "en": "You do understand that I myself am not a child.",
+      "zh": "你確實明白，我本人並不是小孩吧。",
+      "movie": "__cursor/assets/ted2-trix/movie/17.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/17.mp3",
+      "grammar": "1. 肯定句裡在動詞前面加「do」（You do understand）用來加強語氣，意思是「你確實明白吧」。\n2. 「I myself」把反身代名詞放在主詞後面當同位語，強調「我本人」。",
+      "vocab": [],
+      "highlights": [
+        "do understand",
+        "I myself"
+      ],
+      "cardId": 5,
+      "card": {
+        "id": 5,
+        "cues": [
+          17
+        ],
+        "highlights": [
+          "do understand",
+          "I myself"
+        ],
+        "items": [
+          {
+            "phrase": "You do understand that ...",
+            "type": "加強語氣",
+            "zh": "你確實明白……吧"
+          },
+          {
+            "phrase": "I myself",
+            "type": "強調主詞",
+            "zh": "我本人"
+          }
+        ],
+        "example": {
+          "en": "You do understand that I myself can't approve this, right?",
+          "zh": "你確實明白我本人沒辦法批准這件事吧？"
+        },
+        "exampleTts": "__cursor/assets/ted2-trix/tts/ex-05.mp3"
+      },
+      "explainAudio": "__cursor/assets/ted2-trix/explain/card-05.mp3",
+      "explainDuration": 16
+    },
+    {
+      "id": 18,
+      "start": 48.85,
+      "end": 51.2,
+      "clipStart": 48.7,
+      "clipEnd": 51.4,
+      "en": "I was able to sniff that out, yeah.",
+      "zh": "這點我倒是聞得出來，對。",
+      "movie": "__cursor/assets/ted2-trix/movie/18.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/18.mp3",
+      "grammar": "1. 「be able to + V」表示「能夠做到某事」，這裡用過去式 was able to 表示「我當時就看出來了」。\n2. 「sniff something out」本意是像狗一樣「嗅出」，引申為「察覺、看穿」，泰迪在開冷面玩笑。",
+      "vocab": [],
+      "highlights": [
+        "sniff that out"
+      ],
+      "cardId": 6,
+      "card": {
+        "id": 6,
+        "cues": [
+          18
+        ],
+        "highlights": [
+          "sniff that out"
+        ],
+        "items": [
+          {
+            "phrase": "sniff something out",
+            "type": "片語動詞",
+            "zh": "嗅出、察覺、一眼看穿"
+          }
+        ],
+        "example": {
+          "en": "She was able to sniff out the problem right away.",
+          "zh": "她立刻就察覺出問題所在了。"
+        },
+        "exampleTts": "__cursor/assets/ted2-trix/tts/ex-06.mp3"
+      },
+      "explainAudio": "__cursor/assets/ted2-trix/explain/card-06.mp3",
+      "explainDuration": 13
+    },
+    {
+      "id": 19,
+      "start": 53.05,
+      "end": 55.2,
+      "clipStart": 52.9,
+      "clipEnd": 55.4,
+      "en": "Okay. I'm going to bring these back to my apartment.",
+      "zh": "好，我打算把這盒帶回我的公寓。",
+      "movie": "__cursor/assets/ted2-trix/movie/19.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/19.mp3",
+      "grammar": "1. 「be going to + V」表示已經決定好的計畫或打算。\n2. 「bring ... back to ...」意思是「把……帶回某處」。",
+      "vocab": [
+        {
+          "w": "apartment",
+          "type": "n.",
+          "zh": "公寓",
+          "audio": "__cursor/assets/ted2-trix/tts/w-018.mp3"
+        }
+      ],
+      "highlights": [
+        "bring these back to"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 20,
+      "start": 55.7,
+      "end": 57.85,
+      "clipStart": 55.55,
+      "clipEnd": 57.98,
+      "en": "Uh, yeah. Yeah. You'll be okay.",
+      "zh": "呃，好啊，你會沒事的。",
+      "movie": "__cursor/assets/ted2-trix/movie/20.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/20.mp3",
+      "grammar": "1. 「You'll be okay.」是「You will be okay.」的縮寫，用來安撫對方「你會沒事的」。",
+      "vocab": [
+        {
+          "w": "be okay",
+          "type": "phr.",
+          "zh": "沒事、沒問題",
+          "audio": "__cursor/assets/ted2-trix/tts/w-019.mp3"
+        }
+      ],
+      "highlights": [
+        "You'll be okay"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 21,
+      "start": 58.1,
+      "end": 60.9,
+      "clipStart": 57.98,
+      "clipEnd": 61.08,
+      "en": "And, uh, I won't be followed?",
+      "zh": "而且，呃，我不會被人跟蹤吧？",
+      "movie": "__cursor/assets/ted2-trix/movie/21.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/21.mp3",
+      "grammar": "1. 「won't be followed」是未來被動語態（will not be + 過去分詞），意思是「不會被跟蹤」。\n2. 雖然是肯定句語序，但尾音上揚就變成確認問句：「我不會被人跟蹤吧？」。",
+      "vocab": [
+        {
+          "w": "follow",
+          "type": "v.",
+          "zh": "跟蹤、跟隨",
+          "audio": "__cursor/assets/ted2-trix/tts/w-020.mp3"
+        }
+      ],
+      "highlights": [
+        "won't be followed"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 22,
+      "start": 61.25,
+      "end": 64.25,
+      "clipStart": 61.1,
+      "clipEnd": 64.45,
+      "en": "Uh, no. That's not in our budget here.",
+      "zh": "呃，不會，我們這邊沒這個預算。",
+      "movie": "__cursor/assets/ted2-trix/movie/22.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/22.mp3",
+      "grammar": "1. 「not in our budget」字面意思是「不在我們的預算裡」，在職場超常用來委婉回絕某項開銷。\n2. 泰迪用公司預算開玩笑回絕「派人跟蹤客人」，是典型的美式冷面幽默（deadpan humor）。",
+      "vocab": [],
+      "highlights": [
+        "not in our budget"
+      ],
+      "cardId": 7,
+      "card": {
+        "id": 7,
+        "cues": [
+          22
+        ],
+        "highlights": [
+          "not in our budget"
+        ],
+        "items": [
+          {
+            "phrase": "not in our budget",
+            "type": "職場口語",
+            "zh": "不在我們的預算內"
+          }
+        ],
+        "example": {
+          "en": "Hiring another designer is just not in our budget this year.",
+          "zh": "今年再多請一位設計師實在不在我們的預算內。"
+        },
+        "exampleTts": "__cursor/assets/ted2-trix/tts/ex-07.mp3"
+      },
+      "explainAudio": "__cursor/assets/ted2-trix/explain/card-07.mp3",
+      "explainDuration": 15
+    },
+    {
+      "id": 23,
+      "start": 69.1,
+      "end": 71.4,
+      "clipStart": 68.95,
+      "clipEnd": 71.6,
+      "en": "I won't forget what you've done for me here today.",
+      "zh": "我不會忘記你今天在這裡為我做的一切。",
+      "movie": "__cursor/assets/ted2-trix/movie/23.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/23.mp3",
+      "grammar": "1. 「what you've done for me」是名詞子句，當作 forget 的受詞，意思是「你為我做的一切」。\n2. 這裡用現在完成式 you've done，強調直到此刻為止對方所幫的忙。",
+      "vocab": [
+        {
+          "w": "what you've done",
+          "type": "phr.",
+          "zh": "你所做的一切",
+          "audio": "__cursor/assets/ted2-trix/tts/w-022.mp3"
+        }
+      ],
+      "highlights": [
+        "what you've done for me"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 24,
+      "start": 71.85,
+      "end": 73.75,
+      "clipStart": 71.7,
+      "clipEnd": 73.95,
+      "en": "I would prefer that you do.",
+      "zh": "我倒是寧願你忘掉。",
+      "movie": "__cursor/assets/ted2-trix/movie/24.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/24.mp3",
+      "grammar": "1. 「prefer that + 主詞 + 原形動詞」是較正式的用法，表示「寧願某人做某事」。\n2. 這裡的「do」是代動詞，代替前一句的「forget」（我寧願你忘掉），避免重複。",
+      "vocab": [],
+      "highlights": [
+        "prefer that you do"
+      ],
+      "cardId": 8,
+      "card": {
+        "id": 8,
+        "cues": [
+          24
+        ],
+        "highlights": [
+          "prefer that you do"
+        ],
+        "items": [
+          {
+            "phrase": "prefer that + S + V",
+            "type": "委婉表達",
+            "zh": "寧願某人做某事"
+          }
+        ],
+        "example": {
+          "en": "I would prefer that you keep this between us.",
+          "zh": "我寧願你把這件事留在我們之間就好。"
+        },
+        "exampleTts": "__cursor/assets/ted2-trix/tts/ex-08.mp3"
+      },
+      "explainAudio": "__cursor/assets/ted2-trix/explain/card-08.mp3",
+      "explainDuration": 14
+    },
+    {
+      "id": 25,
+      "start": 79.6,
+      "end": 80.9,
+      "clipStart": 79.45,
+      "clipEnd": 81.1,
+      "en": "Jesus Christ.",
+      "zh": "老天爺啊。",
+      "movie": "__cursor/assets/ted2-trix/movie/25.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/25.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 26,
+      "start": 91.6,
+      "end": 93.3,
+      "clipStart": 91.45,
+      "clipEnd": 93.42,
+      "en": "You two still not talking?",
+      "zh": "你們兩個還在冷戰不講話嗎？",
+      "movie": "__cursor/assets/ted2-trix/movie/26.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/26.mp3",
+      "grammar": "1. 口語問句常省略開頭的 be 動詞「Are」，完整句是「Are you two still not talking?」。\n2. 「not talking」指夫妻或朋友吵架後「冷戰、不跟對方講話」。",
+      "vocab": [
+        {
+          "w": "you two",
+          "type": "phr.",
+          "zh": "你們兩個",
+          "audio": "__cursor/assets/ted2-trix/tts/w-024.mp3"
+        },
+        {
+          "w": "not talking",
+          "type": "phr.",
+          "zh": "冷戰中、不說話",
+          "audio": "__cursor/assets/ted2-trix/tts/w-025.mp3"
+        }
+      ],
+      "highlights": [
+        "still not talking"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 27,
+      "start": 93.55,
+      "end": 94.2,
+      "clipStart": 93.42,
+      "clipEnd": 94.28,
+      "en": "No.",
+      "zh": "沒在講。",
+      "movie": "__cursor/assets/ted2-trix/movie/27.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/27.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 28,
+      "start": 94.35,
+      "end": 96.6,
+      "clipStart": 94.28,
+      "clipEnd": 96.67,
+      "en": "Honest to God, Joy, I don't know how to fix this.",
+      "zh": "老天作證，喬伊，我真的不知道怎麼修補這段關係。",
+      "movie": "__cursor/assets/ted2-trix/movie/28.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/28.mp3",
+      "grammar": "1. 「Honest to God」是口語強調語，意思是「老天作證／說真的／我發誓」，放在句首加強真誠度。\n2. 「how to + 原形動詞」表示「如何做某事」，這裡 how to fix this 就是「怎麼修補這件事」。",
+      "vocab": [
+        {
+          "w": "fix",
+          "type": "v.",
+          "zh": "修補、解決（關係或問題）",
+          "audio": "__cursor/assets/ted2-trix/tts/w-027.mp3"
+        }
+      ],
+      "highlights": [
+        "Honest to God",
+        "how to fix this"
+      ],
+      "cardId": 9,
+      "card": {
+        "id": 9,
+        "cues": [
+          28,
+          29
+        ],
+        "highlights": [
+          "Honest to God",
+          "make it work"
+        ],
+        "items": [
+          {
+            "phrase": "honest to God",
+            "type": "口語強調",
+            "zh": "老天作證、說真的"
+          },
+          {
+            "phrase": "make it work",
+            "type": "常用片語",
+            "zh": "讓感情／事情順利維繫"
+          }
+        ],
+        "example": {
+          "en": "Honest to God, we tried everything to make it work.",
+          "zh": "說真的，我們已經想盡一切辦法想把這段關係維繫下去了。"
+        },
+        "exampleTts": "__cursor/assets/ted2-trix/tts/ex-09.mp3"
+      },
+      "explainAudio": "__cursor/assets/ted2-trix/explain/card-09.mp3",
+      "explainDuration": 17
+    },
+    {
+      "id": 29,
+      "start": 96.75,
+      "end": 99.85,
+      "clipStart": 96.67,
+      "clipEnd": 99.9,
+      "en": "I mean, how the hell do you take a broken marriage and make it work again?",
+      "zh": "我是說，到底要怎麼把一段破碎的婚姻救回來？",
+      "movie": "__cursor/assets/ted2-trix/movie/29.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/29.mp3",
+      "grammar": "1. 「how the hell ...」把 the hell 放在疑問詞後面，用來表達焦躁、無奈或強烈困惑。\n2. 「make it work」是感情與合作裡超常見的片語，意思是「讓這段關係／這件事順利維持下去」。",
+      "vocab": [
+        {
+          "w": "how the hell",
+          "type": "phr.",
+          "zh": "到底怎麼……（表達強烈困惑或無奈）",
+          "audio": "__cursor/assets/ted2-trix/tts/w-028.mp3"
+        }
+      ],
+      "highlights": [
+        "how the hell",
+        "make it work"
+      ],
+      "cardId": 9,
+      "card": {
+        "id": 9,
+        "cues": [
+          28,
+          29
+        ],
+        "highlights": [
+          "Honest to God",
+          "make it work"
+        ],
+        "items": [
+          {
+            "phrase": "honest to God",
+            "type": "口語強調",
+            "zh": "老天作證、說真的"
+          },
+          {
+            "phrase": "make it work",
+            "type": "常用片語",
+            "zh": "讓感情／事情順利維繫"
+          }
+        ],
+        "example": {
+          "en": "Honest to God, we tried everything to make it work.",
+          "zh": "說真的，我們已經想盡一切辦法想把這段關係維繫下去了。"
+        },
+        "exampleTts": "__cursor/assets/ted2-trix/tts/ex-09.mp3"
+      },
+      "explainAudio": "__cursor/assets/ted2-trix/explain/card-09.mp3",
+      "explainDuration": 17
+    },
+    {
+      "id": 30,
+      "start": 99.95,
+      "end": 103.1,
+      "clipStart": 99.9,
+      "clipEnd": 103.25,
+      "en": "Well, I'll tell you one way: you have yourselves a baby.",
+      "zh": "這個嘛，我告訴你一個辦法：你們去生個小孩吧。",
+      "movie": "__cursor/assets/ted2-trix/movie/30.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/30.mp3",
+      "grammar": "1. 「have yourselves a baby」在動詞 have 後面加上反身代名詞 yourselves，是美式口語的親切強調語氣，意思是「你們去生個小孩吧」。",
+      "vocab": [
+        {
+          "w": "one way",
+          "type": "phr.",
+          "zh": "一個辦法",
+          "audio": "__cursor/assets/ted2-trix/tts/w-030.mp3"
+        }
+      ],
+      "highlights": [
+        "have yourselves a baby"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 31,
+      "start": 103.4,
+      "end": 104.25,
+      "clipStart": 103.25,
+      "clipEnd": 104.38,
+      "en": "A baby?",
+      "zh": "生小孩？",
+      "movie": "__cursor/assets/ted2-trix/movie/31.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/31.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 32,
+      "start": 104.5,
+      "end": 106.05,
+      "clipStart": 104.38,
+      "clipEnd": 106.17,
+      "en": "Uh-huh. Look at that.",
+      "zh": "對啊，你看那邊。",
+      "movie": "__cursor/assets/ted2-trix/movie/32.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/32.mp3",
+      "grammar": "1. 「Look at that.」用來叫對方看眼前的某個畫面或例子，中文翻成「你看那邊／你瞧」。",
+      "vocab": [
+        {
+          "w": "look at",
+          "type": "phr. v.",
+          "zh": "看、瞧",
+          "audio": "__cursor/assets/ted2-trix/tts/w-031.mp3"
+        }
+      ],
+      "highlights": [
+        "Look at that"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 33,
+      "start": 106.3,
+      "end": 108.15,
+      "clipStart": 106.17,
+      "clipEnd": 108.35,
+      "en": "You see them two white niggas over there?",
+      "zh": "你看到那邊那兩個白人老兄了嗎？",
+      "movie": "__cursor/assets/ted2-trix/movie/33.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/33.mp3",
+      "grammar": "1. 「them two」是非裔美式口語（AAVE）與通俗口語用法，相當於標準英文的「those two」（那兩個）。\n2. 「over there」表示「在那邊」。",
+      "vocab": [
+        {
+          "w": "over there",
+          "type": "phr.",
+          "zh": "在那邊",
+          "audio": "__cursor/assets/ted2-trix/tts/w-032.mp3"
+        }
+      ],
+      "highlights": [
+        "them two",
+        "over there"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 34,
+      "start": 109.05,
+      "end": 109.95,
+      "clipStart": 108.9,
+      "clipEnd": 110.08,
+      "en": "Yeah. What?",
+      "zh": "看到了，怎樣？",
+      "movie": "__cursor/assets/ted2-trix/movie/34.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/34.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 35,
+      "start": 110.2,
+      "end": 114.3,
+      "clipStart": 110.08,
+      "clipEnd": 114.5,
+      "en": "Look at them. They so happy because they got that little baby keeping them together.",
+      "zh": "你看他們，他們那麼開心就是因為有那個小寶寶把他們維繫在一起。",
+      "movie": "__cursor/assets/ted2-trix/movie/35.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/35.mp3",
+      "grammar": "1. 「They so happy」省略了 be 動詞 are，是道地的非裔美式口語（AAVE）風格。\n2. 「keep someone together」表示「把某幾個人維繫在一起」，這裡用分詞片語 keeping them together 修飾 that little baby。",
+      "vocab": [
+        {
+          "w": "keep ... together",
+          "type": "phr.",
+          "zh": "把……維繫在一起",
+          "audio": "__cursor/assets/ted2-trix/tts/w-033.mp3"
+        }
+      ],
+      "highlights": [
+        "keeping them together"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 36,
+      "start": 114.7,
+      "end": 120.3,
+      "clipStart": 114.55,
+      "clipEnd": 120.35,
+      "en": "If they didn't have that baby, they'd just be two sad-ass white niggas waiting for Downton Abbey to come on.",
+      "zh": "要是他們沒有那個寶寶，就只會是兩個無聊透頂的白人，乾等著《唐頓莊園》開播而已。",
+      "movie": "__cursor/assets/ted2-trix/movie/36.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/36.mp3",
+      "grammar": "1. 「If + 過去式, 主詞 + would + 原形動詞」是第二條件句，用來假設「與現在事實相反」的情況：要是他們沒有那個寶寶，現在就只會……。\n2. 「-ass」加在形容詞後面（sad-ass）是美式粗俗口語，用來大幅加強語氣，相當於「超……、……透頂」。\n3. 節目、電視劇「開播／上演」英文固定用片語動詞「come on」。",
+      "vocab": [
+        {
+          "w": "sad-ass",
+          "type": "adj.",
+          "zh": "（俚語）悲哀透頂的、無聊透頂的",
+          "audio": "__cursor/assets/ted2-trix/tts/w-034.mp3"
+        }
+      ],
+      "highlights": [
+        "If they didn't have",
+        "they'd just be",
+        "come on"
+      ],
+      "cardId": 10,
+      "card": {
+        "id": 10,
+        "cues": [
+          36
+        ],
+        "highlights": [
+          "If they didn't have",
+          "they'd just be",
+          "come on"
+        ],
+        "items": [
+          {
+            "phrase": "If + 過去式, S + would + V",
+            "type": "假設語氣",
+            "zh": "要是現在沒有……就會……"
+          },
+          {
+            "phrase": "come on",
+            "type": "片語動詞",
+            "zh": "（電視節目）開播、播出"
+          }
+        ],
+        "example": {
+          "en": "If I didn't have to work tonight, I'd stay home and wait for the game to come on.",
+          "zh": "要是我今晚不用上班，我就會待在家裡等球賽開播。"
+        },
+        "exampleTts": "__cursor/assets/ted2-trix/tts/ex-10.mp3"
+      },
+      "explainAudio": "__cursor/assets/ted2-trix/explain/card-10.mp3",
+      "explainDuration": 19
+    },
+    {
+      "id": 37,
+      "start": 120.4,
+      "end": 123.15,
+      "clipStart": 120.35,
+      "clipEnd": 123.2,
+      "en": "Why, you said it twice. Is that an actual phrase, or is it...?",
+      "zh": "等等，你講了兩次耶。那真的是個常用說法，還是……？",
+      "movie": "__cursor/assets/ted2-trix/movie/37.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/37.mp3",
+      "grammar": "1. 「actual」用來強調「真實存在的、貨真價實的」，an actual phrase 就是「真的有這個慣用語嗎」。\n2. 句尾「or is it...?」話沒說完就被打斷，語氣充滿一頭霧水的吐槽感。",
+      "vocab": [
+        {
+          "w": "twice",
+          "type": "adv.",
+          "zh": "兩次",
+          "audio": "__cursor/assets/ted2-trix/tts/w-036.mp3"
+        },
+        {
+          "w": "actual",
+          "type": "adj.",
+          "zh": "實際的、真正的",
+          "audio": "__cursor/assets/ted2-trix/tts/w-037.mp3"
+        },
+        {
+          "w": "phrase",
+          "type": "n.",
+          "zh": "片語、說法、慣用語",
+          "audio": "__cursor/assets/ted2-trix/tts/w-038.mp3"
+        }
+      ],
+      "highlights": [
+        "an actual phrase"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 38,
+      "start": 123.25,
+      "end": 126.45,
+      "clipStart": 123.2,
+      "clipEnd": 126.55,
+      "en": "I'm telling you, Ted, y'all better have a baby or your marriage is over.",
+      "zh": "泰迪我跟你說，你們最好趕快生個小孩，不然婚姻就玩完了。",
+      "movie": "__cursor/assets/ted2-trix/movie/38.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/38.mp3",
+      "grammar": "1. 「y'all」是「you all」的縮寫，美南與日常口語超常用，意思是「你們」。\n2. 「(had) better + 原形動詞 ... or ...」意思是「最好……，否則……」，口語常把 had 省略直接說 y'all better。\n3. 「be over」表示一段關係或事情「結束了、玩完了」。",
+      "vocab": [
+        {
+          "w": "y'all",
+          "type": "pron.",
+          "zh": "（口語）你們（you all 的縮寫）",
+          "audio": "__cursor/assets/ted2-trix/tts/w-039.mp3"
+        },
+        {
+          "w": "had better",
+          "type": "phr.",
+          "zh": "最好……（帶警告或強烈建議語氣）",
+          "audio": "__cursor/assets/ted2-trix/tts/w-040.mp3"
+        },
+        {
+          "w": "be over",
+          "type": "phr.",
+          "zh": "結束了、玩完了",
+          "audio": "__cursor/assets/ted2-trix/tts/w-041.mp3"
+        }
+      ],
+      "highlights": [
+        "y'all better",
+        "is over"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 39,
+      "start": 126.65,
+      "end": 127.45,
+      "clipStart": 126.55,
+      "clipEnd": 127.65,
+      "en": "Trust.",
+      "zh": "信我的就對了。",
+      "movie": "__cursor/assets/ted2-trix/movie/39.mp3",
+      "tts": "__cursor/assets/ted2-trix/tts/39.mp3",
+      "grammar": "1. 「Trust.」是「Trust me.」的極簡口語說法，在美式口語裡很有自信地表示「相信我準沒錯」。",
+      "vocab": [
+        {
+          "w": "trust",
+          "type": "v.",
+          "zh": "相信、信賴（口語單獨使用表示「信我的」）",
+          "audio": "__cursor/assets/ted2-trix/tts/w-042.mp3"
+        }
+      ],
+      "highlights": [
+        "Trust"
+      ],
+      "cardId": null,
+      "card": null
+    }
+  ]
+}

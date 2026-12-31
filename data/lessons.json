@@ -142,6 +142,18 @@
       "sentences": 19,
       "tagline": "醫院名場面：小丑一句「全都是計畫的一部分」引爆混亂",
       "blurb": "《黑暗騎士》醫院經典對戲：小丑向哈維丹特闡述「計畫與混亂」的哲學，金句連發。逐句聽原音、對中文、學道地慣用語與關鍵片語。"
+    },
+    {
+      "id": "wall-street-first-day",
+      "file": "data/wall-street-first-day.json",
+      "title": "華爾街第一天：馬丁尼戰術",
+      "titleEn": "First Day on Wall Street",
+      "film": "華爾街之狼 The Wolf of Wall Street",
+      "year": 2013,
+      "duration": "0:30",
+      "sentences": 12,
+      "tagline": "馬克教菜鳥喬丹午餐怎麼點馬丁尼",
+      "blurb": "喬丹進華爾街第一天，前輩馬克帶他吃午餐，一坐下就給服務生排好每隔五分鐘上兩杯馬丁尼的「作戰計畫」。逐句聽原音、對中文、學酒吧點酒與口語婉拒。"
     }
   ]
 }

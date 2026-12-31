@@ -1,0 +1,546 @@
+{
+  "id": "wall-street-first-day",
+  "title": "華爾街第一天：馬丁尼戰術",
+  "titleEn": "First Day on Wall Street",
+  "film": "華爾街之狼 The Wolf of Wall Street",
+  "year": 2013,
+  "duration": "0:30",
+  "youtube": "https://www.youtube.com/watch?v=oz4TO7YxQRc",
+  "youtubeId": "oz4TO7YxQRc",
+  "youtubeShort": "https://youtu.be/oz4TO7YxQRc",
+  "sourceTitle": "The Wolf of Wall Street Clip - First Day on Wall Street",
+  "channel": "Paramount Pictures",
+  "sentenceCount": 12,
+  "sentences": [
+    {
+      "id": 1,
+      "start": 0.3,
+      "end": 2.96,
+      "clipStart": 0.15,
+      "clipEnd": 3.16,
+      "en": "What can I bring for you on this glorious afternoon?",
+      "zh": "在這美好的下午，我可以為兩位送上什麼呢？",
+      "movie": "__cursor/assets/wall-street-first-day/movie/01.mp3",
+      "tts": "__cursor/assets/wall-street-first-day/tts/01.mp3",
+      "grammar": "1. 「What can I bring for you ...?」是高級餐廳服務生常用的禮貌點餐問句，比 What do you want 更客氣。\n2. 「on this glorious afternoon」裡，特定某個下午要搭介系詞 on，用 glorious 修飾能營造親切又體面的氛圍。",
+      "vocab": [
+        {
+          "w": "glorious",
+          "type": "adj.",
+          "zh": "美好的、絕佳的、令人愉快的",
+          "audio": "__cursor/assets/wall-street-first-day/tts/w-001.mp3"
+        }
+      ],
+      "highlights": [
+        "glorious"
+      ],
+      "cardId": 1,
+      "card": {
+        "id": 1,
+        "cues": [
+          1
+        ],
+        "highlights": [
+          "glorious"
+        ],
+        "items": [
+          {
+            "phrase": "glorious",
+            "type": "形容詞",
+            "zh": "美好的、絕佳的"
+          }
+        ],
+        "example": {
+          "en": "What a glorious afternoon to grab lunch outside.",
+          "zh": "這麼美好的下午，很適合在外面吃午餐。"
+        },
+        "exampleTts": "__cursor/assets/wall-street-first-day/tts/ex-01.mp3"
+      },
+      "explainAudio": "__cursor/assets/wall-street-first-day/explain/card-01.mp3",
+      "explainDuration": 14
+    },
+    {
+      "id": 2,
+      "start": 3.42,
+      "end": 5.04,
+      "clipStart": 3.27,
+      "clipEnd": 5.24,
+      "en": "Well, Hector, here's the game plan.",
+      "zh": "嗯，赫克托，作戰計畫是這樣的。",
+      "movie": "__cursor/assets/wall-street-first-day/movie/02.mp3",
+      "tts": "__cursor/assets/wall-street-first-day/tts/02.mp3",
+      "grammar": "1. 「Here's ...」用來引出接下來要說的重點或安排，口語非常自然。\n2. 「game plan」原指運動場上的戰術，套在點酒上顯得很有趣，表示他早就盤算好整個喝酒節奏。",
+      "vocab": [
+        {
+          "w": "game plan",
+          "type": "n.",
+          "zh": "作戰計畫、完整安排",
+          "audio": "__cursor/assets/wall-street-first-day/tts/w-002.mp3"
+        }
+      ],
+      "highlights": [
+        "game plan"
+      ],
+      "cardId": 2,
+      "card": {
+        "id": 2,
+        "cues": [
+          2
+        ],
+        "highlights": [
+          "game plan"
+        ],
+        "items": [
+          {
+            "phrase": "game plan",
+            "type": "名詞片語",
+            "zh": "作戰計畫、完整安排"
+          }
+        ],
+        "example": {
+          "en": "Before the meeting starts, let's go over our game plan.",
+          "zh": "開會之前，我們先來順一下我們的作戰計畫。"
+        },
+        "exampleTts": "__cursor/assets/wall-street-first-day/tts/ex-02.mp3"
+      },
+      "explainAudio": "__cursor/assets/wall-street-first-day/explain/card-02.mp3",
+      "explainDuration": 15
+    },
+    {
+      "id": 3,
+      "start": 5.68,
+      "end": 7.62,
+      "clipStart": 5.53,
+      "clipEnd": 7.82,
+      "en": "You're gonna bring us two Absolut martinis.",
+      "zh": "你先幫我們上兩杯絕對伏特加馬丁尼。",
+      "movie": "__cursor/assets/wall-street-first-day/movie/03.mp3",
+      "tts": "__cursor/assets/wall-street-first-day/tts/03.mp3",
+      "grammar": "1. 「You're gonna + 原形動詞」是 You are going to 的口語縮寫，這裡用肯定句直接幫服務生安排步驟，帶點熟客掌控全場的語氣。\n2. 「bring + 人 + 物」表示把某樣東西拿給某人，這裡是 bring us two Absolut martinis。",
+      "vocab": [
+        {
+          "w": "gonna",
+          "type": "口語縮寫",
+          "zh": "going to，將會、要",
+          "audio": "__cursor/assets/wall-street-first-day/tts/w-003.mp3"
+        },
+        {
+          "w": "Absolut",
+          "type": "n.",
+          "zh": "絕對伏特加（瑞典知名伏特加品牌）",
+          "audio": "__cursor/assets/wall-street-first-day/tts/w-004.mp3"
+        },
+        {
+          "w": "martini",
+          "type": "n.",
+          "zh": "馬丁尼（經典調酒）",
+          "audio": "__cursor/assets/wall-street-first-day/tts/w-005.mp3"
+        }
+      ],
+      "highlights": [
+        "gonna",
+        "Absolut martinis"
+      ],
+      "cardId": 3,
+      "card": {
+        "id": 3,
+        "cues": [
+          3
+        ],
+        "highlights": [
+          "gonna"
+        ],
+        "items": [
+          {
+            "phrase": "You're gonna",
+            "type": "口語縮寫",
+            "zh": "你將會、你要（you're going to）"
+          }
+        ],
+        "example": {
+          "en": "You're gonna love the food at this place.",
+          "zh": "你一定會愛上這家店的東西。"
+        },
+        "exampleTts": "__cursor/assets/wall-street-first-day/tts/ex-03.mp3"
+      },
+      "explainAudio": "__cursor/assets/wall-street-first-day/explain/card-03.mp3",
+      "explainDuration": 13
+    },
+    {
+      "id": 4,
+      "start": 8.04,
+      "end": 9.68,
+      "clipStart": 7.89,
+      "clipEnd": 9.85,
+      "en": "You know how I like them, straight up.",
+      "zh": "你知道我怎麼喝的，不加冰。",
+      "movie": "__cursor/assets/wall-street-first-day/movie/04.mp3",
+      "tts": "__cursor/assets/wall-street-first-day/tts/04.mp3",
+      "grammar": "1. 「You know how I like them」裡，how I like them 是名詞子句當 know 的受詞，意思是「我喜歡它們（馬丁尼）怎麼調」，聽起來像常來的老熟客。\n2. 句尾補上「straight up」作為補充說明，點出調酒的喝法。",
+      "vocab": [
+        {
+          "w": "straight up",
+          "type": "adv.",
+          "zh": "（酒吧用語）不加冰，搖冰冷卻後濾掉冰塊直接裝杯",
+          "audio": "__cursor/assets/wall-street-first-day/tts/w-006.mp3"
+        }
+      ],
+      "highlights": [
+        "straight up"
+      ],
+      "cardId": 4,
+      "card": {
+        "id": 4,
+        "cues": [
+          4
+        ],
+        "highlights": [
+          "straight up"
+        ],
+        "items": [
+          {
+            "phrase": "straight up",
+            "type": "酒吧用語",
+            "zh": "不加冰（搖勻濾冰直接裝杯）"
+          }
+        ],
+        "example": {
+          "en": "I'll take a vodka martini, straight up, with olives.",
+          "zh": "我要一杯伏特加馬丁尼，不加冰，加橄欖。"
+        },
+        "exampleTts": "__cursor/assets/wall-street-first-day/tts/ex-04.mp3"
+      },
+      "explainAudio": "__cursor/assets/wall-street-first-day/explain/card-04.mp3",
+      "explainDuration": 14
+    },
+    {
+      "id": 5,
+      "start": 9.88,
+      "end": 12.68,
+      "clipStart": 9.75,
+      "clipEnd": 12.78,
+      "en": "And then precisely seven and one-half minutes after that,",
+      "zh": "然後在那之後精準過七分半鐘，",
+      "movie": "__cursor/assets/wall-street-first-day/movie/05.mp3",
+      "tts": "__cursor/assets/wall-street-first-day/tts/05.mp3",
+      "grammar": "1. 「precisely + 時間」用來強調分秒不差，這裡故意說「七分半鐘」製造誇張的喜劇效果。\n2. 「seven and one-half minutes」比 seven and a half 更正式、更像刻意算準的數字；「after that」表示「在那之後」。",
+      "vocab": [
+        {
+          "w": "precisely",
+          "type": "adv.",
+          "zh": "精確地、分秒不差地",
+          "audio": "__cursor/assets/wall-street-first-day/tts/w-007.mp3"
+        },
+        {
+          "w": "one-half",
+          "type": "n.",
+          "zh": "二分之一、一半",
+          "audio": "__cursor/assets/wall-street-first-day/tts/w-008.mp3"
+        }
+      ],
+      "highlights": [
+        "precisely",
+        "seven and one-half"
+      ],
+      "cardId": 5,
+      "card": {
+        "id": 5,
+        "cues": [
+          5
+        ],
+        "highlights": [
+          "precisely"
+        ],
+        "items": [
+          {
+            "phrase": "precisely",
+            "type": "副詞",
+            "zh": "精確地、分秒不差地"
+          }
+        ],
+        "example": {
+          "en": "The train leaves at precisely eight o'clock.",
+          "zh": "這班火車會在八點整準時發車。"
+        },
+        "exampleTts": "__cursor/assets/wall-street-first-day/tts/ex-05.mp3"
+      },
+      "explainAudio": "__cursor/assets/wall-street-first-day/explain/card-05.mp3",
+      "explainDuration": 13
+    },
+    {
+      "id": 6,
+      "start": 12.8,
+      "end": 13.82,
+      "clipStart": 12.7,
+      "clipEnd": 14,
+      "en": "you're gonna bring us two more.",
+      "zh": "你再幫我們上兩杯。",
+      "movie": "__cursor/assets/wall-street-first-day/movie/06.mp3",
+      "tts": "__cursor/assets/wall-street-first-day/tts/06.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 7,
+      "start": 14.04,
+      "end": 17.18,
+      "clipStart": 13.9,
+      "clipEnd": 17.25,
+      "en": "Then two more after that every five minutes",
+      "zh": "接著之後每隔五分鐘再上兩杯，",
+      "movie": "__cursor/assets/wall-street-first-day/movie/07.mp3",
+      "tts": "__cursor/assets/wall-street-first-day/tts/07.mp3",
+      "grammar": "1. 承接上一句省略了 you're gonna bring us，口語裡連續交代步驟時很常省略重複的主詞與動詞。\n2. 「every + 數字 + 複數時間」表示固定間隔的頻率，例如 every five minutes（每隔五分鐘）。",
+      "vocab": [
+        {
+          "w": "every five minutes",
+          "type": "phr.",
+          "zh": "每隔五分鐘",
+          "audio": "__cursor/assets/wall-street-first-day/tts/w-009.mp3"
+        }
+      ],
+      "highlights": [
+        "every five minutes"
+      ],
+      "cardId": 6,
+      "card": {
+        "id": 6,
+        "cues": [
+          7
+        ],
+        "highlights": [
+          "every five minutes"
+        ],
+        "items": [
+          {
+            "phrase": "every five minutes",
+            "type": "頻率片語",
+            "zh": "每隔五分鐘"
+          }
+        ],
+        "example": {
+          "en": "The shuttle bus comes every ten minutes.",
+          "zh": "接駁車每隔十分鐘來一班。"
+        },
+        "exampleTts": "__cursor/assets/wall-street-first-day/tts/ex-06.mp3"
+      },
+      "explainAudio": "__cursor/assets/wall-street-first-day/explain/card-06.mp3",
+      "explainDuration": 13
+    },
+    {
+      "id": 8,
+      "start": 17.18,
+      "end": 18.96,
+      "clipStart": 17.08,
+      "clipEnd": 19.2,
+      "en": "until one of us passes out.",
+      "zh": "直到我們其中一個人喝掛為止。",
+      "movie": "__cursor/assets/wall-street-first-day/movie/08.mp3",
+      "tts": "__cursor/assets/wall-street-first-day/tts/08.mp3",
+      "grammar": "1. 「until + 子句」表示「直到……為止」，接現在簡單式表未來時間點。\n2. 「one of us」主詞是單數的 one，所以後面的動詞要加 s 變成 passes out。",
+      "vocab": [
+        {
+          "w": "pass out",
+          "type": "phr.v.",
+          "zh": "喝醉昏倒、不省人事",
+          "audio": "__cursor/assets/wall-street-first-day/tts/w-010.mp3"
+        }
+      ],
+      "highlights": [
+        "passes out"
+      ],
+      "cardId": 7,
+      "card": {
+        "id": 7,
+        "cues": [
+          8
+        ],
+        "highlights": [
+          "passes out"
+        ],
+        "items": [
+          {
+            "phrase": "pass out",
+            "type": "片語動詞",
+            "zh": "喝醉昏倒、不省人事"
+          }
+        ],
+        "example": {
+          "en": "He drank way too much and passed out on the couch.",
+          "zh": "他喝太多了，直接昏倒在沙發上。"
+        },
+        "exampleTts": "__cursor/assets/wall-street-first-day/tts/ex-07.mp3"
+      },
+      "explainAudio": "__cursor/assets/wall-street-first-day/explain/card-07.mp3",
+      "explainDuration": 13
+    },
+    {
+      "id": 9,
+      "start": 19.62,
+      "end": 20.84,
+      "clipStart": 19.45,
+      "clipEnd": 21.05,
+      "en": "Excellent strategy, sir.",
+      "zh": "絕佳的策略，先生。",
+      "movie": "__cursor/assets/wall-street-first-day/movie/09.mp3",
+      "tts": "__cursor/assets/wall-street-first-day/tts/09.mp3",
+      "grammar": "1. 省略了開頭的 That's an，直接用「形容詞 + 名詞」做簡潔有力的稱讚，這是服務生配合熟客開玩笑的專業應對。\n2. 句尾加上 sir 表示對男客的禮貌尊稱。",
+      "vocab": [
+        {
+          "w": "strategy",
+          "type": "n.",
+          "zh": "策略、戰術",
+          "audio": "__cursor/assets/wall-street-first-day/tts/w-011.mp3"
+        }
+      ],
+      "highlights": [
+        "Excellent strategy"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 10,
+      "start": 21.22,
+      "end": 23.7,
+      "clipStart": 21.05,
+      "clipEnd": 23.95,
+      "en": "I'm good with water for now, though. Thank you.",
+      "zh": "不過我目前先喝水就好，謝謝你。",
+      "movie": "__cursor/assets/wall-street-first-day/movie/10.mp3",
+      "tts": "__cursor/assets/wall-street-first-day/tts/10.mp3",
+      "grammar": "1. 「I'm good with + 名詞」是很自然的口語表達，意思是「我有……就夠了／選……就好」，點餐時常用來客氣婉拒。\n2. 「for now」指目前、暫時；句尾加副詞「though」表示「不過、但是」，用來和前面馬克豪邁點酒的態度做轉折。",
+      "vocab": [
+        {
+          "w": "I'm good with",
+          "type": "phr.",
+          "zh": "我有……就夠了、選……就好",
+          "audio": "__cursor/assets/wall-street-first-day/tts/w-012.mp3"
+        },
+        {
+          "w": "for now",
+          "type": "phr.",
+          "zh": "目前、暫時先這樣",
+          "audio": "__cursor/assets/wall-street-first-day/tts/w-013.mp3"
+        },
+        {
+          "w": "though",
+          "type": "adv.",
+          "zh": "不過、但是（口語常放句尾）",
+          "audio": "__cursor/assets/wall-street-first-day/tts/w-014.mp3"
+        }
+      ],
+      "highlights": [
+        "I'm good with",
+        "for now",
+        "though"
+      ],
+      "cardId": 8,
+      "card": {
+        "id": 8,
+        "cues": [
+          10
+        ],
+        "highlights": [
+          "I'm good with",
+          "for now"
+        ],
+        "items": [
+          {
+            "phrase": "I'm good with",
+            "type": "口語婉拒",
+            "zh": "我選……就好、這樣就夠了"
+          },
+          {
+            "phrase": "for now",
+            "type": "時間片語",
+            "zh": "目前、暫時先這樣"
+          }
+        ],
+        "example": {
+          "en": "I'm good with coffee for now, thanks.",
+          "zh": "我先喝咖啡就好，謝謝。"
+        },
+        "exampleTts": "__cursor/assets/wall-street-first-day/tts/ex-08.mp3"
+      },
+      "explainAudio": "__cursor/assets/wall-street-first-day/explain/card-08.mp3",
+      "explainDuration": 19
+    },
+    {
+      "id": 11,
+      "start": 24.44,
+      "end": 25.82,
+      "clipStart": 24.25,
+      "clipEnd": 26,
+      "en": "It's his first day on Wall Street.",
+      "zh": "今天是他到華爾街的第一天。",
+      "movie": "__cursor/assets/wall-street-first-day/movie/11.mp3",
+      "tts": "__cursor/assets/wall-street-first-day/tts/11.mp3",
+      "grammar": "1. 「It's + 某人的 + first day + 介系詞片語」用來介紹某人第一天報到或上班。\n2. 街道名或金融界代稱「Wall Street」前面通常用介系詞 on（on Wall Street）。",
+      "vocab": [
+        {
+          "w": "Wall Street",
+          "type": "n.",
+          "zh": "華爾街（美國金融界代稱）",
+          "audio": "__cursor/assets/wall-street-first-day/tts/w-015.mp3"
+        }
+      ],
+      "highlights": [
+        "first day on Wall Street"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 12,
+      "start": 26.22,
+      "end": 26.85,
+      "clipStart": 26.08,
+      "clipEnd": 27.15,
+      "en": "Give him time.",
+      "zh": "給他一點時間。",
+      "movie": "__cursor/assets/wall-street-first-day/movie/12.mp3",
+      "tts": "__cursor/assets/wall-street-first-day/tts/12.mp3",
+      "grammar": "1. 祈使句「Give + 人 + time」表示「給某人時間適應或成長」，這裡馬克笑著替菜鳥喬丹緩頰，暗示他很快就會跟著一起狂喝了。",
+      "vocab": [
+        {
+          "w": "give someone time",
+          "type": "phr.",
+          "zh": "給某人一點時間適應",
+          "audio": "__cursor/assets/wall-street-first-day/tts/w-016.mp3"
+        }
+      ],
+      "highlights": [
+        "Give him time"
+      ],
+      "cardId": 9,
+      "card": {
+        "id": 9,
+        "cues": [
+          12
+        ],
+        "highlights": [
+          "Give him time"
+        ],
+        "items": [
+          {
+            "phrase": "Give him time.",
+            "type": "常用說法",
+            "zh": "給他一點時間"
+          }
+        ],
+        "example": {
+          "en": "He's new to the team—just give him time.",
+          "zh": "他剛進團隊，給他一點時間適應吧。"
+        },
+        "exampleTts": "__cursor/assets/wall-street-first-day/tts/ex-09.mp3"
+      },
+      "explainAudio": "__cursor/assets/wall-street-first-day/explain/card-09.mp3",
+      "explainDuration": 14
+    }
+  ]
+}

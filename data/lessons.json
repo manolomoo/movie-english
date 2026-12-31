@@ -154,6 +154,18 @@
       "sentences": 12,
       "tagline": "馬克教菜鳥喬丹午餐怎麼點馬丁尼",
       "blurb": "喬丹進華爾街第一天，前輩馬克帶他吃午餐，一坐下就給服務生排好每隔五分鐘上兩杯馬丁尼的「作戰計畫」。逐句聽原音、對中文、學酒吧點酒與口語婉拒。"
+    },
+    {
+      "id": "fallon-mick-off",
+      "file": "data/fallon-mick-off.json",
+      "title": "賽門貝克與吉米法倫的米克模仿大戰",
+      "titleEn": "Simon Baker & Jimmy Fallon's Mick-Off",
+      "film": "Late Night with Jimmy Fallon",
+      "year": 2013,
+      "duration": "1:46",
+      "sentences": 29,
+      "tagline": "賽門貝克與吉米法倫即興尬舞，學道地美式口語與俚語",
+      "blurb": "賽門貝克被吉米法倫拱上台來場米克傑格模仿大戰，對話充滿自然美式口語縮寫、過去習慣 used to、使役句型 get + O + p.p. 與 X-off 構詞法。"
     }
   ]
 }

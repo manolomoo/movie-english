@@ -1,0 +1,944 @@
+{
+  "id": "fallon-mick-off",
+  "title": "賽門貝克與吉米法倫的米克模仿大戰",
+  "titleEn": "Simon Baker & Jimmy Fallon's Mick-Off",
+  "film": "Late Night with Jimmy Fallon",
+  "year": "2013",
+  "duration": "1:46",
+  "youtube": "https://www.youtube.com/watch?v=C0Jmm7_v-iU",
+  "youtubeId": "C0Jmm7_v-iU",
+  "youtubeShort": "https://youtu.be/C0Jmm7_v-iU",
+  "sourceTitle": "Simon Baker and Jimmy Fallon's Mick-Off (Late Night with Jimmy Fallon)",
+  "channel": "The Tonight Show Starring Jimmy Fallon",
+  "sentenceCount": 29,
+  "sentences": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 4.88,
+      "clipStart": 0,
+      "clipEnd": 5.02,
+      "en": "I heard that at parties, especially, that you do a good, like, a Mick Jagger.",
+      "zh": "我聽說你在派對上，特別是在派對的時候，很會模仿米克傑格。",
+      "movie": "__cursor/assets/fallon-mick-off/movie/01.mp3",
+      "tts": "__cursor/assets/fallon-mick-off/tts/01.mp3",
+      "grammar": "1. 「do a good + 人名」是美式口語，意思是「很會模仿某人（的樣子或聲音）」。\n2. 說話者在口語中重複了「that」並插進「like」，是即興聊天常見的停頓語氣詞。",
+      "vocab": [
+        {
+          "w": "especially",
+          "type": "adv.",
+          "zh": "特別地、尤其是",
+          "audio": "__cursor/assets/fallon-mick-off/tts/w-001.mp3"
+        },
+        {
+          "w": "do a good ...",
+          "type": "phr.",
+          "zh": "很會模仿……",
+          "audio": "__cursor/assets/fallon-mick-off/tts/w-002.mp3"
+        }
+      ],
+      "highlights": [
+        "especially",
+        "do a good, like, a Mick Jagger"
+      ],
+      "cardId": 1,
+      "card": {
+        "id": 1,
+        "cues": [
+          1
+        ],
+        "highlights": [
+          "do a good, like, a Mick Jagger"
+        ],
+        "items": [
+          {
+            "phrase": "do a good + 人名",
+            "type": "口語用法",
+            "zh": "很會模仿某人"
+          }
+        ],
+        "example": {
+          "en": "He does a really good Elvis impression at karaoke.",
+          "zh": "他在唱歌時模仿貓王模仿得超像。"
+        },
+        "exampleTts": "__cursor/assets/fallon-mick-off/tts/ex-01.mp3"
+      },
+      "explainAudio": "__cursor/assets/fallon-mick-off/explain/card-01.mp3",
+      "explainDuration": 17
+    },
+    {
+      "id": 2,
+      "start": 5.02,
+      "end": 5.6,
+      "clipStart": 4.88,
+      "clipEnd": 5.8,
+      "en": "Where'd you hear that?",
+      "zh": "你從哪聽來的？",
+      "movie": "__cursor/assets/fallon-mick-off/movie/02.mp3",
+      "tts": "__cursor/assets/fallon-mick-off/tts/02.mp3",
+      "grammar": "1. 「Where'd」是「Where did」的口語縮寫，後面接原形動詞 hear。\n2. 唸快的時候「Where'd you」常連音唸成類似「where-joo」。",
+      "vocab": [
+        {
+          "w": "Where'd",
+          "type": "contr.",
+          "zh": "Where did 的縮寫",
+          "audio": "__cursor/assets/fallon-mick-off/tts/w-003.mp3"
+        }
+      ],
+      "highlights": [
+        "Where'd you hear that"
+      ],
+      "cardId": 2,
+      "card": {
+        "id": 2,
+        "cues": [
+          2
+        ],
+        "highlights": [
+          "Where'd you hear that"
+        ],
+        "items": [
+          {
+            "phrase": "Where'd you hear that?",
+            "type": "口語縮寫",
+            "zh": "你從哪聽來的？"
+          }
+        ],
+        "example": {
+          "en": "Where'd you hear that we're moving to a new office?",
+          "zh": "你從哪聽說我們要搬新辦公室的？"
+        },
+        "exampleTts": "__cursor/assets/fallon-mick-off/tts/ex-02.mp3"
+      },
+      "explainAudio": "__cursor/assets/fallon-mick-off/explain/card-02.mp3",
+      "explainDuration": 14
+    },
+    {
+      "id": 3,
+      "start": 5.92,
+      "end": 7.2,
+      "clipStart": 5.77,
+      "clipEnd": 7.4,
+      "en": "I did, uh, Naomi Watts.",
+      "zh": "我聽……呃，娜歐蜜華茲說的。",
+      "movie": "__cursor/assets/fallon-mick-off/movie/03.mp3",
+      "tts": "__cursor/assets/fallon-mick-off/tts/03.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 4,
+      "start": 8.2,
+      "end": 9.34,
+      "clipStart": 8.05,
+      "clipEnd": 9.46,
+      "en": "I'm gonna kill her.",
+      "zh": "我要宰了她。",
+      "movie": "__cursor/assets/fallon-mick-off/movie/04.mp3",
+      "tts": "__cursor/assets/fallon-mick-off/tts/04.mp3",
+      "grammar": "1. 「gonna」是「going to」的口語縮寫，後面接原形動詞。\n2. 這裡是朋友間開玩笑的誇飾法，表示「她居然出賣我，等著瞧」。",
+      "vocab": [
+        {
+          "w": "gonna",
+          "type": "contr.",
+          "zh": "going to 的口語縮寫（將要）",
+          "audio": "__cursor/assets/fallon-mick-off/tts/w-004.mp3"
+        }
+      ],
+      "highlights": [
+        "gonna kill her"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 5,
+      "start": 9.46,
+      "end": 10.8,
+      "clipStart": 9.34,
+      "clipEnd": 11,
+      "en": "Yeah, yeah, she told us that.",
+      "zh": "對呀對呀，她跟我們說的。",
+      "movie": "__cursor/assets/fallon-mick-off/movie/05.mp3",
+      "tts": "__cursor/assets/fallon-mick-off/tts/05.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 6,
+      "start": 11.62,
+      "end": 14.14,
+      "clipStart": 11.47,
+      "clipEnd": 14.24,
+      "en": "I used to. I used to do it, you know, I mean.",
+      "zh": "我以前會啦。我以前會模仿，你知道的，我的意思是。",
+      "movie": "__cursor/assets/fallon-mick-off/movie/06.mp3",
+      "tts": "__cursor/assets/fallon-mick-off/tts/06.mp3",
+      "grammar": "1. 「used to + 原形動詞」表示「過去曾經習慣做某事，但現在不做了」。\n2. 第一句「I used to.」省略了後面的「do it」，避免重複。",
+      "vocab": [
+        {
+          "w": "used to",
+          "type": "aux.",
+          "zh": "過去曾經、以前習慣",
+          "audio": "__cursor/assets/fallon-mick-off/tts/w-005.mp3"
+        },
+        {
+          "w": "I mean",
+          "type": "phr.",
+          "zh": "我的意思是（口語緩衝詞）",
+          "audio": "__cursor/assets/fallon-mick-off/tts/w-006.mp3"
+        }
+      ],
+      "highlights": [
+        "used to"
+      ],
+      "cardId": 3,
+      "card": {
+        "id": 3,
+        "cues": [
+          6
+        ],
+        "highlights": [
+          "used to"
+        ],
+        "items": [
+          {
+            "phrase": "used to + V",
+            "type": "過去習慣",
+            "zh": "以前曾經、過去常常（現在沒有了）"
+          }
+        ],
+        "example": {
+          "en": "I used to play basketball every weekend in college.",
+          "zh": "我大學時以前每個週末都會打籃球。"
+        },
+        "exampleTts": "__cursor/assets/fallon-mick-off/tts/ex-03.mp3"
+      },
+      "explainAudio": "__cursor/assets/fallon-mick-off/explain/card-03.mp3",
+      "explainDuration": 16
+    },
+    {
+      "id": 7,
+      "start": 14.24,
+      "end": 16.94,
+      "clipStart": 14.14,
+      "clipEnd": 17.04,
+      "en": "Was that your idol growing up? I mean, the Fonz and Mick Jagger?",
+      "zh": "那是你成長過程中的偶像嗎？我是說，方茲跟米克傑格？",
+      "movie": "__cursor/assets/fallon-mick-off/movie/07.mp3",
+      "tts": "__cursor/assets/fallon-mick-off/tts/07.mp3",
+      "grammar": "1. 「growing up」是現在分詞片語，用來當時間副詞，相當於「when you were growing up（在你成長過程中）」。\n2. 「the Fonz」是美國經典影集《歡樂時光》裡的酷帥角色。",
+      "vocab": [
+        {
+          "w": "idol",
+          "type": "n.",
+          "zh": "偶像",
+          "audio": "__cursor/assets/fallon-mick-off/tts/w-007.mp3"
+        },
+        {
+          "w": "growing up",
+          "type": "phr.",
+          "zh": "在成長過程中、小時候",
+          "audio": "__cursor/assets/fallon-mick-off/tts/w-008.mp3"
+        }
+      ],
+      "highlights": [
+        "idol",
+        "growing up"
+      ],
+      "cardId": 4,
+      "card": {
+        "id": 4,
+        "cues": [
+          7
+        ],
+        "highlights": [
+          "growing up"
+        ],
+        "items": [
+          {
+            "phrase": "growing up",
+            "type": "時間片語",
+            "zh": "在成長過程中、小時候"
+          }
+        ],
+        "example": {
+          "en": "Who was your favorite singer growing up?",
+          "zh": "你小時候最喜歡哪一位歌手？"
+        },
+        "exampleTts": "__cursor/assets/fallon-mick-off/tts/ex-04.mp3"
+      },
+      "explainAudio": "__cursor/assets/fallon-mick-off/explain/card-04.mp3",
+      "explainDuration": 15
+    },
+    {
+      "id": 8,
+      "start": 17.04,
+      "end": 20.08,
+      "clipStart": 16.94,
+      "clipEnd": 20.22,
+      "en": "My stepfather had a reel-to-reel music player.",
+      "zh": "我繼父有一台盤帶式音樂播放器。",
+      "movie": "__cursor/assets/fallon-mick-off/movie/08.mp3",
+      "tts": "__cursor/assets/fallon-mick-off/tts/08.mp3",
+      "grammar": "1. 「reel-to-reel」是複合形容詞，指早期用兩個開放式捲盤捲動磁帶的錄放音機。",
+      "vocab": [
+        {
+          "w": "stepfather",
+          "type": "n.",
+          "zh": "繼父",
+          "audio": "__cursor/assets/fallon-mick-off/tts/w-009.mp3"
+        },
+        {
+          "w": "reel-to-reel",
+          "type": "adj.",
+          "zh": "盤帶式的（老式開放捲盤錄音機）",
+          "audio": "__cursor/assets/fallon-mick-off/tts/w-010.mp3"
+        }
+      ],
+      "highlights": [
+        "stepfather",
+        "reel-to-reel"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 9,
+      "start": 20.22,
+      "end": 21.84,
+      "clipStart": 20.08,
+      "clipEnd": 22.02,
+      "en": "Yeah, of course. You know, the old reel-to-reel thing.",
+      "zh": "對，當然。你知道的，就是那種老式盤帶機。",
+      "movie": "__cursor/assets/fallon-mick-off/movie/09.mp3",
+      "tts": "__cursor/assets/fallon-mick-off/tts/09.mp3",
+      "grammar": "1. 「the old ... thing」是美式口語，用來輕鬆指稱某種大家有點印象的老東西。",
+      "vocab": [
+        {
+          "w": "of course",
+          "type": "phr.",
+          "zh": "當然",
+          "audio": "__cursor/assets/fallon-mick-off/tts/w-011.mp3"
+        }
+      ],
+      "highlights": [
+        "of course",
+        "reel-to-reel thing"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 10,
+      "start": 22.02,
+      "end": 28.88,
+      "clipStart": 21.87,
+      "clipEnd": 29,
+      "en": "Yeah. And he had Rolled Gold, which was, like, the cheap compilation version you could get from, like, the equivalent of Kmart back in the day.",
+      "zh": "對。然後他有一張《Rolled Gold》，就是那種便宜的精選輯版本，以前可以在類似 Kmart 的大賣場買到。",
+      "movie": "__cursor/assets/fallon-mick-off/movie/10.mp3",
+      "tts": "__cursor/assets/fallon-mick-off/tts/10.mp3",
+      "grammar": "1. 「which was ...」是非限定關係子句，用來補充說明前面的專輯《Rolled Gold》。\n2. 「the equivalent of + N」意思是「相當於……的東西」；「back in the day」表示「當年、以前那時候」。",
+      "vocab": [
+        {
+          "w": "compilation",
+          "type": "n.",
+          "zh": "精選輯、合輯",
+          "audio": "__cursor/assets/fallon-mick-off/tts/w-012.mp3"
+        },
+        {
+          "w": "equivalent",
+          "type": "n.",
+          "zh": "相當的事物、對應物",
+          "audio": "__cursor/assets/fallon-mick-off/tts/w-013.mp3"
+        },
+        {
+          "w": "back in the day",
+          "type": "phr.",
+          "zh": "當年、從前",
+          "audio": "__cursor/assets/fallon-mick-off/tts/w-014.mp3"
+        }
+      ],
+      "highlights": [
+        "compilation",
+        "the equivalent of",
+        "back in the day"
+      ],
+      "cardId": 5,
+      "card": {
+        "id": 5,
+        "cues": [
+          10
+        ],
+        "highlights": [
+          "the equivalent of",
+          "back in the day"
+        ],
+        "items": [
+          {
+            "phrase": "the equivalent of ...",
+            "type": "名詞片語",
+            "zh": "相當於……的東西"
+          },
+          {
+            "phrase": "back in the day",
+            "type": "時間慣用語",
+            "zh": "當年、以前那時候"
+          }
+        ],
+        "example": {
+          "en": "Back in the day, that shop was the equivalent of a mini mall.",
+          "zh": "當年那間店就相當於一間小型百貨商場。"
+        },
+        "exampleTts": "__cursor/assets/fallon-mick-off/tts/ex-05.mp3"
+      },
+      "explainAudio": "__cursor/assets/fallon-mick-off/explain/card-05.mp3",
+      "explainDuration": 20
+    },
+    {
+      "id": 11,
+      "start": 29,
+      "end": 31.12,
+      "clipStart": 28.88,
+      "clipEnd": 31.24,
+      "en": "I never heard of that record, Rolled Gold.",
+      "zh": "我從沒聽過那張唱片，《Rolled Gold》。",
+      "movie": "__cursor/assets/fallon-mick-off/movie/11.mp3",
+      "tts": "__cursor/assets/fallon-mick-off/tts/11.mp3",
+      "grammar": "1. 「hear of + 事物」意思是「聽說過（某件事或某樣東西的存在）」，口語中常直接用過去式 never heard of。",
+      "vocab": [
+        {
+          "w": "hear of",
+          "type": "phr.",
+          "zh": "聽說過",
+          "audio": "__cursor/assets/fallon-mick-off/tts/w-015.mp3"
+        },
+        {
+          "w": "record",
+          "type": "n.",
+          "zh": "唱片",
+          "audio": "__cursor/assets/fallon-mick-off/tts/w-016.mp3"
+        }
+      ],
+      "highlights": [
+        "never heard of",
+        "record"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 12,
+      "start": 31.24,
+      "end": 33.26,
+      "clipStart": 31.12,
+      "clipEnd": 33.46,
+      "en": "Because it was not officially released.",
+      "zh": "因為它當時並沒有正式發行。",
+      "movie": "__cursor/assets/fallon-mick-off/movie/12.mp3",
+      "tts": "__cursor/assets/fallon-mick-off/tts/12.mp3",
+      "grammar": "1. 「was not officially released」是過去式被動語態，表示「當時並未正式發行」。",
+      "vocab": [
+        {
+          "w": "officially",
+          "type": "adv.",
+          "zh": "正式地、官方地",
+          "audio": "__cursor/assets/fallon-mick-off/tts/w-017.mp3"
+        },
+        {
+          "w": "release",
+          "type": "v.",
+          "zh": "發行、推出",
+          "audio": "__cursor/assets/fallon-mick-off/tts/w-018.mp3"
+        }
+      ],
+      "highlights": [
+        "officially released"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 13,
+      "start": 33.98,
+      "end": 36.82,
+      "clipStart": 33.83,
+      "clipEnd": 37.02,
+      "en": "Like a weird bootlegger, except I could have gotten arrested.",
+      "zh": "就像怪怪的盜版商一樣，只差我搞不好還會被抓去關。",
+      "movie": "__cursor/assets/fallon-mick-off/movie/13.mp3",
+      "tts": "__cursor/assets/fallon-mick-off/tts/13.mp3",
+      "grammar": "1. 「could have + 過去分詞」表示過去「本來可能會……（但實際上沒發生）」。\n2. 「get arrested」是口語被動語態，比「be arrested」更強調「遭到逮捕」的動作。",
+      "vocab": [
+        {
+          "w": "bootlegger",
+          "type": "n.",
+          "zh": "盜版商、私釀酒販",
+          "audio": "__cursor/assets/fallon-mick-off/tts/w-019.mp3"
+        },
+        {
+          "w": "except",
+          "type": "conj.",
+          "zh": "只不過、除了",
+          "audio": "__cursor/assets/fallon-mick-off/tts/w-020.mp3"
+        },
+        {
+          "w": "get arrested",
+          "type": "phr.",
+          "zh": "被逮捕",
+          "audio": "__cursor/assets/fallon-mick-off/tts/w-021.mp3"
+        }
+      ],
+      "highlights": [
+        "bootlegger",
+        "could have gotten arrested"
+      ],
+      "cardId": 6,
+      "card": {
+        "id": 6,
+        "cues": [
+          13
+        ],
+        "highlights": [
+          "could have gotten arrested"
+        ],
+        "items": [
+          {
+            "phrase": "could have + p.p.",
+            "type": "假設語氣",
+            "zh": "（過去）本來可能會……"
+          }
+        ],
+        "example": {
+          "en": "Be careful! You could have gotten hurt doing that.",
+          "zh": "小心一點！你剛剛那樣做本來可能會受傷的。"
+        },
+        "exampleTts": "__cursor/assets/fallon-mick-off/tts/ex-06.mp3"
+      },
+      "explainAudio": "__cursor/assets/fallon-mick-off/explain/card-06.mp3",
+      "explainDuration": 18
+    },
+    {
+      "id": 14,
+      "start": 37.84,
+      "end": 39.78,
+      "clipStart": 37.69,
+      "clipEnd": 39.78,
+      "en": "But you used to do a Mick Jagger running around?",
+      "zh": "但你以前會一邊到處跑一邊模仿米克傑格嗎？",
+      "movie": "__cursor/assets/fallon-mick-off/movie/14.mp3",
+      "tts": "__cursor/assets/fallon-mick-off/tts/14.mp3",
+      "grammar": "1. 「running around」是現在分詞片語，補充描述模仿時「到處跑跳」的伴隨狀態。",
+      "vocab": [
+        {
+          "w": "run around",
+          "type": "phr.",
+          "zh": "到處跑、跑來跑去",
+          "audio": "__cursor/assets/fallon-mick-off/tts/w-022.mp3"
+        }
+      ],
+      "highlights": [
+        "do a Mick Jagger",
+        "running around"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 15,
+      "start": 39.78,
+      "end": 40.84,
+      "clipStart": 39.78,
+      "clipEnd": 41.04,
+      "en": "I used to do it to pick up chicks.",
+      "zh": "我以前模仿是為了把妹。",
+      "movie": "__cursor/assets/fallon-mick-off/movie/15.mp3",
+      "tts": "__cursor/assets/fallon-mick-off/tts/15.mp3",
+      "grammar": "1. 「to + 原形動詞」表示目的（為了……）。\n2. 「pick up chicks」是很口語的俚語，指「把妹、搭訕女生」，正式場合不宜使用。",
+      "vocab": [
+        {
+          "w": "pick up",
+          "type": "phr.",
+          "zh": "搭訕、把（某人）",
+          "audio": "__cursor/assets/fallon-mick-off/tts/w-023.mp3"
+        },
+        {
+          "w": "chick",
+          "type": "n.",
+          "zh": "妹子、年輕女生（俚語）",
+          "audio": "__cursor/assets/fallon-mick-off/tts/w-024.mp3"
+        }
+      ],
+      "highlights": [
+        "pick up chicks"
+      ],
+      "cardId": 7,
+      "card": {
+        "id": 7,
+        "cues": [
+          15
+        ],
+        "highlights": [
+          "pick up chicks"
+        ],
+        "items": [
+          {
+            "phrase": "pick up chicks",
+            "type": "口語俚語",
+            "zh": "把妹、搭訕女生"
+          }
+        ],
+        "example": {
+          "en": "He bought a shiny guitar just to pick up chicks at the beach.",
+          "zh": "他買了一把亮晶晶的吉他，只為了去海邊把妹。"
+        },
+        "exampleTts": "__cursor/assets/fallon-mick-off/tts/ex-07.mp3"
+      },
+      "explainAudio": "__cursor/assets/fallon-mick-off/explain/card-07.mp3",
+      "explainDuration": 16
+    },
+    {
+      "id": 16,
+      "start": 41.1,
+      "end": 42.62,
+      "clipStart": 40.95,
+      "clipEnd": 42.82,
+      "en": "I can do it. You used to pick up chicks?",
+      "zh": "我也會喔。你以前都靠這招把妹？",
+      "movie": "__cursor/assets/fallon-mick-off/movie/16.mp3",
+      "tts": "__cursor/assets/fallon-mick-off/tts/16.mp3",
+      "grammar": "1. 問句「You used to ...?」保持直述句語序，靠句尾語調上揚表達驚訝與確認。",
+      "vocab": [],
+      "highlights": [
+        "pick up chicks"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 17,
+      "start": 42.84,
+      "end": 43.3,
+      "clipStart": 42.69,
+      "clipEnd": 43.5,
+      "en": "Yeah.",
+      "zh": "對啊。",
+      "movie": "__cursor/assets/fallon-mick-off/movie/17.mp3",
+      "tts": "__cursor/assets/fallon-mick-off/tts/17.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 18,
+      "start": 43.58,
+      "end": 46.46,
+      "clipStart": 43.43,
+      "clipEnd": 46.66,
+      "en": "Can you do a little Mick Jagger? I'll do one with you if you want to.",
+      "zh": "你能來一段米克傑格嗎？如果你願意的話，我陪你一起跳一段。",
+      "movie": "__cursor/assets/fallon-mick-off/movie/18.mp3",
+      "tts": "__cursor/assets/fallon-mick-off/tts/18.mp3",
+      "grammar": "1. 「do a little + 人名」表示「稍微來一段某人的模仿」。\n2. 「if you want to」省略了後面的動詞「do it」，是口語中常見的禮貌邀請結尾。",
+      "vocab": [
+        {
+          "w": "a little",
+          "type": "det.",
+          "zh": "一點、稍微來一段",
+          "audio": "__cursor/assets/fallon-mick-off/tts/w-025.mp3"
+        }
+      ],
+      "highlights": [
+        "do a little Mick Jagger",
+        "if you want to"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 19,
+      "start": 46.9,
+      "end": 47.8,
+      "clipStart": 46.75,
+      "clipEnd": 48,
+      "en": "What, do you want a Mick-off?",
+      "zh": "怎樣，你想來一場米克模仿大戰嗎？",
+      "movie": "__cursor/assets/fallon-mick-off/movie/19.mp3",
+      "tts": "__cursor/assets/fallon-mick-off/tts/19.mp3",
+      "grammar": "1. 「名詞 + -off」是英文常見構詞法，表示「某主題的正面對決或大賽」，例如 dance-off（尬舞大賽）、cook-off（廚藝對決）。",
+      "vocab": [
+        {
+          "w": "-off",
+          "type": "suf.",
+          "zh": "……大賽、……對決（如 dance-off）",
+          "audio": "__cursor/assets/fallon-mick-off/tts/w-026.mp3"
+        }
+      ],
+      "highlights": [
+        "Mick-off"
+      ],
+      "cardId": 8,
+      "card": {
+        "id": 8,
+        "cues": [
+          19
+        ],
+        "highlights": [
+          "Mick-off"
+        ],
+        "items": [
+          {
+            "phrase": "X-off",
+            "type": "構詞法",
+            "zh": "某主題的對決、大賽（如 dance-off）"
+          }
+        ],
+        "example": {
+          "en": "They settled the argument with a dance-off in the living room.",
+          "zh": "他們在客廳用一場尬舞大賽來分出勝負。"
+        },
+        "exampleTts": "__cursor/assets/fallon-mick-off/tts/ex-08.mp3"
+      },
+      "explainAudio": "__cursor/assets/fallon-mick-off/explain/card-08.mp3",
+      "explainDuration": 19
+    },
+    {
+      "id": 20,
+      "start": 48.12,
+      "end": 49.34,
+      "clipStart": 47.97,
+      "clipEnd": 49.54,
+      "en": "Yeah, yeah, we'll have a Mick-off.",
+      "zh": "對呀對呀，我們來一場米克模仿大戰。",
+      "movie": "__cursor/assets/fallon-mick-off/movie/20.mp3",
+      "tts": "__cursor/assets/fallon-mick-off/tts/20.mp3",
+      "grammar": "1. 「have a + 比賽／活動」表示「來辦一場……、進行一場……」。",
+      "vocab": [],
+      "highlights": [
+        "have a Mick-off"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 21,
+      "start": 53.18,
+      "end": 53.88,
+      "clipStart": 53.03,
+      "clipEnd": 54.08,
+      "en": "I don't care.",
+      "zh": "我不管了。",
+      "movie": "__cursor/assets/fallon-mick-off/movie/21.mp3",
+      "tts": "__cursor/assets/fallon-mick-off/tts/21.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 22,
+      "start": 54.58,
+      "end": 56.82,
+      "clipStart": 54.43,
+      "clipEnd": 57.02,
+      "en": "I got my ear pierced on Friday. I don't care anymore.",
+      "zh": "我禮拜五剛去穿了耳洞，我現在什麼都不在乎了。",
+      "movie": "__cursor/assets/fallon-mick-off/movie/22.mp3",
+      "tts": "__cursor/assets/fallon-mick-off/tts/22.mp3",
+      "grammar": "1. 「get + 受詞 + 過去分詞」表示「讓別人幫自己完成某事」，這裡「got my ear pierced」就是「去穿了耳洞」。\n2. 「not ... anymore」意思是「不再……」。",
+      "vocab": [
+        {
+          "w": "pierce",
+          "type": "v.",
+          "zh": "穿孔、穿（耳洞）",
+          "audio": "__cursor/assets/fallon-mick-off/tts/w-027.mp3"
+        },
+        {
+          "w": "anymore",
+          "type": "adv.",
+          "zh": "不再（多用於否定句尾）",
+          "audio": "__cursor/assets/fallon-mick-off/tts/w-028.mp3"
+        }
+      ],
+      "highlights": [
+        "got my ear pierced",
+        "anymore"
+      ],
+      "cardId": 9,
+      "card": {
+        "id": 9,
+        "cues": [
+          22
+        ],
+        "highlights": [
+          "got my ear pierced"
+        ],
+        "items": [
+          {
+            "phrase": "get + 受詞 + p.p.",
+            "type": "使役句型",
+            "zh": "去讓別人幫自己做某事（穿耳洞、剪髮等）"
+          }
+        ],
+        "example": {
+          "en": "I'm going to get my hair cut before the wedding.",
+          "zh": "我打算在婚禮前去剪個頭髮。"
+        },
+        "exampleTts": "__cursor/assets/fallon-mick-off/tts/ex-09.mp3"
+      },
+      "explainAudio": "__cursor/assets/fallon-mick-off/explain/card-09.mp3",
+      "explainDuration": 15
+    },
+    {
+      "id": 23,
+      "start": 57.06,
+      "end": 58.98,
+      "clipStart": 56.91,
+      "clipEnd": 59.18,
+      "en": "Yeah, I'm ready. I'm young and cool now and hip.",
+      "zh": "對，我準備好了。我現在既年輕又酷又時髦。",
+      "movie": "__cursor/assets/fallon-mick-off/movie/23.mp3",
+      "tts": "__cursor/assets/fallon-mick-off/tts/23.mp3",
+      "grammar": "1. 「hip」當形容詞時意思是「潮的、時髦的、跟上流行的」，吉米在這裡是故意自嘲裝年輕。",
+      "vocab": [
+        {
+          "w": "hip",
+          "type": "adj.",
+          "zh": "時髦的、潮的",
+          "audio": "__cursor/assets/fallon-mick-off/tts/w-029.mp3"
+        }
+      ],
+      "highlights": [
+        "young and cool",
+        "hip"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 24,
+      "start": 59.4,
+      "end": 60.7,
+      "clipStart": 59.25,
+      "clipEnd": 60.78,
+      "en": "Let's see. Roots, can we get a beat?",
+      "zh": "我看看。The Roots，可以給我們來段節奏嗎？",
+      "movie": "__cursor/assets/fallon-mick-off/movie/24.mp3",
+      "tts": "__cursor/assets/fallon-mick-off/tts/24.mp3",
+      "grammar": "1. 「Roots」指節目常駐樂團 The Roots；「can we get a beat?」是請樂團或 DJ「給一段節拍／伴奏」的道地說法。",
+      "vocab": [
+        {
+          "w": "beat",
+          "type": "n.",
+          "zh": "節拍、節奏伴奏",
+          "audio": "__cursor/assets/fallon-mick-off/tts/w-030.mp3"
+        }
+      ],
+      "highlights": [
+        "get a beat"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 25,
+      "start": 60.78,
+      "end": 61.62,
+      "clipStart": 60.7,
+      "clipEnd": 61.82,
+      "en": "Let's have a little Mick-off.",
+      "zh": "我們來一場小小的米克大戰吧。",
+      "movie": "__cursor/assets/fallon-mick-off/movie/25.mp3",
+      "tts": "__cursor/assets/fallon-mick-off/tts/25.mp3",
+      "grammar": "1. 「Let's have a little ...」在活動前加個「little」，讓邀約聽起來輕鬆好玩、沒壓力。",
+      "vocab": [],
+      "highlights": [
+        "little Mick-off"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 26,
+      "start": 62.9,
+      "end": 64.36,
+      "clipStart": 62.75,
+      "clipEnd": 64.44,
+      "en": "Let's just do that thing.",
+      "zh": "我們就做那個動作吧。",
+      "movie": "__cursor/assets/fallon-mick-off/movie/26.mp3",
+      "tts": "__cursor/assets/fallon-mick-off/tts/26.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 27,
+      "start": 64.44,
+      "end": 65.1,
+      "clipStart": 64.36,
+      "clipEnd": 65.3,
+      "en": "Let's do that.",
+      "zh": "就做那個。",
+      "movie": "__cursor/assets/fallon-mick-off/movie/27.mp3",
+      "tts": "__cursor/assets/fallon-mick-off/tts/27.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 28,
+      "start": 66.66,
+      "end": 67.74,
+      "clipStart": 66.51,
+      "clipEnd": 67.94,
+      "en": "Let's go like this.",
+      "zh": "我們這樣來。",
+      "movie": "__cursor/assets/fallon-mick-off/movie/28.mp3",
+      "tts": "__cursor/assets/fallon-mick-off/tts/28.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 29,
+      "start": 96.44,
+      "end": 97.6,
+      "clipStart": 96.29,
+      "clipEnd": 97.8,
+      "en": "That's good.",
+      "zh": "太棒了。",
+      "movie": "__cursor/assets/fallon-mick-off/movie/29.mp3",
+      "tts": "__cursor/assets/fallon-mick-off/tts/29.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    }
+  ]
+}

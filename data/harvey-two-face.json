@@ -1,0 +1,710 @@
+{
+  "id": "harvey-two-face",
+  "title": "哈維丹特變成雙面人",
+  "titleEn": "Harvey Dent Becomes Two-Face",
+  "film": "黑暗騎士 The Dark Knight",
+  "year": 2008,
+  "duration": "1:42",
+  "youtube": "https://www.youtube.com/watch?v=LA-WLsVopgM",
+  "youtubeId": "LA-WLsVopgM",
+  "youtubeShort": "https://youtu.be/LA-WLsVopgM",
+  "sourceTitle": "The Dark Knight (2008) 4K - Harvey Dent Becomes Two-Face | Movieclips",
+  "channel": "Movieclips",
+  "sentenceCount": 19,
+  "sentences": [
+    {
+      "id": 1,
+      "start": 0.1,
+      "end": 2.7,
+      "clipStart": 0,
+      "clipEnd": 2.9,
+      "en": "I just did what I do best.",
+      "zh": "我只是做了我最擅長的事。",
+      "grammar": "1. 「what I do best」是名詞子句，當 did 的受詞，意思是「我最擅長做的事」。\n2. just 放動詞前，帶點輕描淡寫、理所當然的語氣：「只不過是做了……」。",
+      "vocab": [
+        {
+          "w": "what I do best",
+          "type": "名詞子句",
+          "zh": "我最擅長的事",
+          "audio": "__cursor/assets/harvey-two-face/tts/w-001.mp3"
+        }
+      ],
+      "highlights": [
+        "what I do best"
+      ],
+      "cardId": null,
+      "card": null,
+      "movie": "__cursor/assets/harvey-two-face/movie/01.mp3",
+      "tts": "__cursor/assets/harvey-two-face/tts/01.mp3"
+    },
+    {
+      "id": 2,
+      "start": 2.75,
+      "end": 6.2,
+      "clipStart": 2.6,
+      "clipEnd": 6.4,
+      "en": "I took your little plan and I turned it on itself.",
+      "zh": "我拿走你的小計畫，讓它反過來吞噬自己。",
+      "grammar": "1. 「turn A on B」是「讓 A 反過來攻擊／對付 B」，「turn it on itself」就是「讓它反噬自己、自亂陣腳」。\n2. 「your little plan」裡的 little 帶有輕蔑、嘲諷的口氣，指「你那套小家子氣的計畫」。",
+      "vocab": [],
+      "highlights": [
+        "turned it on itself"
+      ],
+      "cardId": 1,
+      "card": {
+        "id": 1,
+        "cues": [
+          2
+        ],
+        "highlights": [
+          "turned it on itself"
+        ],
+        "items": [
+          {
+            "phrase": "turn ... on itself",
+            "type": "片語動詞",
+            "zh": "讓某事反噬自己、自相殘殺"
+          }
+        ],
+        "example": {
+          "en": "The rumor eventually turned on itself and ruined the person who started it.",
+          "zh": "這個謠言最後反噬自己，毀了當初散播它的人。"
+        },
+        "exampleTts": "__cursor/assets/harvey-two-face/tts/ex-01.mp3"
+      },
+      "movie": "__cursor/assets/harvey-two-face/movie/02.mp3",
+      "tts": "__cursor/assets/harvey-two-face/tts/02.mp3",
+      "explainAudio": "__cursor/assets/harvey-two-face/explain/card-01.mp3",
+      "explainDuration": 20
+    },
+    {
+      "id": 3,
+      "start": 6.45,
+      "end": 11.2,
+      "clipStart": 6.3,
+      "clipEnd": 11.4,
+      "en": "Look what I did to this city with a few drums of gas and a couple of bullets.",
+      "zh": "看看我只靠幾桶汽油和幾顆子彈，就把這座城市搞成什麼樣子。",
+      "grammar": "1. 「Look what ...」是口語省略 at 的用法（原為 Look at what ...），用來要對方看眼前的結果。\n2. drum 除了「鼓」，也指工業用的「圓桶、大油桶」，a few drums of gas 就是「幾大桶汽油」。\n3. 「a couple of」字面是「兩個」，口語常泛指「兩三個、幾個」，強調數量很少。",
+      "vocab": [
+        {
+          "w": "bullet",
+          "type": "n.",
+          "zh": "子彈",
+          "audio": "__cursor/assets/harvey-two-face/tts/w-005.mp3"
+        }
+      ],
+      "highlights": [
+        "drums of gas",
+        "a couple of bullets"
+      ],
+      "cardId": 2,
+      "card": {
+        "id": 2,
+        "cues": [
+          3
+        ],
+        "highlights": [
+          "drums of gas",
+          "a couple of bullets"
+        ],
+        "items": [
+          {
+            "phrase": "drum of gas",
+            "type": "名詞片語",
+            "zh": "一桶汽油（大油桶）"
+          },
+          {
+            "phrase": "a couple of",
+            "type": "數量片語",
+            "zh": "幾個、兩三個"
+          }
+        ],
+        "example": {
+          "en": "Give me a couple of minutes and I'll be right there.",
+          "zh": "等我幾分鐘，我馬上就到。"
+        },
+        "exampleTts": "__cursor/assets/harvey-two-face/tts/ex-02.mp3"
+      },
+      "movie": "__cursor/assets/harvey-two-face/movie/03.mp3",
+      "tts": "__cursor/assets/harvey-two-face/tts/03.mp3",
+      "explainAudio": "__cursor/assets/harvey-two-face/explain/card-02.mp3",
+      "explainDuration": 16
+    },
+    {
+      "id": 4,
+      "start": 13.3,
+      "end": 15.4,
+      "clipStart": 13.15,
+      "clipEnd": 15.6,
+      "en": "You know what I noticed?",
+      "zh": "你知道我發現了什麼嗎？",
+      "grammar": "1. 口語省略開頭 Do，完整為「Do you know what I noticed?」，常用來拋出一個觀察或論點。\n2. notice 指「注意到、察覺到」，用過去式 noticed 表示「我一直以來觀察到的事」。",
+      "vocab": [
+        {
+          "w": "notice",
+          "type": "v.",
+          "zh": "注意到、察覺",
+          "audio": "__cursor/assets/harvey-two-face/tts/w-006.mp3"
+        }
+      ],
+      "highlights": [
+        "what I noticed"
+      ],
+      "cardId": null,
+      "card": null,
+      "movie": "__cursor/assets/harvey-two-face/movie/04.mp3",
+      "tts": "__cursor/assets/harvey-two-face/tts/04.mp3"
+    },
+    {
+      "id": 5,
+      "start": 15.45,
+      "end": 18.9,
+      "clipStart": 15.3,
+      "clipEnd": 19.1,
+      "en": "Nobody panics when things go according to plan.",
+      "zh": "當事情照計畫走的時候，沒人會恐慌。",
+      "grammar": "1. panic 當動詞是「恐慌、驚慌失措」，第三人稱單數加 s 變 panics（注意過去式要加 k 變 panicked）。\n2. 「go according to plan」是超常見搭配，意思是「照計畫進行」，plan 前面習慣不加冠詞 the。",
+      "vocab": [],
+      "highlights": [
+        "panics",
+        "go according to plan"
+      ],
+      "cardId": 3,
+      "card": {
+        "id": 3,
+        "cues": [
+          5
+        ],
+        "highlights": [
+          "panics",
+          "go according to plan"
+        ],
+        "items": [
+          {
+            "phrase": "panic",
+            "type": "動詞",
+            "zh": "恐慌、驚慌失措"
+          },
+          {
+            "phrase": "go according to plan",
+            "type": "慣用片語",
+            "zh": "照計畫進行"
+          }
+        ],
+        "example": {
+          "en": "If everything goes according to plan, we'll launch next Monday.",
+          "zh": "如果一切照計畫進行，我們下週一就會上線。"
+        },
+        "exampleTts": "__cursor/assets/harvey-two-face/tts/ex-03.mp3"
+      },
+      "movie": "__cursor/assets/harvey-two-face/movie/05.mp3",
+      "tts": "__cursor/assets/harvey-two-face/tts/05.mp3",
+      "explainAudio": "__cursor/assets/harvey-two-face/explain/card-03.mp3",
+      "explainDuration": 19
+    },
+    {
+      "id": 6,
+      "start": 19.15,
+      "end": 21.45,
+      "clipStart": 19.0,
+      "clipEnd": 21.65,
+      "en": "Even if the plan is horrifying.",
+      "zh": "就算那個計畫再可怕也一樣。",
+      "grammar": "1. 「even if」引導讓步條件，意思是「就算、即使」，語氣比 if 更強調極端情況。\n2. horrifying 是「令人毛骨悚然的、可怕的」，形容事物本身很可怕（人感到恐懼則用 horrified）。",
+      "vocab": [],
+      "highlights": [
+        "Even if",
+        "horrifying"
+      ],
+      "cardId": 4,
+      "card": {
+        "id": 4,
+        "cues": [
+          6
+        ],
+        "highlights": [
+          "Even if",
+          "horrifying"
+        ],
+        "items": [
+          {
+            "phrase": "even if",
+            "type": "連接詞",
+            "zh": "就算、即使"
+          },
+          {
+            "phrase": "horrifying",
+            "type": "形容詞",
+            "zh": "極度可怕的"
+          }
+        ],
+        "example": {
+          "en": "Even if the news is horrifying, people deserve to know the truth.",
+          "zh": "就算消息再怎麼可怕，大家還是有權知道真相。"
+        },
+        "exampleTts": "__cursor/assets/harvey-two-face/tts/ex-04.mp3"
+      },
+      "movie": "__cursor/assets/harvey-two-face/movie/06.mp3",
+      "tts": "__cursor/assets/harvey-two-face/tts/06.mp3",
+      "explainAudio": "__cursor/assets/harvey-two-face/explain/card-04.mp3",
+      "explainDuration": 17
+    },
+    {
+      "id": 7,
+      "start": 21.5,
+      "end": 26.45,
+      "clipStart": 21.35,
+      "clipEnd": 26.65,
+      "en": "If, tomorrow, I tell the press that, like, a gang banger will get shot,",
+      "zh": "如果我明天跟媒體說，比如有個幫派分子會被槍殺，",
+      "grammar": "1. 「the press」指「新聞界、媒體記者」。\n2. 中間穿插的 like 是美式口語填充詞，意思是「比如說、像是」，讓語氣顯得隨意不在乎。\n3. 「get shot」是「被開槍打中／被槍殺」，口語常用 get + 過去分詞代替 be 動詞表被動。",
+      "vocab": [
+        {
+          "w": "gang banger",
+          "type": "n.",
+          "zh": "幫派分子、黑道混混",
+          "audio": "__cursor/assets/harvey-two-face/tts/w-012.mp3"
+        }
+      ],
+      "highlights": [
+        "the press",
+        "gang banger",
+        "get shot"
+      ],
+      "cardId": 5,
+      "card": {
+        "id": 5,
+        "cues": [
+          7
+        ],
+        "highlights": [
+          "the press",
+          "gang banger",
+          "get shot"
+        ],
+        "items": [
+          {
+            "phrase": "the press",
+            "type": "名詞",
+            "zh": "新聞界、媒體"
+          },
+          {
+            "phrase": "get shot",
+            "type": "被動片語",
+            "zh": "中槍、被槍殺"
+          }
+        ],
+        "example": {
+          "en": "The mayor refused to speak to the press after the scandal broke.",
+          "zh": "醜聞爆發後，市長拒絕向媒體發言。"
+        },
+        "exampleTts": "__cursor/assets/harvey-two-face/tts/ex-05.mp3"
+      },
+      "movie": "__cursor/assets/harvey-two-face/movie/07.mp3",
+      "tts": "__cursor/assets/harvey-two-face/tts/07.mp3",
+      "explainAudio": "__cursor/assets/harvey-two-face/explain/card-05.mp3",
+      "explainDuration": 15
+    },
+    {
+      "id": 8,
+      "start": 26.5,
+      "end": 29.9,
+      "clipStart": 26.35,
+      "clipEnd": 30.1,
+      "en": "or a truckload of soldiers will be blown up,",
+      "zh": "或者一整卡車的士兵會被炸飛，",
+      "grammar": "1. 「a truckload of + 複數名詞」意思是「一卡車的……」，口語也可誇飾形容「一大堆」。\n2. 「blow up」是「炸毀、爆炸」，被動式「will be blown up」就是「會被炸飛／炸死」。",
+      "vocab": [],
+      "highlights": [
+        "truckload",
+        "blown up"
+      ],
+      "cardId": 6,
+      "card": {
+        "id": 6,
+        "cues": [
+          8
+        ],
+        "highlights": [
+          "truckload",
+          "blown up"
+        ],
+        "items": [
+          {
+            "phrase": "a truckload of",
+            "type": "數量片語",
+            "zh": "一卡車的；一大堆的"
+          },
+          {
+            "phrase": "be blown up",
+            "type": "片語動詞被動",
+            "zh": "被炸毀、被炸飛"
+          }
+        ],
+        "example": {
+          "en": "The old bridge had to be blown up to make room for a new one.",
+          "zh": "那座舊橋必須被爆破拆除，才能空出地方蓋新橋。"
+        },
+        "exampleTts": "__cursor/assets/harvey-two-face/tts/ex-06.mp3"
+      },
+      "movie": "__cursor/assets/harvey-two-face/movie/08.mp3",
+      "tts": "__cursor/assets/harvey-two-face/tts/08.mp3",
+      "explainAudio": "__cursor/assets/harvey-two-face/explain/card-06.mp3",
+      "explainDuration": 16
+    },
+    {
+      "id": 9,
+      "start": 30.45,
+      "end": 35.4,
+      "clipStart": 30.3,
+      "clipEnd": 35.6,
+      "en": "nobody panics, because it's all part of the plan.",
+      "zh": "沒有人會恐慌，因為這全都是計畫的一部分。",
+      "grammar": "1. 「all part of the plan」意思是「全都在計畫之中、全是計畫的一部分」，all 放前面加強「統統都是」的語氣。\n2. 這句呼應前面第 5 句的 nobody panics，形成強烈的節奏與對比。",
+      "vocab": [
+        {
+          "w": "part of the plan",
+          "type": "片語",
+          "zh": "計畫的一部分",
+          "audio": "__cursor/assets/harvey-two-face/tts/w-016.mp3"
+        }
+      ],
+      "highlights": [
+        "all part of the plan"
+      ],
+      "cardId": null,
+      "card": null,
+      "movie": "__cursor/assets/harvey-two-face/movie/09.mp3",
+      "tts": "__cursor/assets/harvey-two-face/tts/09.mp3"
+    },
+    {
+      "id": 10,
+      "start": 35.5,
+      "end": 40.2,
+      "clipStart": 35.35,
+      "clipEnd": 40.4,
+      "en": "But when I say that one little old mayor will die,",
+      "zh": "但只要我一說，某個小小老市長會死，",
+      "grammar": "1. 「little old + 名詞」是英文口語常見的修飾用法，帶點裝無辜、輕描淡寫或諷刺的語氣，故意把「市長」講得微不足道。\n2. mayor 是「市長」，注意發音接近 /ˈmeɪ.ɚ/，不是 mare（母馬）的拼法。",
+      "vocab": [
+        {
+          "w": "little old",
+          "type": "口語修飾",
+          "zh": "小小的、微不足道的（常帶反諷）",
+          "audio": "__cursor/assets/harvey-two-face/tts/w-017.mp3"
+        },
+        {
+          "w": "mayor",
+          "type": "n.",
+          "zh": "市長",
+          "audio": "__cursor/assets/harvey-two-face/tts/w-018.mp3"
+        }
+      ],
+      "highlights": [
+        "one little old mayor"
+      ],
+      "cardId": null,
+      "card": null,
+      "movie": "__cursor/assets/harvey-two-face/movie/10.mp3",
+      "tts": "__cursor/assets/harvey-two-face/tts/10.mp3"
+    },
+    {
+      "id": 11,
+      "start": 40.3,
+      "end": 42.4,
+      "clipStart": 40.15,
+      "clipEnd": 42.6,
+      "en": "well, then everyone loses their minds!",
+      "zh": "好啦，那大家就全都發瘋了！",
+      "grammar": "1. 「lose one's mind」是超道地慣用語，意思是「發瘋、失去理智、徹底抓狂」。\n2. 主詞 everyone 文法上視為單數，所以動詞用 loses，但後面代名詞在現代美式口語常接 their，成為經典迷因名句「everyone loses their minds」。",
+      "vocab": [],
+      "highlights": [
+        "loses their minds"
+      ],
+      "cardId": 7,
+      "card": {
+        "id": 7,
+        "cues": [
+          11
+        ],
+        "highlights": [
+          "loses their minds"
+        ],
+        "items": [
+          {
+            "phrase": "lose one's mind",
+            "type": "慣用語",
+            "zh": "發瘋、徹底抓狂、失去理智"
+          }
+        ],
+        "example": {
+          "en": "Fans completely lost their minds when the band played a surprise encore.",
+          "zh": "樂團突然加碼安可時，歌迷全都嗨到瘋掉了。"
+        },
+        "exampleTts": "__cursor/assets/harvey-two-face/tts/ex-07.mp3"
+      },
+      "movie": "__cursor/assets/harvey-two-face/movie/11.mp3",
+      "tts": "__cursor/assets/harvey-two-face/tts/11.mp3",
+      "explainAudio": "__cursor/assets/harvey-two-face/explain/card-07.mp3",
+      "explainDuration": 17
+    },
+    {
+      "id": 12,
+      "start": 46.35,
+      "end": 48.6,
+      "clipStart": 46.2,
+      "clipEnd": 48.8,
+      "en": "Introduce a little anarchy.",
+      "zh": "注入一點無政府狀態。",
+      "grammar": "1. introduce 除了「介紹人」，在正式或論述語氣裡也常當「引進、導入、注入（某種元素或制度）」。\n2. anarchy 是不可數名詞，指「無政府狀態、混亂失序」，重音在第一音節 /ˈæn.ɚ.ki/。",
+      "vocab": [],
+      "highlights": [
+        "Introduce",
+        "anarchy"
+      ],
+      "cardId": 8,
+      "card": {
+        "id": 8,
+        "cues": [
+          12
+        ],
+        "highlights": [
+          "Introduce",
+          "anarchy"
+        ],
+        "items": [
+          {
+            "phrase": "introduce",
+            "type": "動詞",
+            "zh": "導入、引進、注入"
+          },
+          {
+            "phrase": "anarchy",
+            "type": "名詞",
+            "zh": "無政府狀態、混亂失序"
+          }
+        ],
+        "example": {
+          "en": "Without clear rules, the classroom quickly descended into anarchy.",
+          "zh": "沒有明確的規矩，教室很快就陷入一片失序。"
+        },
+        "exampleTts": "__cursor/assets/harvey-two-face/tts/ex-08.mp3"
+      },
+      "movie": "__cursor/assets/harvey-two-face/movie/12.mp3",
+      "tts": "__cursor/assets/harvey-two-face/tts/12.mp3",
+      "explainAudio": "__cursor/assets/harvey-two-face/explain/card-08.mp3",
+      "explainDuration": 17
+    },
+    {
+      "id": 13,
+      "start": 50.65,
+      "end": 57,
+      "clipStart": 50.5,
+      "clipEnd": 57.2,
+      "en": "Upset the established order, and everything becomes chaos.",
+      "zh": "打亂既有的秩序，一切就會陷入混亂。",
+      "grammar": "1. 「祈使句 + and + 結果句」等於「只要你……，就會……」。\n2. upset 當動詞除了「讓某人難過」，更是「打亂、推翻（秩序、計畫、局勢）」的意思。\n3. 「the established order」是固定搭配，指「既有的秩序／體制」；chaos 是「混亂、無序」，注意發音是 /ˈkeɪ.ɑːs/。",
+      "vocab": [],
+      "highlights": [
+        "Upset",
+        "established order",
+        "chaos"
+      ],
+      "cardId": 9,
+      "card": {
+        "id": 9,
+        "cues": [
+          13
+        ],
+        "highlights": [
+          "Upset",
+          "established order",
+          "chaos"
+        ],
+        "items": [
+          {
+            "phrase": "upset",
+            "type": "動詞",
+            "zh": "打亂、推翻（秩序或平衡）"
+          },
+          {
+            "phrase": "established order",
+            "type": "名詞片語",
+            "zh": "既有秩序、既定體制"
+          },
+          {
+            "phrase": "chaos",
+            "type": "名詞",
+            "zh": "混亂、無序"
+          }
+        ],
+        "example": {
+          "en": "The sudden strike upset the city's transit schedule and caused total chaos.",
+          "zh": "突如其來的罷工打亂了城市的交通班表，造成一片大亂。"
+        },
+        "exampleTts": "__cursor/assets/harvey-two-face/tts/ex-09.mp3"
+      },
+      "movie": "__cursor/assets/harvey-two-face/movie/13.mp3",
+      "tts": "__cursor/assets/harvey-two-face/tts/13.mp3",
+      "explainAudio": "__cursor/assets/harvey-two-face/explain/card-09.mp3",
+      "explainDuration": 22
+    },
+    {
+      "id": 14,
+      "start": 59.3,
+      "end": 61.4,
+      "clipStart": 59.15,
+      "clipEnd": 61.6,
+      "en": "I'm an agent of chaos.",
+      "zh": "我是混亂的化身。",
+      "grammar": "1. agent 除了「特務、經紀人」，在「an agent of + 抽象名詞」裡指「推動／帶來某種力量的人或媒介」，例如 an agent of change（變革的推手）、an agent of chaos（混亂的化身／推手）。",
+      "vocab": [],
+      "highlights": [
+        "agent of chaos"
+      ],
+      "cardId": 10,
+      "card": {
+        "id": 10,
+        "cues": [
+          14
+        ],
+        "highlights": [
+          "agent of chaos"
+        ],
+        "items": [
+          {
+            "phrase": "agent of ...",
+            "type": "名詞片語",
+            "zh": "……的推手、……的化身"
+          }
+        ],
+        "example": {
+          "en": "She saw herself as an agent of change within the company.",
+          "zh": "她把自己視為公司裡推動變革的力量。"
+        },
+        "exampleTts": "__cursor/assets/harvey-two-face/tts/ex-10.mp3"
+      },
+      "movie": "__cursor/assets/harvey-two-face/movie/14.mp3",
+      "tts": "__cursor/assets/harvey-two-face/tts/14.mp3",
+      "explainAudio": "__cursor/assets/harvey-two-face/explain/card-10.mp3",
+      "explainDuration": 16
+    },
+    {
+      "id": 15,
+      "start": 62.3,
+      "end": 66.3,
+      "clipStart": 62.15,
+      "clipEnd": 66.5,
+      "en": "Oh, and you know the thing about chaos?",
+      "zh": "對了，你知道混亂最妙的地方是什麼嗎？",
+      "grammar": "1. 「the thing about X」是口語超常用的引導說法，意思是「關於 X 的重點／特點／迷人之處」，後面通常會接著揭曉答案（下一句 It's fair.）。",
+      "vocab": [
+        {
+          "w": "the thing about",
+          "type": "口語片語",
+          "zh": "關於……的重點／特質",
+          "audio": "__cursor/assets/harvey-two-face/tts/w-026.mp3"
+        }
+      ],
+      "highlights": [
+        "the thing about"
+      ],
+      "cardId": null,
+      "card": null,
+      "movie": "__cursor/assets/harvey-two-face/movie/15.mp3",
+      "tts": "__cursor/assets/harvey-two-face/tts/15.mp3"
+    },
+    {
+      "id": 16,
+      "start": 66.9,
+      "end": 68.1,
+      "clipStart": 66.75,
+      "clipEnd": 68.3,
+      "en": "It's fair.",
+      "zh": "它是公平的。",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true,
+      "movie": "__cursor/assets/harvey-two-face/movie/16.mp3",
+      "tts": "__cursor/assets/harvey-two-face/tts/16.mp3"
+    },
+    {
+      "id": 17,
+      "start": 77.75,
+      "end": 79,
+      "clipStart": 77.6,
+      "clipEnd": 79.2,
+      "en": "You live.",
+      "zh": "你活。",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true,
+      "movie": "__cursor/assets/harvey-two-face/movie/17.mp3",
+      "tts": "__cursor/assets/harvey-two-face/tts/17.mp3"
+    },
+    {
+      "id": 18,
+      "start": 81.5,
+      "end": 83,
+      "clipStart": 81.35,
+      "clipEnd": 83.2,
+      "en": "You die.",
+      "zh": "你死。",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true,
+      "movie": "__cursor/assets/harvey-two-face/movie/18.mp3",
+      "tts": "__cursor/assets/harvey-two-face/tts/18.mp3"
+    },
+    {
+      "id": 19,
+      "start": 84,
+      "end": 86.2,
+      "clipStart": 83.85,
+      "clipEnd": 86.4,
+      "en": "Now we're talking.",
+      "zh": "這才像話嘛。",
+      "grammar": "1. 「Now we're talking!」是美式口語慣用語，字面是「現在我們才在講話」，實際意思是「這才像話！／這就對了！／這才夠意思！」，用來表示對方終於說到或做到令你滿意的事。",
+      "vocab": [],
+      "highlights": [
+        "Now we're talking"
+      ],
+      "cardId": 11,
+      "card": {
+        "id": 11,
+        "cues": [
+          19
+        ],
+        "highlights": [
+          "Now we're talking"
+        ],
+        "items": [
+          {
+            "phrase": "Now we're talking!",
+            "type": "口語慣用語",
+            "zh": "這才像話！這就對了！"
+          }
+        ],
+        "example": {
+          "en": "A free upgrade to business class? Now we're talking!",
+          "zh": "免費升等商務艙？這才像話嘛！"
+        },
+        "exampleTts": "__cursor/assets/harvey-two-face/tts/ex-11.mp3"
+      },
+      "movie": "__cursor/assets/harvey-two-face/movie/19.mp3",
+      "tts": "__cursor/assets/harvey-two-face/tts/19.mp3",
+      "explainAudio": "__cursor/assets/harvey-two-face/explain/card-11.mp3",
+      "explainDuration": 14
+    }
+  ]
+}

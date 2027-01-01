@@ -1,0 +1,880 @@
+{
+  "id": "why-so-serious",
+  "title": "小丑的疤痕故事",
+  "titleEn": "Why So Serious?",
+  "film": "黑暗騎士 The Dark Knight",
+  "year": 2008,
+  "duration": "2:16",
+  "youtube": "https://www.youtube.com/watch?v=zeUsI-duhgc",
+  "youtubeId": "zeUsI-duhgc",
+  "youtubeShort": "https://youtu.be/zeUsI-duhgc",
+  "sourceTitle": "The Dark Knight (2008) 4K - Why So Serious? | Movieclips",
+  "channel": "Movieclips",
+  "sentenceCount": 26,
+  "sentences": [
+    {
+      "id": 1,
+      "start": 0.66,
+      "end": 3.1,
+      "clipStart": 0.46,
+      "clipEnd": 3.21,
+      "en": "Yo, Gambol, somebody here for you.",
+      "zh": "喂，甘博，有人找你。",
+      "movie": "__cursor/assets/why-so-serious/movie/01.mp3",
+      "tts": "__cursor/assets/why-so-serious/tts/01.mp3",
+      "grammar": "1. 「Yo」是很隨性的打招呼，類似「喂、嘿」，多用於熟人之間。\n2. 「somebody here for you」是「有人來找你」，here 表示人已經到了現場。",
+      "vocab": [
+        {
+          "w": "somebody here for you",
+          "type": "phr.",
+          "zh": "有人來找你",
+          "audio": "__cursor/assets/why-so-serious/tts/w-001.mp3"
+        }
+      ],
+      "highlights": [
+        "somebody here for you"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 2,
+      "start": 3.32,
+      "end": 4.6,
+      "clipStart": 3.21,
+      "clipEnd": 4.71,
+      "en": "They say they've just killed the Joker.",
+      "zh": "他們說他們剛剛殺了小丑。",
+      "movie": "__cursor/assets/why-so-serious/movie/02.mp3",
+      "tts": "__cursor/assets/why-so-serious/tts/02.mp3",
+      "grammar": "1. 「they've just killed」用現在完成式加上 just，表示「剛剛才做完」某件事，結果和現在有關。\n2. 「They say (that) ...」用來轉述別人的說法，後面的 that 可以省略。",
+      "vocab": [
+        {
+          "w": "kill",
+          "type": "v.",
+          "zh": "殺",
+          "audio": "__cursor/assets/why-so-serious/tts/w-003.mp3"
+        }
+      ],
+      "highlights": [
+        "they've just killed"
+      ],
+      "cardId": 1,
+      "card": {
+        "id": 1,
+        "cues": [
+          2
+        ],
+        "highlights": [
+          "they've just killed"
+        ],
+        "items": [
+          {
+            "phrase": "have/has + just + 動詞第三態",
+            "type": "必考文法",
+            "zh": "剛剛才……"
+          }
+        ],
+        "example": {
+          "en": "I've just finished my homework.",
+          "zh": "我剛寫完作業。"
+        },
+        "exampleTts": "__cursor/assets/why-so-serious/tts/ex-01.mp3"
+      },
+      "explainAudio": "__cursor/assets/why-so-serious/explain/card-01.mp3",
+      "explainDuration": 18
+    },
+    {
+      "id": 3,
+      "start": 4.82,
+      "end": 5.7,
+      "clipStart": 4.71,
+      "clipEnd": 6.3,
+      "en": "They brought the body.",
+      "zh": "他們把屍體帶來了。",
+      "movie": "__cursor/assets/why-so-serious/movie/03.mp3",
+      "tts": "__cursor/assets/why-so-serious/tts/03.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 4,
+      "start": 22.96,
+      "end": 25.7,
+      "clipStart": 22.76,
+      "clipEnd": 26.3,
+      "en": "So, dead, that's 500.",
+      "zh": "所以，死的，那就是五百。",
+      "movie": "__cursor/assets/why-so-serious/movie/04.mp3",
+      "tts": "__cursor/assets/why-so-serious/tts/04.mp3",
+      "grammar": "1. 「So, dead, that's 500.」是省略句，完整意思是「如果是死的，賞金就是五百」。\n2. 「that's + 數字」常用來報價，意思是「那就是……」。",
+      "vocab": [
+        {
+          "w": "dead",
+          "type": "adj.",
+          "zh": "死的",
+          "audio": "__cursor/assets/why-so-serious/tts/w-004.mp3"
+        },
+        {
+          "w": "alive",
+          "type": "adj.",
+          "zh": "活的",
+          "audio": "__cursor/assets/why-so-serious/tts/w-005.mp3"
+        }
+      ],
+      "highlights": [
+        "that's 500"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 5,
+      "start": 27.32,
+      "end": 29.6,
+      "clipStart": 27.12,
+      "clipEnd": 30.2,
+      "en": "How about alive? Hmm?",
+      "zh": "那活的呢？嗯？",
+      "movie": "__cursor/assets/why-so-serious/movie/05.mp3",
+      "tts": "__cursor/assets/why-so-serious/tts/05.mp3",
+      "grammar": "1. 「How about + 名詞／V-ing?」用來提出另一個選項或反問，意思是「那……呢？」。\n2. 「Hmm?」是等對方回答的語氣詞，帶點挑釁。",
+      "vocab": [
+        {
+          "w": "How about ...?",
+          "type": "phr.",
+          "zh": "那……呢？",
+          "audio": "__cursor/assets/why-so-serious/tts/w-006.mp3"
+        }
+      ],
+      "highlights": [
+        "How about alive"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 6,
+      "start": 32.2,
+      "end": 34.6,
+      "clipStart": 32.0,
+      "clipEnd": 35.2,
+      "en": "You want to know how I got these scars?",
+      "zh": "想知道我這些疤是怎麼來的嗎？",
+      "movie": "__cursor/assets/why-so-serious/movie/06.mp3",
+      "tts": "__cursor/assets/why-so-serious/tts/06.mp3",
+      "grammar": "1. 「Do you want to know ...?」在口語裡常省略 Do，直接說「You want to know ...?」，用升調變成問句。\n2. 「how I got these scars」是間接問句，語序用「疑問詞＋主詞＋動詞」，不是 how did I get。",
+      "vocab": [
+        {
+          "w": "scar",
+          "type": "n.",
+          "zh": "疤痕",
+          "audio": "__cursor/assets/why-so-serious/tts/w-007.mp3"
+        }
+      ],
+      "highlights": [
+        "how I got these scars"
+      ],
+      "cardId": 2,
+      "card": {
+        "id": 2,
+        "cues": [
+          6
+        ],
+        "highlights": [
+          "how I got these scars"
+        ],
+        "items": [
+          {
+            "phrase": "how + 主詞 + 動詞（間接問句）",
+            "type": "必考文法",
+            "zh": "……是怎麼……的"
+          }
+        ],
+        "example": {
+          "en": "Do you know how she got this job?",
+          "zh": "你知道她是怎麼得到這份工作的嗎？"
+        },
+        "exampleTts": "__cursor/assets/why-so-serious/tts/ex-02.mp3"
+      },
+      "explainAudio": "__cursor/assets/why-so-serious/explain/card-02.mp3",
+      "explainDuration": 19
+    },
+    {
+      "id": 7,
+      "start": 37.7,
+      "end": 39.9,
+      "clipStart": 37.5,
+      "clipEnd": 40.45,
+      "en": "My father was...",
+      "zh": "我父親是……",
+      "movie": "__cursor/assets/why-so-serious/movie/07.mp3",
+      "tts": "__cursor/assets/why-so-serious/tts/07.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 8,
+      "start": 40.5,
+      "end": 43.6,
+      "clipStart": 40.3,
+      "clipEnd": 44.2,
+      "en": "a drinker and a fiend.",
+      "zh": "一個酒鬼，一個惡魔。",
+      "movie": "__cursor/assets/why-so-serious/movie/08.mp3",
+      "tts": "__cursor/assets/why-so-serious/tts/08.mp3",
+      "grammar": "1. 「a drinker」指愛喝酒的人、酒鬼，動詞 drink 加 -er 變成「做這件事的人」。\n2. 「fiend」原指惡魔，也可以指沉迷某件事的人，例如 a coffee fiend 是咖啡迷。",
+      "vocab": [
+        {
+          "w": "drinker",
+          "type": "n.",
+          "zh": "酒鬼",
+          "audio": "__cursor/assets/why-so-serious/tts/w-008.mp3"
+        },
+        {
+          "w": "fiend",
+          "type": "n.",
+          "zh": "惡魔；沉迷某事的人",
+          "audio": "__cursor/assets/why-so-serious/tts/w-009.mp3"
+        }
+      ],
+      "highlights": [
+        "a drinker",
+        "a fiend"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 9,
+      "start": 44.52,
+      "end": 48.4,
+      "clipStart": 44.32,
+      "clipEnd": 49.0,
+      "en": "And one night, he goes off crazier than usual.",
+      "zh": "有一天晚上，他發作得比平常更瘋。",
+      "movie": "__cursor/assets/why-so-serious/movie/09.mp3",
+      "tts": "__cursor/assets/why-so-serious/tts/09.mp3",
+      "grammar": "1. 「go off」在這裡是突然發脾氣、情緒失控的意思。\n2. 「crazier than usual」是比較級，「比平常更瘋」；講故事時用現在式 he goes off，讓畫面更有臨場感。",
+      "vocab": [
+        {
+          "w": "crazier than usual",
+          "type": "phr.",
+          "zh": "比平常更瘋",
+          "audio": "__cursor/assets/why-so-serious/tts/w-011.mp3"
+        }
+      ],
+      "highlights": [
+        "goes off",
+        "crazier than usual"
+      ],
+      "cardId": 3,
+      "card": {
+        "id": 3,
+        "cues": [
+          9
+        ],
+        "highlights": [
+          "goes off",
+          "crazier than usual"
+        ],
+        "items": [
+          {
+            "phrase": "go off",
+            "type": "片語動詞",
+            "zh": "突然發脾氣、失控"
+          },
+          {
+            "phrase": "比較級 + than usual",
+            "type": "必考文法",
+            "zh": "比平常更……"
+          }
+        ],
+        "example": {
+          "en": "He went off when I mentioned the money.",
+          "zh": "我一提到那筆錢，他就發火了。"
+        },
+        "exampleTts": "__cursor/assets/why-so-serious/tts/ex-03.mp3"
+      },
+      "explainAudio": "__cursor/assets/why-so-serious/explain/card-03.mp3",
+      "explainDuration": 19
+    },
+    {
+      "id": 10,
+      "start": 49.36,
+      "end": 51.7,
+      "clipStart": 49.16,
+      "clipEnd": 52.19,
+      "en": "Mommy gets the kitchen knife to defend herself.",
+      "zh": "媽媽拿起菜刀保護自己。",
+      "movie": "__cursor/assets/why-so-serious/movie/10.mp3",
+      "tts": "__cursor/assets/why-so-serious/tts/10.mp3",
+      "grammar": "1. 「to defend herself」是不定詞表目的，意思是「為了保護自己」。\n2. 「herself」是反身代名詞，表示動作回到主詞自己身上。",
+      "vocab": [
+        {
+          "w": "kitchen knife",
+          "type": "n.",
+          "zh": "菜刀",
+          "audio": "__cursor/assets/why-so-serious/tts/w-012.mp3"
+        }
+      ],
+      "highlights": [
+        "defend herself"
+      ],
+      "cardId": 4,
+      "card": {
+        "id": 4,
+        "cues": [
+          10
+        ],
+        "highlights": [
+          "defend herself"
+        ],
+        "items": [
+          {
+            "phrase": "to + 動詞原形（表目的）",
+            "type": "必考文法",
+            "zh": "為了……"
+          },
+          {
+            "phrase": "defend oneself",
+            "type": "片語",
+            "zh": "自衛、保護自己"
+          }
+        ],
+        "example": {
+          "en": "She learned karate to defend herself.",
+          "zh": "她學空手道來保護自己。"
+        },
+        "exampleTts": "__cursor/assets/why-so-serious/tts/ex-04.mp3"
+      },
+      "explainAudio": "__cursor/assets/why-so-serious/explain/card-04.mp3",
+      "explainDuration": 16
+    },
+    {
+      "id": 11,
+      "start": 52.24,
+      "end": 53.4,
+      "clipStart": 52.04,
+      "clipEnd": 53.95,
+      "en": "He doesn't like that.",
+      "zh": "他不喜歡這樣。",
+      "movie": "__cursor/assets/why-so-serious/movie/11.mp3",
+      "tts": "__cursor/assets/why-so-serious/tts/11.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 12,
+      "start": 54,
+      "end": 56.3,
+      "clipStart": 53.8,
+      "clipEnd": 56.9,
+      "en": "Not one bit.",
+      "zh": "一點也不喜歡。",
+      "movie": "__cursor/assets/why-so-serious/movie/12.mp3",
+      "tts": "__cursor/assets/why-so-serious/tts/12.mp3",
+      "grammar": "1. 「Not one bit.」是加強語氣的否定，意思是「一點也不」，常用來回答或補充前一句。\n2. 前面省略了 He doesn't like that，只留下強調的部分。",
+      "vocab": [],
+      "highlights": [
+        "Not one bit"
+      ],
+      "cardId": 5,
+      "card": {
+        "id": 5,
+        "cues": [
+          12
+        ],
+        "highlights": [
+          "Not one bit"
+        ],
+        "items": [
+          {
+            "phrase": "not one bit",
+            "type": "強調慣用語",
+            "zh": "一點也不"
+          }
+        ],
+        "example": {
+          "en": "I'm not one bit tired.",
+          "zh": "我一點也不累。"
+        },
+        "exampleTts": "__cursor/assets/why-so-serious/tts/ex-05.mp3"
+      },
+      "explainAudio": "__cursor/assets/why-so-serious/explain/card-05.mp3",
+      "explainDuration": 13
+    },
+    {
+      "id": 13,
+      "start": 57.52,
+      "end": 62.2,
+      "clipStart": 57.32,
+      "clipEnd": 62.51,
+      "en": "So, me watching, he takes the knife to her,",
+      "zh": "所以，我就在旁邊看著，他拿刀對付她，",
+      "movie": "__cursor/assets/why-so-serious/movie/13.mp3",
+      "tts": "__cursor/assets/why-so-serious/tts/13.mp3",
+      "grammar": "1. 「me watching」是獨立的描述，意思是「我就在旁邊看著」，口語裡用受格 me 代替 I。\n2. 「take the knife to someone」是拿刀對某人下手、傷害某人。",
+      "vocab": [
+        {
+          "w": "take a knife to ...",
+          "type": "phr.",
+          "zh": "拿刀對……下手",
+          "audio": "__cursor/assets/why-so-serious/tts/w-015.mp3"
+        }
+      ],
+      "highlights": [
+        "me watching",
+        "takes the knife to her"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 14,
+      "start": 62.56,
+      "end": 64.3,
+      "clipStart": 62.36,
+      "clipEnd": 64.9,
+      "en": "laughing while he does it.",
+      "zh": "一邊動手一邊笑。",
+      "movie": "__cursor/assets/why-so-serious/movie/14.mp3",
+      "tts": "__cursor/assets/why-so-serious/tts/14.mp3",
+      "grammar": "1. 「laughing while he does it」是分詞構句，laughing 的主詞就是 he，表示「他一邊笑一邊做」。\n2. 「while + 子句」表示兩個動作同時發生，「當……的時候」。",
+      "vocab": [
+        {
+          "w": "while",
+          "type": "conj.",
+          "zh": "當……的時候；一邊……一邊",
+          "audio": "__cursor/assets/why-so-serious/tts/w-016.mp3"
+        }
+      ],
+      "highlights": [
+        "laughing while he does it"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 15,
+      "start": 64.96,
+      "end": 71.8,
+      "clipStart": 64.76,
+      "clipEnd": 72.11,
+      "en": "He turns to me and he says, \"Why so serious?\"",
+      "zh": "他轉過來看著我說：「幹嘛這麼嚴肅？」",
+      "movie": "__cursor/assets/why-so-serious/movie/15.mp3",
+      "tts": "__cursor/assets/why-so-serious/tts/15.mp3",
+      "grammar": "1. 「turn to someone」是轉身面向某人。\n2. 「Why so serious?」省略了 are you，完整是 Why are you so serious?，意思是「幹嘛這麼嚴肅？」",
+      "vocab": [
+        {
+          "w": "serious",
+          "type": "adj.",
+          "zh": "嚴肅的",
+          "audio": "__cursor/assets/why-so-serious/tts/w-018.mp3"
+        }
+      ],
+      "highlights": [
+        "turns to me",
+        "Why so serious"
+      ],
+      "cardId": 6,
+      "card": {
+        "id": 6,
+        "cues": [
+          15
+        ],
+        "highlights": [
+          "turns to me",
+          "Why so serious"
+        ],
+        "items": [
+          {
+            "phrase": "Why so + 形容詞?",
+            "type": "口語句型",
+            "zh": "幹嘛這麼……？"
+          },
+          {
+            "phrase": "turn to someone",
+            "type": "片語動詞",
+            "zh": "轉向某人"
+          }
+        ],
+        "example": {
+          "en": "Why so quiet today?",
+          "zh": "今天怎麼這麼安靜？"
+        },
+        "exampleTts": "__cursor/assets/why-so-serious/tts/ex-06.mp3"
+      },
+      "explainAudio": "__cursor/assets/why-so-serious/explain/card-06.mp3",
+      "explainDuration": 18
+    },
+    {
+      "id": 16,
+      "start": 72.16,
+      "end": 74.2,
+      "clipStart": 71.96,
+      "clipEnd": 74.34,
+      "en": "He comes at me with the knife.",
+      "zh": "他拿著刀朝我逼過來。",
+      "movie": "__cursor/assets/why-so-serious/movie/16.mp3",
+      "tts": "__cursor/assets/why-so-serious/tts/16.mp3",
+      "grammar": "1. 「come at someone」是朝某人逼近、衝過來，通常帶有攻擊的意味。\n2. 「with the knife」表示「帶著刀、拿著刀」。",
+      "vocab": [],
+      "highlights": [
+        "comes at me"
+      ],
+      "cardId": 7,
+      "card": {
+        "id": 7,
+        "cues": [
+          16
+        ],
+        "highlights": [
+          "comes at me"
+        ],
+        "items": [
+          {
+            "phrase": "come at someone",
+            "type": "片語動詞",
+            "zh": "朝某人逼近（帶攻擊意味）"
+          }
+        ],
+        "example": {
+          "en": "The dog came at me, barking loudly.",
+          "zh": "那隻狗大聲吠叫著朝我衝過來。"
+        },
+        "exampleTts": "__cursor/assets/why-so-serious/tts/ex-07.mp3"
+      },
+      "explainAudio": "__cursor/assets/why-so-serious/explain/card-07.mp3",
+      "explainDuration": 15
+    },
+    {
+      "id": 17,
+      "start": 74.48,
+      "end": 77.6,
+      "clipStart": 74.34,
+      "clipEnd": 78.2,
+      "en": "\"Why so serious?\"",
+      "zh": "「幹嘛這麼嚴肅？」",
+      "movie": "__cursor/assets/why-so-serious/movie/17.mp3",
+      "tts": "__cursor/assets/why-so-serious/tts/17.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 18,
+      "start": 78.56,
+      "end": 81.2,
+      "clipStart": 78.36,
+      "clipEnd": 81.8,
+      "en": "He sticks the blade in my mouth.",
+      "zh": "他把刀刃塞進我嘴裡。",
+      "movie": "__cursor/assets/why-so-serious/movie/18.mp3",
+      "tts": "__cursor/assets/why-so-serious/tts/18.mp3",
+      "grammar": "1. 「stick A in B」是把 A 塞進、插進 B 裡面。\n2. 「blade」是刀刃，和 knife（整把刀）不同。",
+      "vocab": [
+        {
+          "w": "stick ... in ...",
+          "type": "phr.",
+          "zh": "把……塞進……",
+          "audio": "__cursor/assets/why-so-serious/tts/w-020.mp3"
+        },
+        {
+          "w": "blade",
+          "type": "n.",
+          "zh": "刀刃",
+          "audio": "__cursor/assets/why-so-serious/tts/w-021.mp3"
+        }
+      ],
+      "highlights": [
+        "sticks the blade in my mouth"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 19,
+      "start": 81.92,
+      "end": 85.6,
+      "clipStart": 81.72,
+      "clipEnd": 86.2,
+      "en": "\"Let's put a smile on that face.\"",
+      "zh": "「來幫那張臉添個笑容吧。」",
+      "movie": "__cursor/assets/why-so-serious/movie/19.mp3",
+      "tts": "__cursor/assets/why-so-serious/tts/19.mp3",
+      "grammar": "1. 「Let's + 動詞原形」用來提議「我們來……吧」，這裡是恐嚇式的說法。\n2. 「put a smile on someone's face」是讓某人露出笑容，小丑卻用它來形容割出的疤。",
+      "vocab": [],
+      "highlights": [
+        "put a smile on that face"
+      ],
+      "cardId": 8,
+      "card": {
+        "id": 8,
+        "cues": [
+          19
+        ],
+        "highlights": [
+          "put a smile on that face"
+        ],
+        "items": [
+          {
+            "phrase": "Let's + 動詞原形",
+            "type": "必考文法",
+            "zh": "我們來……吧"
+          },
+          {
+            "phrase": "put a smile on someone's face",
+            "type": "慣用語",
+            "zh": "讓某人露出笑容"
+          }
+        ],
+        "example": {
+          "en": "That joke always puts a smile on my face.",
+          "zh": "那個笑話總是讓我笑出來。"
+        },
+        "exampleTts": "__cursor/assets/why-so-serious/tts/ex-08.mp3"
+      },
+      "explainAudio": "__cursor/assets/why-so-serious/explain/card-08.mp3",
+      "explainDuration": 19
+    },
+    {
+      "id": 20,
+      "start": 86.9,
+      "end": 93.2,
+      "clipStart": 86.7,
+      "clipEnd": 93.8,
+      "en": "And... why so serious?",
+      "zh": "然後……幹嘛這麼嚴肅？",
+      "movie": "__cursor/assets/why-so-serious/movie/20.mp3",
+      "tts": "__cursor/assets/why-so-serious/tts/20.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 21,
+      "start": 98.16,
+      "end": 101.5,
+      "clipStart": 97.96,
+      "clipEnd": 101.63,
+      "en": "Now, our operation is small,",
+      "zh": "現在，我們的組織規模很小，",
+      "movie": "__cursor/assets/why-so-serious/movie/21.mp3",
+      "tts": "__cursor/assets/why-so-serious/tts/21.mp3",
+      "grammar": "1. 「Now,」放在句首用來轉換話題，意思是「好了、那麼」，不是指時間上的「現在」。\n2. 「operation」在這裡指幫派的生意、組織的運作。",
+      "vocab": [
+        {
+          "w": "operation",
+          "type": "n.",
+          "zh": "（組織的）運作、生意",
+          "audio": "__cursor/assets/why-so-serious/tts/w-023.mp3"
+        }
+      ],
+      "highlights": [
+        "our operation"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 22,
+      "start": 101.76,
+      "end": 107.68,
+      "clipStart": 101.63,
+      "clipEnd": 107.68,
+      "en": "but there's a lot of potential for aggressive expansion.",
+      "zh": "但很有大舉擴張的潛力。",
+      "movie": "__cursor/assets/why-so-serious/movie/22.mp3",
+      "tts": "__cursor/assets/why-so-serious/tts/22.mp3",
+      "grammar": "1. 「potential for + 名詞」表示「在某方面的潛力」。\n2. 「aggressive expansion」是「積極、大舉的擴張」，aggressive 有強勢、進取的意思。",
+      "vocab": [],
+      "highlights": [
+        "potential for aggressive expansion"
+      ],
+      "cardId": 9,
+      "card": {
+        "id": 9,
+        "cues": [
+          22
+        ],
+        "highlights": [
+          "potential for aggressive expansion"
+        ],
+        "items": [
+          {
+            "phrase": "potential for + 名詞",
+            "type": "常用搭配",
+            "zh": "在……方面的潛力"
+          },
+          {
+            "phrase": "aggressive",
+            "type": "高頻形容詞",
+            "zh": "強勢的、積極的"
+          }
+        ],
+        "example": {
+          "en": "This small shop has a lot of potential for growth.",
+          "zh": "這家小店很有發展的潛力。"
+        },
+        "exampleTts": "__cursor/assets/why-so-serious/tts/ex-09.mp3"
+      },
+      "explainAudio": "__cursor/assets/why-so-serious/explain/card-09.mp3",
+      "explainDuration": 19
+    },
+    {
+      "id": 23,
+      "start": 107.68,
+      "end": 111,
+      "clipStart": 107.68,
+      "clipEnd": 111.14,
+      "en": "So, which of you fine gentlemen would like to join our team?",
+      "zh": "那麼，各位先生，哪一位想加入我們的團隊？",
+      "movie": "__cursor/assets/why-so-serious/movie/23.mp3",
+      "tts": "__cursor/assets/why-so-serious/tts/23.mp3",
+      "grammar": "1. 「which of you ...?」是「你們之中哪一位……？」，用在從一群人裡挑選。\n2. 「would like to + 動詞原形」是 want to 的客氣說法，「想要……」。",
+      "vocab": [
+        {
+          "w": "fine gentlemen",
+          "type": "n.",
+          "zh": "各位先生（客氣稱呼）",
+          "audio": "__cursor/assets/why-so-serious/tts/w-026.mp3"
+        }
+      ],
+      "highlights": [
+        "which of you",
+        "would like to join"
+      ],
+      "cardId": 10,
+      "card": {
+        "id": 10,
+        "cues": [
+          23
+        ],
+        "highlights": [
+          "which of you",
+          "would like to join"
+        ],
+        "items": [
+          {
+            "phrase": "which of you ...?",
+            "type": "口語句型",
+            "zh": "你們之中哪一位……？"
+          },
+          {
+            "phrase": "would like to + 動詞原形",
+            "type": "必考文法",
+            "zh": "想要……（客氣）"
+          }
+        ],
+        "example": {
+          "en": "Which of you would like to go first?",
+          "zh": "你們哪一位想先來？"
+        },
+        "exampleTts": "__cursor/assets/why-so-serious/tts/ex-10.mp3"
+      },
+      "explainAudio": "__cursor/assets/why-so-serious/explain/card-10.mp3",
+      "explainDuration": 15
+    },
+    {
+      "id": 24,
+      "start": 111.28,
+      "end": 114.16,
+      "clipStart": 111.14,
+      "clipEnd": 114.16,
+      "en": "Oh, there's only one spot open right now,",
+      "zh": "喔，現在只剩一個名額，",
+      "movie": "__cursor/assets/why-so-serious/movie/24.mp3",
+      "tts": "__cursor/assets/why-so-serious/tts/24.mp3",
+      "grammar": "1. 「spot」在這裡是「名額、位置」，不是斑點。\n2. 「open」表示「空著的、還可以申請的」，例如 a job opening 是職缺。",
+      "vocab": [
+        {
+          "w": "spot",
+          "type": "n.",
+          "zh": "名額、位置",
+          "audio": "__cursor/assets/why-so-serious/tts/w-028.mp3"
+        },
+        {
+          "w": "open",
+          "type": "adj.",
+          "zh": "空著的",
+          "audio": "__cursor/assets/why-so-serious/tts/w-029.mp3"
+        }
+      ],
+      "highlights": [
+        "one spot open"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 25,
+      "start": 114.16,
+      "end": 118.6,
+      "clipStart": 114.16,
+      "clipEnd": 119.2,
+      "en": "so we're going to have tryouts.",
+      "zh": "所以我們要辦選拔。",
+      "movie": "__cursor/assets/why-so-serious/movie/25.mp3",
+      "tts": "__cursor/assets/why-so-serious/tts/25.mp3",
+      "grammar": "1. 「be going to + 動詞原形」表示打算要做的事。\n2. 「tryouts」常用複數，指選拔、甄選，像球隊或表演的試鏡。",
+      "vocab": [
+        {
+          "w": "tryouts",
+          "type": "n.",
+          "zh": "選拔、甄選",
+          "audio": "__cursor/assets/why-so-serious/tts/w-030.mp3"
+        }
+      ],
+      "highlights": [
+        "have tryouts"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 26,
+      "start": 123.2,
+      "end": 124.3,
+      "clipStart": 123.0,
+      "clipEnd": 124.9,
+      "en": "Make it fast.",
+      "zh": "動作快點。",
+      "movie": "__cursor/assets/why-so-serious/movie/26.mp3",
+      "tts": "__cursor/assets/why-so-serious/tts/26.mp3",
+      "grammar": "1. 「Make it fast.」是催促對方「動作快點、快一點做」，it 指要做的那件事。\n2. 類似說法有 Make it quick.",
+      "vocab": [
+        {
+          "w": "Make it fast.",
+          "type": "phr.",
+          "zh": "動作快點",
+          "audio": "__cursor/assets/why-so-serious/tts/w-031.mp3"
+        }
+      ],
+      "highlights": [
+        "Make it fast"
+      ],
+      "cardId": null,
+      "card": null
+    }
+  ]
+}

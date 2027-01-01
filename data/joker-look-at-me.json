@@ -1,0 +1,995 @@
+{
+  "id": "joker-look-at-me",
+  "title": "小丑的人質影片：Look at me!",
+  "titleEn": "Joker: \"Look at me!\" (The Dark Knight)",
+  "film": "黑暗騎士 The Dark Knight",
+  "year": 2008,
+  "duration": "1:23",
+  "youtube": "https://www.youtube.com/watch?v=z_0-sa0l3m4",
+  "youtubeId": "z_0-sa0l3m4",
+  "youtubeShort": "https://youtu.be/z_0-sa0l3m4",
+  "sourceTitle": "Joker \"Look at me!\" l  The Dark Knight (2008)",
+  "channel": "Mr. Fahrenheit",
+  "sentenceCount": 30,
+  "sentences": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 2.14,
+      "clipStart": 0,
+      "clipEnd": 2.34,
+      "en": "I think your fundraiser will be a great success.",
+      "zh": "我想你的募款派對會辦得很成功。",
+      "movie": "__cursor/assets/joker-look-at-me/movie/01.mp3",
+      "tts": "__cursor/assets/joker-look-at-me/tts/01.mp3",
+      "grammar": "1. 「fundraiser」是募款活動，這裡指布魯斯為哈維丹特辦的募款派對。\n2. 「will be」用未來式，表示對接下來活動的預期。",
+      "vocab": [
+        {
+          "w": "fundraiser",
+          "type": "n.",
+          "zh": "募款活動、募款派對",
+          "audio": "__cursor/assets/joker-look-at-me/tts/w-001.mp3"
+        }
+      ],
+      "highlights": [
+        "fundraiser"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 2,
+      "start": 2.5,
+      "end": 4.94,
+      "clipStart": 2.35,
+      "clipEnd": 4.96,
+      "en": "And why do you think I want to hold a party for Harvey Dent?",
+      "zh": "那你怎麼會覺得我想幫哈維丹特辦派對？",
+      "movie": "__cursor/assets/joker-look-at-me/movie/02.mp3",
+      "tts": "__cursor/assets/joker-look-at-me/tts/02.mp3",
+      "grammar": "1. 「hold a party」是「舉辦派對」，hold 在這裡是舉辦的意思。\n2. 「why do you think + 子句」用來問對方為什麼會這樣認為。",
+      "vocab": [
+        {
+          "w": "hold a party",
+          "type": "phr.",
+          "zh": "舉辦派對",
+          "audio": "__cursor/assets/joker-look-at-me/tts/w-002.mp3"
+        }
+      ],
+      "highlights": [
+        "hold a party"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 3,
+      "start": 4.98,
+      "end": 10.48,
+      "clipStart": 4.94,
+      "clipEnd": 10.5,
+      "en": "Well, I assumed it was your usual reason for socializing beyond myself and the scum of Gotham's underbelly:",
+      "zh": "嗯，我以為還是你平常出門交際的那個理由：除了我，就是高譚黑社會的那群敗類。",
+      "movie": "__cursor/assets/joker-look-at-me/movie/03.mp3",
+      "tts": "__cursor/assets/joker-look-at-me/tts/03.mp3",
+      "grammar": "1. 「I assumed (that) ...」用過去式，表示「我原本以為……」，暗示這個猜測可能是錯的。\n2. 「beyond myself」是「除了我以外」；「the scum of Gotham's underbelly」指高譚地下社會的敗類。",
+      "vocab": [
+        {
+          "w": "assume",
+          "type": "v.",
+          "zh": "以為、假定",
+          "audio": "__cursor/assets/joker-look-at-me/tts/w-003.mp3"
+        },
+        {
+          "w": "socialize",
+          "type": "v.",
+          "zh": "社交、交際",
+          "audio": "__cursor/assets/joker-look-at-me/tts/w-004.mp3"
+        },
+        {
+          "w": "scum",
+          "type": "n.",
+          "zh": "敗類、人渣",
+          "audio": "__cursor/assets/joker-look-at-me/tts/w-005.mp3"
+        },
+        {
+          "w": "underbelly",
+          "type": "n.",
+          "zh": "（社會的）黑暗面、陰暗角落",
+          "audio": "__cursor/assets/joker-look-at-me/tts/w-006.mp3"
+        }
+      ],
+      "highlights": [
+        "I assumed",
+        "usual reason",
+        "underbelly"
+      ],
+      "cardId": 1,
+      "card": {
+        "id": 1,
+        "cues": [
+          3
+        ],
+        "highlights": [
+          "I assumed",
+          "underbelly"
+        ],
+        "items": [
+          {
+            "phrase": "assume",
+            "type": "動詞",
+            "zh": "以為、假定（後來常發現猜錯）"
+          },
+          {
+            "phrase": "the underbelly of ...",
+            "type": "名詞片語",
+            "zh": "……的黑暗面、陰暗角落"
+          }
+        ],
+        "example": {
+          "en": "I assumed the meeting was canceled, but it wasn't.",
+          "zh": "我以為會議取消了，但其實沒有。"
+        },
+        "exampleTts": "__cursor/assets/joker-look-at-me/tts/ex-01.mp3"
+      },
+      "explainAudio": "__cursor/assets/joker-look-at-me/explain/card-01.mp3",
+      "explainDuration": 21
+    },
+    {
+      "id": 4,
+      "start": 10.52,
+      "end": 12.38,
+      "clipStart": 10.48,
+      "clipEnd": 12.52,
+      "en": "to try to impress Miss Dawes.",
+      "zh": "為了想博取道斯小姐的好感。",
+      "movie": "__cursor/assets/joker-look-at-me/movie/04.mp3",
+      "tts": "__cursor/assets/joker-look-at-me/tts/04.mp3",
+      "grammar": "1. 「to try to + 原形動詞」表示目的：「為了試著……」，這句接續上一句阿福的話。\n2. 「impress someone」是「讓某人留下好印象」。",
+      "vocab": [
+        {
+          "w": "impress",
+          "type": "v.",
+          "zh": "使留下好印象、打動",
+          "audio": "__cursor/assets/joker-look-at-me/tts/w-007.mp3"
+        }
+      ],
+      "highlights": [
+        "impress"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 5,
+      "start": 12.54,
+      "end": 14.26,
+      "clipStart": 12.39,
+      "clipEnd": 14.36,
+      "en": "Very droll, but very wrong.",
+      "zh": "很幽默，但完全猜錯了。",
+      "movie": "__cursor/assets/joker-look-at-me/movie/05.mp3",
+      "tts": "__cursor/assets/joker-look-at-me/tts/05.mp3",
+      "grammar": "1. 「droll」是比較文雅的形容詞，意思是「滑稽好笑的」，常帶一點反諷。\n2. 「Very ..., but very ...」前後對比，先稱讚再否定。",
+      "vocab": [
+        {
+          "w": "droll",
+          "type": "adj.",
+          "zh": "滑稽的、幽默的（帶點挖苦）",
+          "audio": "__cursor/assets/joker-look-at-me/tts/w-008.mp3"
+        }
+      ],
+      "highlights": [
+        "droll"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 6,
+      "start": 14.38,
+      "end": 16.64,
+      "clipStart": 14.26,
+      "clipEnd": 16.8,
+      "en": "Actually, it's uh, it's Dent.",
+      "zh": "其實，是……是丹特。",
+      "movie": "__cursor/assets/joker-look-at-me/movie/06.mp3",
+      "tts": "__cursor/assets/joker-look-at-me/tts/06.mp3",
+      "grammar": "1. 「Actually」用來糾正對方的想法，意思是「其實」。\n2. 「uh」是猶豫的語氣詞，布魯斯看到電視畫面後分心了。",
+      "vocab": [
+        {
+          "w": "actually",
+          "type": "adv.",
+          "zh": "其實、事實上",
+          "audio": "__cursor/assets/joker-look-at-me/tts/w-009.mp3"
+        }
+      ],
+      "highlights": [
+        "Actually"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 7,
+      "start": 16.82,
+      "end": 18.96,
+      "clipStart": 16.67,
+      "clipEnd": 19.04,
+      "en": "Police released video footage found concealed on the body.",
+      "zh": "警方公布了在屍體上找到、被藏起來的影片。",
+      "movie": "__cursor/assets/joker-look-at-me/movie/07.mp3",
+      "tts": "__cursor/assets/joker-look-at-me/tts/07.mp3",
+      "grammar": "1. 「found concealed on the body」是分詞片語，修飾 video footage，意思是「在屍體上被發現藏著的」。\n2. 「release」在新聞裡常指「公布、公開」。",
+      "vocab": [
+        {
+          "w": "footage",
+          "type": "n.",
+          "zh": "（拍攝的）影片片段",
+          "audio": "__cursor/assets/joker-look-at-me/tts/w-010.mp3"
+        },
+        {
+          "w": "concealed",
+          "type": "adj.",
+          "zh": "被藏起來的",
+          "audio": "__cursor/assets/joker-look-at-me/tts/w-011.mp3"
+        }
+      ],
+      "highlights": [
+        "footage",
+        "concealed"
+      ],
+      "cardId": 2,
+      "card": {
+        "id": 2,
+        "cues": [
+          7
+        ],
+        "highlights": [
+          "footage",
+          "concealed"
+        ],
+        "items": [
+          {
+            "phrase": "footage",
+            "type": "名詞",
+            "zh": "（拍攝的）影片片段，不可數"
+          },
+          {
+            "phrase": "conceal",
+            "type": "動詞",
+            "zh": "隱藏、藏匿（比 hide 正式）"
+          }
+        ],
+        "example": {
+          "en": "Security footage showed a man leaving the building.",
+          "zh": "監視器畫面拍到一名男子離開大樓。"
+        },
+        "exampleTts": "__cursor/assets/joker-look-at-me/tts/ex-02.mp3"
+      },
+      "explainAudio": "__cursor/assets/joker-look-at-me/explain/card-02.mp3",
+      "explainDuration": 16
+    },
+    {
+      "id": 8,
+      "start": 19.06,
+      "end": 21.84,
+      "clipStart": 18.96,
+      "clipEnd": 22.04,
+      "en": "Sensitive viewers, be aware. The image is disturbing.",
+      "zh": "較敏感的觀眾請注意，畫面令人不安。",
+      "movie": "__cursor/assets/joker-look-at-me/movie/08.mp3",
+      "tts": "__cursor/assets/joker-look-at-me/tts/08.mp3",
+      "grammar": "1. 「Sensitive viewers, be aware.」是新聞播報前的提醒語，be aware 是祈使句「請注意」。\n2. 「disturbing」形容畫面令人不安、不舒服。",
+      "vocab": [
+        {
+          "w": "sensitive",
+          "type": "adj.",
+          "zh": "敏感的",
+          "audio": "__cursor/assets/joker-look-at-me/tts/w-012.mp3"
+        },
+        {
+          "w": "be aware",
+          "type": "phr.",
+          "zh": "注意、留意",
+          "audio": "__cursor/assets/joker-look-at-me/tts/w-013.mp3"
+        },
+        {
+          "w": "disturbing",
+          "type": "adj.",
+          "zh": "令人不安的",
+          "audio": "__cursor/assets/joker-look-at-me/tts/w-014.mp3"
+        }
+      ],
+      "highlights": [
+        "Sensitive viewers",
+        "be aware",
+        "disturbing"
+      ],
+      "cardId": 3,
+      "card": {
+        "id": 3,
+        "cues": [
+          8
+        ],
+        "highlights": [
+          "Sensitive viewers",
+          "be aware"
+        ],
+        "items": [
+          {
+            "phrase": "sensitive viewers",
+            "type": "新聞用語",
+            "zh": "較敏感的觀眾"
+          },
+          {
+            "phrase": "be aware",
+            "type": "片語",
+            "zh": "注意、留意"
+          }
+        ],
+        "example": {
+          "en": "Please be aware that the road is closed tonight.",
+          "zh": "請注意，這條路今晚封閉。"
+        },
+        "exampleTts": "__cursor/assets/joker-look-at-me/tts/ex-03.mp3"
+      },
+      "explainAudio": "__cursor/assets/joker-look-at-me/explain/card-03.mp3",
+      "explainDuration": 14
+    },
+    {
+      "id": 9,
+      "start": 22.12,
+      "end": 23.16,
+      "clipStart": 21.97,
+      "clipEnd": 23.36,
+      "en": "Tell them your name.",
+      "zh": "告訴他們你的名字。",
+      "movie": "__cursor/assets/joker-look-at-me/movie/09.mp3",
+      "tts": "__cursor/assets/joker-look-at-me/tts/09.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 10,
+      "start": 24.44,
+      "end": 26.16,
+      "clipStart": 24.29,
+      "clipEnd": 26.36,
+      "en": "Brian Douglas.",
+      "zh": "布萊恩·道格拉斯。",
+      "movie": "__cursor/assets/joker-look-at-me/movie/10.mp3",
+      "tts": "__cursor/assets/joker-look-at-me/tts/10.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 11,
+      "start": 27.16,
+      "end": 28.62,
+      "clipStart": 27.01,
+      "clipEnd": 28.82,
+      "en": "Are you the real Batman?",
+      "zh": "你是真正的蝙蝠俠嗎？",
+      "movie": "__cursor/assets/joker-look-at-me/movie/11.mp3",
+      "tts": "__cursor/assets/joker-look-at-me/tts/11.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 12,
+      "start": 30.0,
+      "end": 30.32,
+      "clipStart": 29.85,
+      "clipEnd": 30.38,
+      "en": "No.",
+      "zh": "不是。",
+      "movie": "__cursor/assets/joker-look-at-me/movie/12.mp3",
+      "tts": "__cursor/assets/joker-look-at-me/tts/12.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 13,
+      "start": 30.4,
+      "end": 30.9,
+      "clipStart": 30.32,
+      "clipEnd": 31.1,
+      "en": "No?",
+      "zh": "不是？",
+      "movie": "__cursor/assets/joker-look-at-me/movie/13.mp3",
+      "tts": "__cursor/assets/joker-look-at-me/tts/13.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 14,
+      "start": 31.14,
+      "end": 31.56,
+      "clipStart": 30.99,
+      "clipEnd": 31.56,
+      "en": "No.",
+      "zh": "不是。",
+      "movie": "__cursor/assets/joker-look-at-me/movie/14.mp3",
+      "tts": "__cursor/assets/joker-look-at-me/tts/14.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 15,
+      "start": 31.58,
+      "end": 32.0,
+      "clipStart": 31.56,
+      "clipEnd": 32.2,
+      "en": "No?",
+      "zh": "不是？",
+      "movie": "__cursor/assets/joker-look-at-me/movie/15.mp3",
+      "tts": "__cursor/assets/joker-look-at-me/tts/15.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 16,
+      "start": 32.84,
+      "end": 34.74,
+      "clipStart": 32.69,
+      "clipEnd": 34.94,
+      "en": "Then why do you dress up like him?",
+      "zh": "那你為什麼要打扮成他那樣？",
+      "movie": "__cursor/assets/joker-look-at-me/movie/16.mp3",
+      "tts": "__cursor/assets/joker-look-at-me/tts/16.mp3",
+      "grammar": "1. 「dress up like + 人」表示「打扮成某人的樣子」，常用在角色扮演或變裝。\n2. 「Then why ...?」用 Then 承接前面的回答，追問原因。",
+      "vocab": [
+        {
+          "w": "dress up like",
+          "type": "phr.",
+          "zh": "打扮成……的樣子",
+          "audio": "__cursor/assets/joker-look-at-me/tts/w-015.mp3"
+        }
+      ],
+      "highlights": [
+        "dress up like"
+      ],
+      "cardId": 4,
+      "card": {
+        "id": 4,
+        "cues": [
+          16
+        ],
+        "highlights": [
+          "dress up like"
+        ],
+        "items": [
+          {
+            "phrase": "dress up like ...",
+            "type": "片語",
+            "zh": "打扮成……的樣子"
+          }
+        ],
+        "example": {
+          "en": "The kids dressed up like superheroes for Halloween.",
+          "zh": "孩子們萬聖節打扮成超級英雄。"
+        },
+        "exampleTts": "__cursor/assets/joker-look-at-me/tts/ex-04.mp3"
+      },
+      "explainAudio": "__cursor/assets/joker-look-at-me/explain/card-04.mp3",
+      "explainDuration": 13
+    },
+    {
+      "id": 17,
+      "start": 38.02,
+      "end": 41.52,
+      "clipStart": 37.87,
+      "clipEnd": 41.58,
+      "en": "Because he's a symbol that we don't have to be afraid of scum like you.",
+      "zh": "因為他是一個象徵，代表我們不必害怕像你這樣的敗類。",
+      "movie": "__cursor/assets/joker-look-at-me/movie/17.mp3",
+      "tts": "__cursor/assets/joker-look-at-me/tts/17.mp3",
+      "grammar": "1. 「a symbol that + 子句」表示「一個代表……的象徵」，that 子句說明這個象徵代表什麼。\n2. 「don't have to + 原形動詞」是「不必……」；「be afraid of + 名詞」是「害怕……」。",
+      "vocab": [
+        {
+          "w": "symbol",
+          "type": "n.",
+          "zh": "象徵、符號",
+          "audio": "__cursor/assets/joker-look-at-me/tts/w-016.mp3"
+        },
+        {
+          "w": "be afraid of",
+          "type": "phr.",
+          "zh": "害怕……",
+          "audio": "__cursor/assets/joker-look-at-me/tts/w-017.mp3"
+        },
+        {
+          "w": "scum",
+          "type": "n.",
+          "zh": "敗類、人渣",
+          "audio": "__cursor/assets/joker-look-at-me/tts/w-018.mp3"
+        }
+      ],
+      "highlights": [
+        "a symbol",
+        "don't have to",
+        "be afraid of"
+      ],
+      "cardId": 5,
+      "card": {
+        "id": 5,
+        "cues": [
+          17
+        ],
+        "highlights": [
+          "a symbol",
+          "don't have to"
+        ],
+        "items": [
+          {
+            "phrase": "a symbol that ...",
+            "type": "句型",
+            "zh": "一個代表……的象徵"
+          },
+          {
+            "phrase": "don't have to + V",
+            "type": "句型",
+            "zh": "不必……"
+          }
+        ],
+        "example": {
+          "en": "The white dove stands for peace.",
+          "zh": "白色小鳥代表和平。"
+        },
+        "exampleTts": "__cursor/assets/joker-look-at-me/tts/ex-05.mp3"
+      },
+      "explainAudio": "__cursor/assets/joker-look-at-me/explain/card-05.mp3",
+      "explainDuration": 14
+    },
+    {
+      "id": 18,
+      "start": 41.6,
+      "end": 44.38,
+      "clipStart": 41.52,
+      "clipEnd": 44.58,
+      "en": "Yeah, you do, Brian. You really do.",
+      "zh": "哦，你們要怕的，布萊恩。你們真的要怕。",
+      "movie": "__cursor/assets/joker-look-at-me/movie/18.mp3",
+      "tts": "__cursor/assets/joker-look-at-me/tts/18.mp3",
+      "grammar": "1. 對方說「不必害怕」，小丑用「you do」反駁，用助動詞 do 強調「你們就是要怕」。\n2. 「You really do.」再加強一次，really 放在助動詞前表示「真的」。",
+      "vocab": [
+        {
+          "w": "really",
+          "type": "adv.",
+          "zh": "真的、確實",
+          "audio": "__cursor/assets/joker-look-at-me/tts/w-019.mp3"
+        }
+      ],
+      "highlights": [
+        "you do",
+        "really"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 19,
+      "start": 44.68,
+      "end": 45.16,
+      "clipStart": 44.53,
+      "clipEnd": 45.32,
+      "en": "Huh?",
+      "zh": "啊？",
+      "movie": "__cursor/assets/joker-look-at-me/movie/19.mp3",
+      "tts": "__cursor/assets/joker-look-at-me/tts/19.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 20,
+      "start": 45.34,
+      "end": 45.86,
+      "clipStart": 45.19,
+      "clipEnd": 46.06,
+      "en": "Yeah.",
+      "zh": "對。",
+      "movie": "__cursor/assets/joker-look-at-me/movie/20.mp3",
+      "tts": "__cursor/assets/joker-look-at-me/tts/20.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 21,
+      "start": 46.64,
+      "end": 47.94,
+      "clipStart": 46.49,
+      "clipEnd": 48.14,
+      "en": "Oh, shh, shh, shh, shh, shh.",
+      "zh": "哦，噓、噓、噓、噓、噓。",
+      "movie": "__cursor/assets/joker-look-at-me/movie/21.mp3",
+      "tts": "__cursor/assets/joker-look-at-me/tts/21.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 22,
+      "start": 48.22,
+      "end": 51.5,
+      "clipStart": 48.07,
+      "clipEnd": 51.7,
+      "en": "So, you think Batman's made Gotham a better place?",
+      "zh": "所以你覺得蝙蝠俠讓高譚變得更好了？",
+      "movie": "__cursor/assets/joker-look-at-me/movie/22.mp3",
+      "tts": "__cursor/assets/joker-look-at-me/tts/22.mp3",
+      "grammar": "1. 「Batman's made」是 Batman has made 的縮寫，用現在完成式表示到目前為止造成的結果。\n2. 「make + 地方 + a better place」表示「讓某個地方變得更好」。",
+      "vocab": [
+        {
+          "w": "make ... a better place",
+          "type": "phr.",
+          "zh": "讓……變得更好",
+          "audio": "__cursor/assets/joker-look-at-me/tts/w-020.mp3"
+        }
+      ],
+      "highlights": [
+        "made Gotham a better place"
+      ],
+      "cardId": 6,
+      "card": {
+        "id": 6,
+        "cues": [
+          22
+        ],
+        "highlights": [
+          "made Gotham a better place"
+        ],
+        "items": [
+          {
+            "phrase": "make ... a better place",
+            "type": "片語",
+            "zh": "讓……變得更好"
+          }
+        ],
+        "example": {
+          "en": "Volunteers helped make the park a better place.",
+          "zh": "志工們幫忙讓公園變得更好。"
+        },
+        "exampleTts": "__cursor/assets/joker-look-at-me/tts/ex-06.mp3"
+      },
+      "explainAudio": "__cursor/assets/joker-look-at-me/explain/card-06.mp3",
+      "explainDuration": 13
+    },
+    {
+      "id": 23,
+      "start": 51.72,
+      "end": 52.54,
+      "clipStart": 51.57,
+      "clipEnd": 52.72,
+      "en": "Hm? Hm?",
+      "zh": "嗯？嗯？",
+      "movie": "__cursor/assets/joker-look-at-me/movie/23.mp3",
+      "tts": "__cursor/assets/joker-look-at-me/tts/23.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 24,
+      "start": 52.74,
+      "end": 53.48,
+      "clipStart": 52.59,
+      "clipEnd": 53.68,
+      "en": "Look at me.",
+      "zh": "看著我。",
+      "movie": "__cursor/assets/joker-look-at-me/movie/24.mp3",
+      "tts": "__cursor/assets/joker-look-at-me/tts/24.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 25,
+      "start": 54.46,
+      "end": 56.6,
+      "clipStart": 54.31,
+      "clipEnd": 56.8,
+      "en": "Look at me!",
+      "zh": "看著我！",
+      "movie": "__cursor/assets/joker-look-at-me/movie/25.mp3",
+      "tts": "__cursor/assets/joker-look-at-me/tts/25.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 26,
+      "start": 60.12,
+      "end": 63.46,
+      "clipStart": 59.97,
+      "clipEnd": 63.56,
+      "en": "You see, this is how crazy Batman's made Gotham.",
+      "zh": "你看，蝙蝠俠把高譚搞得就是這麼瘋狂。",
+      "movie": "__cursor/assets/joker-look-at-me/movie/26.mp3",
+      "tts": "__cursor/assets/joker-look-at-me/tts/26.mp3",
+      "grammar": "1. 「You see」放在句首，用來引出解釋，意思是「你看、你要知道」。\n2. 「how crazy ...」是感嘆用法，表示「有多瘋狂」；「Batman's made」同樣是現在完成式。",
+      "vocab": [
+        {
+          "w": "You see",
+          "type": "phr.",
+          "zh": "你看、你瞧（引出說明）",
+          "audio": "__cursor/assets/joker-look-at-me/tts/w-021.mp3"
+        },
+        {
+          "w": "crazy",
+          "type": "adj.",
+          "zh": "瘋狂的",
+          "audio": "__cursor/assets/joker-look-at-me/tts/w-022.mp3"
+        }
+      ],
+      "highlights": [
+        "You see",
+        "how crazy"
+      ],
+      "cardId": 7,
+      "card": {
+        "id": 7,
+        "cues": [
+          26
+        ],
+        "highlights": [
+          "You see",
+          "how crazy"
+        ],
+        "items": [
+          {
+            "phrase": "You see, ...",
+            "type": "口語",
+            "zh": "你看、你要知道（用來引出說明）"
+          },
+          {
+            "phrase": "how + adj. + 主詞 + 動詞",
+            "type": "感嘆用法",
+            "zh": "……有多麼……"
+          }
+        ],
+        "example": {
+          "en": "You see, this is how hard the test was.",
+          "zh": "你看，這考試就是這麼難。"
+        },
+        "exampleTts": "__cursor/assets/joker-look-at-me/tts/ex-07.mp3"
+      },
+      "explainAudio": "__cursor/assets/joker-look-at-me/explain/card-07.mp3",
+      "explainDuration": 13
+    },
+    {
+      "id": 27,
+      "start": 63.58,
+      "end": 69.7,
+      "clipStart": 63.46,
+      "clipEnd": 69.9,
+      "en": "You want order in Gotham, Batman must take off his mask and turn himself in.",
+      "zh": "如果你想要高譚恢復秩序，蝙蝠俠就必須摘下面具、出來自首。",
+      "movie": "__cursor/assets/joker-look-at-me/movie/27.mp3",
+      "tts": "__cursor/assets/joker-look-at-me/tts/27.mp3",
+      "grammar": "1. 「You want order in Gotham」前面省略了 If，意思是「如果你想要高譚有秩序」，後面用逗號接結果。\n2. 「must + 原形動詞」表示必須；「turn himself in」是「自首」，反身代名詞要跟著主詞變化。",
+      "vocab": [
+        {
+          "w": "order",
+          "type": "n.",
+          "zh": "秩序",
+          "audio": "__cursor/assets/joker-look-at-me/tts/w-023.mp3"
+        },
+        {
+          "w": "take off",
+          "type": "phr. v.",
+          "zh": "脫下、摘下",
+          "audio": "__cursor/assets/joker-look-at-me/tts/w-024.mp3"
+        },
+        {
+          "w": "turn oneself in",
+          "type": "phr.",
+          "zh": "自首",
+          "audio": "__cursor/assets/joker-look-at-me/tts/w-025.mp3"
+        }
+      ],
+      "highlights": [
+        "order",
+        "take off his mask",
+        "turn himself in"
+      ],
+      "cardId": 8,
+      "card": {
+        "id": 8,
+        "cues": [
+          27
+        ],
+        "highlights": [
+          "turn himself in",
+          "take off his mask"
+        ],
+        "items": [
+          {
+            "phrase": "turn oneself in",
+            "type": "片語動詞",
+            "zh": "（向警方）自首"
+          },
+          {
+            "phrase": "take off",
+            "type": "片語動詞",
+            "zh": "脫下、摘下"
+          }
+        ],
+        "example": {
+          "en": "The thief decided to turn himself in to the police.",
+          "zh": "那個小偷決定向警方自首。"
+        },
+        "exampleTts": "__cursor/assets/joker-look-at-me/tts/ex-08.mp3"
+      },
+      "explainAudio": "__cursor/assets/joker-look-at-me/explain/card-08.mp3",
+      "explainDuration": 18
+    },
+    {
+      "id": 28,
+      "start": 70.58,
+      "end": 73.28,
+      "clipStart": 70.43,
+      "clipEnd": 73.48,
+      "en": "Oh, and every day he doesn't, people will die.",
+      "zh": "還有，他每多拖一天不這麼做，就會有人喪命。",
+      "movie": "__cursor/assets/joker-look-at-me/movie/28.mp3",
+      "tts": "__cursor/assets/joker-look-at-me/tts/28.mp3",
+      "grammar": "1. 「every day he doesn't」後面省略了 turn himself in，意思是「他每有一天沒有自首」。\n2. 「people will die」用未來式，是小丑的威脅。",
+      "vocab": [
+        {
+          "w": "every day",
+          "type": "phr.",
+          "zh": "每一天",
+          "audio": "__cursor/assets/joker-look-at-me/tts/w-026.mp3"
+        }
+      ],
+      "highlights": [
+        "every day he doesn't"
+      ],
+      "cardId": 9,
+      "card": {
+        "id": 9,
+        "cues": [
+          28
+        ],
+        "highlights": [
+          "every day he doesn't"
+        ],
+        "items": [
+          {
+            "phrase": "every day + 子句",
+            "type": "句型",
+            "zh": "每……一天，就……"
+          }
+        ],
+        "example": {
+          "en": "Every day you practice, you get better.",
+          "zh": "你每多練一天，就會進步一些。"
+        },
+        "exampleTts": "__cursor/assets/joker-look-at-me/tts/ex-09.mp3"
+      },
+      "explainAudio": "__cursor/assets/joker-look-at-me/explain/card-09.mp3",
+      "explainDuration": 12
+    },
+    {
+      "id": 29,
+      "start": 74.58,
+      "end": 75.62,
+      "clipStart": 74.43,
+      "clipEnd": 75.82,
+      "en": "Starting tonight.",
+      "zh": "從今晚開始。",
+      "movie": "__cursor/assets/joker-look-at-me/movie/29.mp3",
+      "tts": "__cursor/assets/joker-look-at-me/tts/29.mp3",
+      "grammar": "1. 「Starting tonight」是省略主詞的分詞片語，補充上一句，表示「從今晚開始」。",
+      "vocab": [
+        {
+          "w": "starting tonight",
+          "type": "phr.",
+          "zh": "從今晚開始",
+          "audio": "__cursor/assets/joker-look-at-me/tts/w-027.mp3"
+        }
+      ],
+      "highlights": [
+        "Starting tonight"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 30,
+      "start": 77.04,
+      "end": 78.5,
+      "clipStart": 76.89,
+      "clipEnd": 78.9,
+      "en": "I'm a man of my word.",
+      "zh": "我說話算話。",
+      "movie": "__cursor/assets/joker-look-at-me/movie/30.mp3",
+      "tts": "__cursor/assets/joker-look-at-me/tts/30.mp3",
+      "grammar": "1. 「a man of one's word」是慣用語，意思是「說話算話的人」，word 在這裡指承諾。\n2. 所有格要跟著主詞變，例如女性可以說 a woman of her word。",
+      "vocab": [
+        {
+          "w": "a man of my word",
+          "type": "phr.",
+          "zh": "說話算話的人",
+          "audio": "__cursor/assets/joker-look-at-me/tts/w-028.mp3"
+        }
+      ],
+      "highlights": [
+        "a man of my word"
+      ],
+      "cardId": 10,
+      "card": {
+        "id": 10,
+        "cues": [
+          30
+        ],
+        "highlights": [
+          "a man of my word"
+        ],
+        "items": [
+          {
+            "phrase": "a man of one's word",
+            "type": "慣用語",
+            "zh": "說話算話的人"
+          }
+        ],
+        "example": {
+          "en": "You can trust him; he's a man of his word.",
+          "zh": "你可以相信他，他是個說話算話的人。"
+        },
+        "exampleTts": "__cursor/assets/joker-look-at-me/tts/ex-10.mp3"
+      },
+      "explainAudio": "__cursor/assets/joker-look-at-me/explain/card-10.mp3",
+      "explainDuration": 12
+    }
+  ]
+}

@@ -1,0 +1,1359 @@
+{
+  "id": "good-cop-bat-cop",
+  "title": "好警察、蝙蝠警察",
+  "titleEn": "Good Cop, Bat Cop",
+  "film": "黑暗騎士 The Dark Knight",
+  "year": 2008,
+  "duration": "2:13",
+  "youtube": "https://www.youtube.com/watch?v=zJP03SgePDA",
+  "youtubeId": "zJP03SgePDA",
+  "youtubeShort": "https://youtu.be/zJP03SgePDA",
+  "sourceTitle": "The Dark Knight (2008) 4K - Good Cop, Bat Cop | Movieclips",
+  "channel": "Movieclips",
+  "sentenceCount": 44,
+  "sentences": [
+    {
+      "id": 1,
+      "start": 1.76,
+      "end": 3.3,
+      "clipStart": 1.61,
+      "clipEnd": 3.5,
+      "en": "If we're going to play games...",
+      "zh": "如果我們要玩遊戲的話……",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/01.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/01.mp3",
+      "grammar": "1. 「If we're going to + 原形動詞」表示「如果我們打算要……」，going to 用來講接下來要做的事。句尾用刪節號，表示話還沒說完，戈登接著說下一句。",
+      "vocab": [
+        {
+          "w": "play games",
+          "type": "phr.",
+          "zh": "玩遊戲；（引申）耍手段、玩心理戰",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-001.mp3"
+        }
+      ],
+      "highlights": [
+        "going to play games"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 2,
+      "start": 7.84,
+      "end": 9.4,
+      "clipStart": 7.69,
+      "clipEnd": 9.6,
+      "en": "I'm going to need a cup of coffee.",
+      "zh": "我得先來杯咖啡。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/02.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/02.mp3",
+      "grammar": "1. 「I'm going to need...」字面是「我將會需要」，口語裡常用來委婉表示「我需要……」，比 I need 語氣緩和一點。",
+      "vocab": [
+        {
+          "w": "a cup of coffee",
+          "type": "n.",
+          "zh": "一杯咖啡",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-002.mp3"
+        }
+      ],
+      "highlights": [
+        "a cup of coffee"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 3,
+      "start": 9.92,
+      "end": 13.4,
+      "clipStart": 9.77,
+      "clipEnd": 13.6,
+      "en": "Ah, the good cop, bad cop routine.",
+      "zh": "啊，又是好人警察、壞人警察那一套。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/03.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/03.mp3",
+      "grammar": "1. 「the good cop, bad cop routine」指審訊時一人扮好人、一人扮壞人的套路。routine 在這裡是「老套的手法、固定的戲碼」，帶點嘲諷。",
+      "vocab": [],
+      "highlights": [
+        "good cop, bad cop",
+        "routine"
+      ],
+      "cardId": 1,
+      "card": {
+        "id": 1,
+        "cues": [
+          3
+        ],
+        "highlights": [
+          "good cop, bad cop",
+          "routine"
+        ],
+        "items": [
+          {
+            "phrase": "good cop, bad cop",
+            "type": "慣用語",
+            "zh": "好人警察、壞人警察（一軟一硬的審問手法）"
+          },
+          {
+            "phrase": "routine",
+            "type": "n.",
+            "zh": "老套、慣用的手法"
+          }
+        ],
+        "example": {
+          "en": "The boss tried the good cop, bad cop routine in the meeting.",
+          "zh": "老闆在會議上用了一個扮好人、一個扮壞人的方法。"
+        },
+        "exampleTts": "__cursor/assets/good-cop-bat-cop/tts/ex-01.mp3"
+      },
+      "explainAudio": "__cursor/assets/good-cop-bat-cop/explain/card-01.mp3",
+      "explainDuration": 24
+    },
+    {
+      "id": 4,
+      "start": 14.8,
+      "end": 16,
+      "clipStart": 14.65,
+      "clipEnd": 16.2,
+      "en": "Not exactly.",
+      "zh": "不完全是。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/04.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/04.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 5,
+      "start": 26.24,
+      "end": 27.4,
+      "clipStart": 26.09,
+      "clipEnd": 27.42,
+      "en": "Never start with the head.",
+      "zh": "絕對不要從頭部開始打。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/05.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/05.mp3",
+      "grammar": "1. 「Never + 原形動詞」是強烈的否定命令句，意思是「絕對不要……」。",
+      "vocab": [
+        {
+          "w": "never",
+          "type": "adv.",
+          "zh": "絕不、千萬不要",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-005.mp3"
+        }
+      ],
+      "highlights": [
+        "Never start"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 6,
+      "start": 27.44,
+      "end": 29.08,
+      "clipStart": 27.42,
+      "clipEnd": 29.1,
+      "en": "The victim gets all fuzzy.",
+      "zh": "受害者會變得昏昏沉沉。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/06.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/06.mp3",
+      "grammar": "1. 「get + 形容詞」表示「變得……」。all 放在 fuzzy 前面加強語氣，意思是「整個都昏昏沉沉的」。",
+      "vocab": [
+        {
+          "w": "fuzzy",
+          "type": "adj.",
+          "zh": "模糊的、昏沉的",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-006.mp3"
+        },
+        {
+          "w": "victim",
+          "type": "n.",
+          "zh": "受害者",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-007.mp3"
+        }
+      ],
+      "highlights": [
+        "gets all fuzzy"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 7,
+      "start": 29.12,
+      "end": 31.2,
+      "clipStart": 29.1,
+      "clipEnd": 31.4,
+      "en": "He can't feel the next one.",
+      "zh": "他就感覺不到下一拳了。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/07.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/07.mp3",
+      "grammar": "1. 「can't feel」表示「感覺不到」。the next one 指「下一下（攻擊）」，one 代替前面提到的打擊。",
+      "vocab": [
+        {
+          "w": "feel",
+          "type": "v.",
+          "zh": "感覺到",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-008.mp3"
+        }
+      ],
+      "highlights": [
+        "can't feel",
+        "the next one"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 8,
+      "start": 33.44,
+      "end": 34.6,
+      "clipStart": 33.29,
+      "clipEnd": 34.66,
+      "en": "See?",
+      "zh": "看到沒？",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/08.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/08.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 9,
+      "start": 34.72,
+      "end": 36.1,
+      "clipStart": 34.66,
+      "clipEnd": 36.15,
+      "en": "You wanted me.",
+      "zh": "你想要我。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/09.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/09.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 10,
+      "start": 36.2,
+      "end": 37.4,
+      "clipStart": 36.15,
+      "clipEnd": 37.6,
+      "en": "Here I am.",
+      "zh": "我就在這裡。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/10.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/10.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 11,
+      "start": 38.16,
+      "end": 40.2,
+      "clipStart": 38.01,
+      "clipEnd": 40.4,
+      "en": "I wanted to see what you'd do.",
+      "zh": "我想看看你會怎麼做。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/11.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/11.mp3",
+      "grammar": "1. 「wanted to + 原形動詞」是過去式，表示「當時想要做某事」。what you'd do 是間接問句，語序用「疑問詞 + 主詞 + 動詞」，不是 what would you do。",
+      "vocab": [
+        {
+          "w": "see what you'd do",
+          "type": "phr.",
+          "zh": "看看你會怎麼做",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-009.mp3"
+        }
+      ],
+      "highlights": [
+        "wanted to see",
+        "what you'd do"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 12,
+      "start": 40.84,
+      "end": 42.9,
+      "clipStart": 40.69,
+      "clipEnd": 43.1,
+      "en": "And you didn't disappoint.",
+      "zh": "而你沒有讓我失望。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/12.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/12.mp3",
+      "grammar": "1. 「didn't disappoint」是過去式否定，意思是「沒有令人失望」。disappoint 是動詞「使失望」，disappointed 才是形容詞「感到失望的」。",
+      "vocab": [
+        {
+          "w": "disappoint",
+          "type": "v.",
+          "zh": "使失望",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-010.mp3"
+        }
+      ],
+      "highlights": [
+        "didn't disappoint"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 13,
+      "start": 43.56,
+      "end": 45.8,
+      "clipStart": 43.41,
+      "clipEnd": 46.0,
+      "en": "You let five people die.",
+      "zh": "你讓五個人死了。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/13.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/13.mp3",
+      "grammar": "1. 「let + 受詞 + 原形動詞」表示「讓某人做某事」或「任由某事發生」。這裡 five people die 是「五個人死去」，let 後面的動詞不加 to。",
+      "vocab": [
+        {
+          "w": "let",
+          "type": "v.",
+          "zh": "讓、任由",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-011.mp3"
+        }
+      ],
+      "highlights": [
+        "let five people die"
+      ],
+      "cardId": 2,
+      "card": {
+        "id": 2,
+        "cues": [
+          13
+        ],
+        "highlights": [
+          "let five people die"
+        ],
+        "items": [
+          {
+            "phrase": "let + object + verb",
+            "type": "文法",
+            "zh": "讓某人做某事、任由某事發生"
+          }
+        ],
+        "example": {
+          "en": "Don't let the dog run into the street.",
+          "zh": "別讓狗跑到街上去。"
+        },
+        "exampleTts": "__cursor/assets/good-cop-bat-cop/tts/ex-02.mp3"
+      },
+      "explainAudio": "__cursor/assets/good-cop-bat-cop/explain/card-02.mp3",
+      "explainDuration": 17
+    },
+    {
+      "id": 14,
+      "start": 47.36,
+      "end": 50.6,
+      "clipStart": 47.21,
+      "clipEnd": 50.8,
+      "en": "Then you let Dent take your place.",
+      "zh": "然後你讓丹特頂替你的位置。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/14.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/14.mp3",
+      "grammar": "1. 「take one's place」表示「取代某人的位置」。這句同樣用「let + 受詞 + 原形動詞」：let Dent take your place。",
+      "vocab": [],
+      "highlights": [
+        "let Dent take your place",
+        "take your place"
+      ],
+      "cardId": 3,
+      "card": {
+        "id": 3,
+        "cues": [
+          14
+        ],
+        "highlights": [
+          "let Dent take your place",
+          "take your place"
+        ],
+        "items": [
+          {
+            "phrase": "take one's place",
+            "type": "片語",
+            "zh": "取代某人的位置"
+          }
+        ],
+        "example": {
+          "en": "The young player took his place on the team.",
+          "zh": "那名年輕球員取代了他在隊上的位置。"
+        },
+        "exampleTts": "__cursor/assets/good-cop-bat-cop/tts/ex-03.mp3"
+      },
+      "explainAudio": "__cursor/assets/good-cop-bat-cop/explain/card-03.mp3",
+      "explainDuration": 17
+    },
+    {
+      "id": 15,
+      "start": 51.2,
+      "end": 53.05,
+      "clipStart": 51.05,
+      "clipEnd": 53.12,
+      "en": "Even to a guy like me, that's cold.",
+      "zh": "就算是我這種人，也覺得這太冷血了。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/15.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/15.mp3",
+      "grammar": "1. 「Even to a guy like me」意思是「即使對我這種人來說」。that's cold 裡的 cold 不是天氣冷，而是「冷血、無情」。",
+      "vocab": [
+        {
+          "w": "a guy like me",
+          "type": "phr.",
+          "zh": "像我這樣的人",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-014.mp3"
+        }
+      ],
+      "highlights": [
+        "Even to a guy like me",
+        "that's cold"
+      ],
+      "cardId": 4,
+      "card": {
+        "id": 4,
+        "cues": [
+          15
+        ],
+        "highlights": [
+          "Even to a guy like me",
+          "that's cold"
+        ],
+        "items": [
+          {
+            "phrase": "cold",
+            "type": "adj.",
+            "zh": "冷血的、冷酷無情的"
+          },
+          {
+            "phrase": "even to a guy like me",
+            "type": "片語",
+            "zh": "即使對我這種人來說"
+          }
+        ],
+        "example": {
+          "en": "That was a cold thing to say to your friend.",
+          "zh": "對朋友說那種話，真的很冷酷。"
+        },
+        "exampleTts": "__cursor/assets/good-cop-bat-cop/tts/ex-04.mp3"
+      },
+      "explainAudio": "__cursor/assets/good-cop-bat-cop/explain/card-04.mp3",
+      "explainDuration": 19
+    },
+    {
+      "id": 16,
+      "start": 53.2,
+      "end": 53.9,
+      "clipStart": 53.12,
+      "clipEnd": 53.93,
+      "en": "Where's Dent?",
+      "zh": "丹特在哪？",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/16.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/16.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 17,
+      "start": 53.96,
+      "end": 58.2,
+      "clipStart": 53.93,
+      "clipEnd": 58.4,
+      "en": "Those mob fools want you gone so they can get back to the way things were.",
+      "zh": "那些黑幫蠢貨想除掉你，好回到以前的樣子。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/17.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/17.mp3",
+      "grammar": "1. 「so (that) + 主詞 + can + 原形動詞」表示目的：「好讓……能夠……」。\n2. 「get back to + 名詞」表示「回到某種狀態」。",
+      "vocab": [
+        {
+          "w": "mob",
+          "type": "n.",
+          "zh": "黑幫、犯罪集團",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-015.mp3"
+        },
+        {
+          "w": "get back to",
+          "type": "phr.",
+          "zh": "回到（某種狀態）",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-016.mp3"
+        }
+      ],
+      "highlights": [
+        "mob fools",
+        "so they can",
+        "get back to"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 18,
+      "start": 59.24,
+      "end": 60.6,
+      "clipStart": 59.09,
+      "clipEnd": 60.72,
+      "en": "But I know the truth.",
+      "zh": "但我知道真相。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/18.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/18.mp3",
+      "grammar": "1. 「I know the truth」是簡單的現在式，表示「我知道真相」。But 用來轉折，對比上一句黑幫的想法。",
+      "vocab": [
+        {
+          "w": "truth",
+          "type": "n.",
+          "zh": "真相",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-017.mp3"
+        }
+      ],
+      "highlights": [
+        "know the truth"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 19,
+      "start": 60.84,
+      "end": 62.1,
+      "clipStart": 60.72,
+      "clipEnd": 62.17,
+      "en": "There's no going back.",
+      "zh": "已經沒有回頭路了。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/19.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/19.mp3",
+      "grammar": "1. 「There's no + 動名詞」表示「不可能……、沒辦法……」。going back 是動名詞，所以這裡不是進行式。",
+      "vocab": [
+        {
+          "w": "no going back",
+          "type": "phr.",
+          "zh": "沒有回頭路、回不去了",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-018.mp3"
+        }
+      ],
+      "highlights": [
+        "no going back"
+      ],
+      "cardId": 5,
+      "card": {
+        "id": 5,
+        "cues": [
+          19
+        ],
+        "highlights": [
+          "no going back"
+        ],
+        "items": [
+          {
+            "phrase": "There's no + V-ing",
+            "type": "文法",
+            "zh": "不可能……、沒辦法……"
+          }
+        ],
+        "example": {
+          "en": "There's no telling what he will do next.",
+          "zh": "沒辦法知道他接下來會做什麼。"
+        },
+        "exampleTts": "__cursor/assets/good-cop-bat-cop/tts/ex-05.mp3"
+      },
+      "explainAudio": "__cursor/assets/good-cop-bat-cop/explain/card-05.mp3",
+      "explainDuration": 16
+    },
+    {
+      "id": 20,
+      "start": 62.24,
+      "end": 65.05,
+      "clipStart": 62.17,
+      "clipEnd": 65.12,
+      "en": "You've changed things forever.",
+      "zh": "你已經永遠改變了一切。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/20.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/20.mp3",
+      "grammar": "1. 「You've changed」是現在完成式 have + 過去分詞，表示改變已經發生，而且影響持續到現在。forever 放句尾，強調「永遠」。",
+      "vocab": [
+        {
+          "w": "change",
+          "type": "v.",
+          "zh": "改變",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-019.mp3"
+        },
+        {
+          "w": "forever",
+          "type": "adv.",
+          "zh": "永遠",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-020.mp3"
+        }
+      ],
+      "highlights": [
+        "You've changed things",
+        "forever"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 21,
+      "start": 65.2,
+      "end": 67.3,
+      "clipStart": 65.12,
+      "clipEnd": 67.5,
+      "en": "Then why do you want to kill me?",
+      "zh": "那你為什麼想殺我？",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/21.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/21.mp3",
+      "grammar": "1. 「Why do you want to + 原形動詞」用來問「你為什麼想要……」。Then 在這裡是承接上文的「那……」，不是「然後」。",
+      "vocab": [
+        {
+          "w": "want to",
+          "type": "phr.",
+          "zh": "想要",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-021.mp3"
+        }
+      ],
+      "highlights": [
+        "Then why",
+        "want to kill"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 22,
+      "start": 69.12,
+      "end": 71.3,
+      "clipStart": 68.97,
+      "clipEnd": 71.41,
+      "en": "I don't... I don't want to kill you.",
+      "zh": "我不……我不想殺你。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/22.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/22.mp3",
+      "grammar": "1. 重複「I don't」是說話時的停頓和強調。want to 後面接受詞再加原形動詞：want to kill you。",
+      "vocab": [
+        {
+          "w": "want to kill",
+          "type": "phr.",
+          "zh": "想要殺",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-022.mp3"
+        }
+      ],
+      "highlights": [],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 23,
+      "start": 71.52,
+      "end": 73.05,
+      "clipStart": 71.41,
+      "clipEnd": 73.1,
+      "en": "What would I do without you?",
+      "zh": "沒有你，我該怎麼辦？",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/23.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/23.mp3",
+      "grammar": "1. 「What would I do without you?」是假設語氣：如果沒有你，我會怎麼辦？would 表示想像中的情況，without you 是「沒有你」。",
+      "vocab": [
+        {
+          "w": "without you",
+          "type": "phr.",
+          "zh": "沒有你",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-023.mp3"
+        }
+      ],
+      "highlights": [
+        "What would I do",
+        "without you"
+      ],
+      "cardId": 6,
+      "card": {
+        "id": 6,
+        "cues": [
+          23
+        ],
+        "highlights": [
+          "What would I do",
+          "without you"
+        ],
+        "items": [
+          {
+            "phrase": "What would I do without you?",
+            "type": "句型",
+            "zh": "沒有你，我該怎麼辦？"
+          }
+        ],
+        "example": {
+          "en": "What would I do without my phone?",
+          "zh": "沒有手機，我該怎麼辦？"
+        },
+        "exampleTts": "__cursor/assets/good-cop-bat-cop/tts/ex-06.mp3"
+      },
+      "explainAudio": "__cursor/assets/good-cop-bat-cop/explain/card-06.mp3",
+      "explainDuration": 16
+    },
+    {
+      "id": 24,
+      "start": 73.16,
+      "end": 74.8,
+      "clipStart": 73.1,
+      "clipEnd": 74.84,
+      "en": "Go back to ripping off mob dealers?",
+      "zh": "回去搶黑幫毒販的錢嗎？",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/24.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/24.mp3",
+      "grammar": "1. 「rip off」是口語片語，意思是「搶劫、敲詐、坑人」。go back to + 動名詞表示「回去做某事」，所以是 ripping。",
+      "vocab": [
+        {
+          "w": "rip off",
+          "type": "phr. v.",
+          "zh": "搶劫、敲詐",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-024.mp3"
+        },
+        {
+          "w": "dealer",
+          "type": "n.",
+          "zh": "毒販；商人",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-025.mp3"
+        }
+      ],
+      "highlights": [
+        "Go back to",
+        "ripping off"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 25,
+      "start": 74.88,
+      "end": 77.9,
+      "clipStart": 74.84,
+      "clipEnd": 78.1,
+      "en": "No, no. No. No, you...",
+      "zh": "不，不。不。不，你……",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/25.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/25.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 26,
+      "start": 78.76,
+      "end": 81.1,
+      "clipStart": 78.61,
+      "clipEnd": 81.15,
+      "en": "You complete me.",
+      "zh": "你讓我完整。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/26.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/26.mp3",
+      "grammar": "1. 「complete」這裡是動詞，意思是「使完整」。You complete me. 是「你讓我變得完整」，常用來形容彼此缺一不可。",
+      "vocab": [],
+      "highlights": [
+        "complete me"
+      ],
+      "cardId": 7,
+      "card": {
+        "id": 7,
+        "cues": [
+          26
+        ],
+        "highlights": [
+          "complete me"
+        ],
+        "items": [
+          {
+            "phrase": "complete",
+            "type": "v.",
+            "zh": "使完整、補足"
+          }
+        ],
+        "example": {
+          "en": "The two of them complete each other.",
+          "zh": "他們兩個互補，彼此讓對方完整。"
+        },
+        "exampleTts": "__cursor/assets/good-cop-bat-cop/tts/ex-07.mp3"
+      },
+      "explainAudio": "__cursor/assets/good-cop-bat-cop/explain/card-07.mp3",
+      "explainDuration": 16
+    },
+    {
+      "id": 27,
+      "start": 81.2,
+      "end": 83.05,
+      "clipStart": 81.15,
+      "clipEnd": 83.1,
+      "en": "You're garbage. You kill for money.",
+      "zh": "你是垃圾。你為了錢殺人。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/27.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/27.mp3",
+      "grammar": "1. 「kill for money」的 for 表示目的：「為了錢而殺人」。You're garbage 是很重的罵人說法。",
+      "vocab": [
+        {
+          "w": "garbage",
+          "type": "n.",
+          "zh": "垃圾；廢物（罵人）",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-027.mp3"
+        },
+        {
+          "w": "kill for money",
+          "type": "phr.",
+          "zh": "為錢殺人",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-028.mp3"
+        }
+      ],
+      "highlights": [
+        "You're garbage",
+        "kill for money"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 28,
+      "start": 83.16,
+      "end": 84.2,
+      "clipStart": 83.1,
+      "clipEnd": 84.22,
+      "en": "Don't talk like one of them.",
+      "zh": "別說得像他們一樣。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/28.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/28.mp3",
+      "grammar": "1. 「talk like + 某人」表示「說話的樣子像某人」。\n2. 「one of them」指「他們其中之一」。Don't 開頭是否定命令句。",
+      "vocab": [
+        {
+          "w": "talk like",
+          "type": "phr.",
+          "zh": "說話像……",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-029.mp3"
+        },
+        {
+          "w": "one of them",
+          "type": "phr.",
+          "zh": "他們其中一個",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-030.mp3"
+        }
+      ],
+      "highlights": [
+        "Don't talk like",
+        "one of them"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 29,
+      "start": 84.24,
+      "end": 85.4,
+      "clipStart": 84.22,
+      "clipEnd": 85.6,
+      "en": "You're not.",
+      "zh": "你不是。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/29.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/29.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 30,
+      "start": 85.88,
+      "end": 87.6,
+      "clipStart": 85.73,
+      "clipEnd": 87.8,
+      "en": "Even if you'd like to be.",
+      "zh": "就算你想成為那樣的人。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/30.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/30.mp3",
+      "grammar": "1. 「even if」表示「即使、就算」，後面接受詞子句。you'd like to be 是 you would like to be 的縮寫，語氣比 want 客氣。",
+      "vocab": [
+        {
+          "w": "even if",
+          "type": "conj.",
+          "zh": "即使、就算",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-031.mp3"
+        }
+      ],
+      "highlights": [
+        "Even if",
+        "you'd like to be"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 31,
+      "start": 89.56,
+      "end": 91.7,
+      "clipStart": 89.41,
+      "clipEnd": 91.9,
+      "en": "To them, you're just a freak.",
+      "zh": "在他們眼裡，你只是個怪胎。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/31.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/31.mp3",
+      "grammar": "1. 「To them」意思是「在他們看來、對他們而言」。just 在這裡是「只不過」，帶有輕視的語氣。",
+      "vocab": [
+        {
+          "w": "freak",
+          "type": "n.",
+          "zh": "怪胎",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-032.mp3"
+        },
+        {
+          "w": "to them",
+          "type": "phr.",
+          "zh": "在他們眼裡",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-033.mp3"
+        }
+      ],
+      "highlights": [
+        "To them",
+        "just a freak"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 32,
+      "start": 92.24,
+      "end": 93.4,
+      "clipStart": 92.09,
+      "clipEnd": 93.6,
+      "en": "Like me.",
+      "zh": "就像我一樣。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/32.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/32.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 33,
+      "start": 93.8,
+      "end": 95.3,
+      "clipStart": 93.65,
+      "clipEnd": 95.5,
+      "en": "They need you right now.",
+      "zh": "他們現在需要你。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/33.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/33.mp3",
+      "grammar": "1. 「need + 受詞 + right now」表示「現在就需要」。right 加強 now，意思是「就在此刻、正是現在」。",
+      "vocab": [
+        {
+          "w": "right now",
+          "type": "phr.",
+          "zh": "現在、此刻",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-034.mp3"
+        },
+        {
+          "w": "need",
+          "type": "v.",
+          "zh": "需要",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-035.mp3"
+        }
+      ],
+      "highlights": [
+        "need you",
+        "right now"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 34,
+      "start": 96.64,
+      "end": 98.6,
+      "clipStart": 96.49,
+      "clipEnd": 98.8,
+      "en": "But when they don't...",
+      "zh": "但等到他們不需要的時候……",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/34.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/34.mp3",
+      "grammar": "1. 「when they don't」省略了後面的 need you，完整是 when they don't need you，意思是「當他們不再需要你的時候」。",
+      "vocab": [
+        {
+          "w": "when they don't",
+          "type": "phr.",
+          "zh": "當他們不再（需要）時",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-036.mp3"
+        }
+      ],
+      "highlights": [
+        "when they don't"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 35,
+      "start": 99.24,
+      "end": 100.8,
+      "clipStart": 99.09,
+      "clipEnd": 100.88,
+      "en": "They'll cast you out.",
+      "zh": "他們就會把你掃地出門。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/35.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/35.mp3",
+      "grammar": "1. 「cast out」意思是「驅逐、趕走、拋棄」。they'll 是 they will 的縮寫，表示之後會發生的事。",
+      "vocab": [],
+      "highlights": [
+        "cast you out"
+      ],
+      "cardId": 8,
+      "card": {
+        "id": 8,
+        "cues": [
+          35
+        ],
+        "highlights": [
+          "cast you out"
+        ],
+        "items": [
+          {
+            "phrase": "cast out",
+            "type": "phr. v.",
+            "zh": "驅逐、趕走"
+          }
+        ],
+        "example": {
+          "en": "He was cast out by his own family.",
+          "zh": "他被自己的家人趕了出去。"
+        },
+        "exampleTts": "__cursor/assets/good-cop-bat-cop/tts/ex-08.mp3"
+      },
+      "explainAudio": "__cursor/assets/good-cop-bat-cop/explain/card-08.mp3",
+      "explainDuration": 17
+    },
+    {
+      "id": 36,
+      "start": 100.96,
+      "end": 102.2,
+      "clipStart": 100.88,
+      "clipEnd": 102.3,
+      "en": "Like a leper.",
+      "zh": "像痲瘋病人一樣。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/36.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/36.mp3",
+      "grammar": "1. 「like + 名詞」用來比喻：「像……一樣」。leper 是痲瘋病人，引申為被社會排擠的人。",
+      "vocab": [
+        {
+          "w": "leper",
+          "type": "n.",
+          "zh": "痲瘋病人；被排擠的人",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-038.mp3"
+        }
+      ],
+      "highlights": [
+        "Like a leper"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 37,
+      "start": 102.4,
+      "end": 105.6,
+      "clipStart": 102.3,
+      "clipEnd": 105.8,
+      "en": "See, their morals, they're cold.",
+      "zh": "你看，他們的道德觀，冷酷得很。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/37.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/37.mp3",
+      "grammar": "1. 「See,」放句首是口語的「你看、你瞧」，用來引出說明。cold 再次表示「冷酷、無情」，呼應前面的 that's cold。",
+      "vocab": [
+        {
+          "w": "morals",
+          "type": "n.",
+          "zh": "道德觀",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-039.mp3"
+        },
+        {
+          "w": "cold",
+          "type": "adj.",
+          "zh": "冷酷的",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-040.mp3"
+        }
+      ],
+      "highlights": [
+        "their morals",
+        "they're cold"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 38,
+      "start": 106.6,
+      "end": 108.2,
+      "clipStart": 106.45,
+      "clipEnd": 108.4,
+      "en": "They're a bad joke.",
+      "zh": "根本是個爛笑話。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/38.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/38.mp3",
+      "grammar": "1. 「a bad joke」字面是「不好笑的笑話」，這裡比喻「荒唐、可笑的東西」，意思是他們的道德根本站不住腳。",
+      "vocab": [
+        {
+          "w": "a bad joke",
+          "type": "phr.",
+          "zh": "爛笑話；荒唐可笑的事",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-041.mp3"
+        }
+      ],
+      "highlights": [
+        "a bad joke"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 39,
+      "start": 108.8,
+      "end": 111.6,
+      "clipStart": 108.65,
+      "clipEnd": 111.8,
+      "en": "And dropped at the first sign of trouble.",
+      "zh": "一遇到麻煩就拋棄。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/39.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/39.mp3",
+      "grammar": "1. dropped 前面省略了 They're，完整是 They're dropped。\n2. 「at the first sign of + 名詞」表示「一出現……的跡象就……」。",
+      "vocab": [
+        {
+          "w": "trouble",
+          "type": "n.",
+          "zh": "麻煩",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-043.mp3"
+        }
+      ],
+      "highlights": [
+        "dropped",
+        "at the first sign of trouble"
+      ],
+      "cardId": 9,
+      "card": {
+        "id": 9,
+        "cues": [
+          39
+        ],
+        "highlights": [
+          "dropped",
+          "at the first sign of trouble"
+        ],
+        "items": [
+          {
+            "phrase": "at the first sign of",
+            "type": "片語",
+            "zh": "一有……的跡象就"
+          }
+        ],
+        "example": {
+          "en": "She left at the first sign of trouble.",
+          "zh": "她一察覺有麻煩就離開了。"
+        },
+        "exampleTts": "__cursor/assets/good-cop-bat-cop/tts/ex-09.mp3"
+      },
+      "explainAudio": "__cursor/assets/good-cop-bat-cop/explain/card-09.mp3",
+      "explainDuration": 18
+    },
+    {
+      "id": 40,
+      "start": 113.04,
+      "end": 116,
+      "clipStart": 112.89,
+      "clipEnd": 116.14,
+      "en": "They're only as good as the world allows them to be.",
+      "zh": "他們的良善，只到這個世界允許的程度。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/40.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/40.mp3",
+      "grammar": "1. 「only as + 形容詞 + as + 子句」表示「頂多只能……到……的程度」。allow + 受詞 + to + 原形動詞是「允許某人做某事」。",
+      "vocab": [
+        {
+          "w": "allow",
+          "type": "v.",
+          "zh": "允許",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-044.mp3"
+        },
+        {
+          "w": "only as good as",
+          "type": "phr.",
+          "zh": "頂多只能好到……的程度",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-045.mp3"
+        }
+      ],
+      "highlights": [
+        "only as good as",
+        "allows them to be"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 41,
+      "start": 116.28,
+      "end": 117.05,
+      "clipStart": 116.14,
+      "clipEnd": 117.09,
+      "en": "I'll show you.",
+      "zh": "我來證明給你看。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/41.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/41.mp3",
+      "grammar": "1. 「I'll show you.」是 I'll = I will，表示「我會讓你看到、我證明給你看」。show 在這裡不是單純「展示物品」。",
+      "vocab": [
+        {
+          "w": "show",
+          "type": "v.",
+          "zh": "證明、讓人看見",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-046.mp3"
+        }
+      ],
+      "highlights": [
+        "I'll show you"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 42,
+      "start": 117.12,
+      "end": 124.6,
+      "clipStart": 117.09,
+      "clipEnd": 124.8,
+      "en": "When the chips are down, these... uh, these civilized people, they'll eat each other.",
+      "zh": "等到情勢危急，這些……呃，這些文明人，就會自相殘殺。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/42.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/42.mp3",
+      "grammar": "1. 「When the chips are down」是慣用語，意思是「在關鍵時刻、情勢危急的時候」。\n2. 「eat each other」比喻互相殘殺。",
+      "vocab": [
+        {
+          "w": "civilized",
+          "type": "adj.",
+          "zh": "文明的",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-048.mp3"
+        }
+      ],
+      "highlights": [
+        "When the chips are down",
+        "civilized people",
+        "eat each other"
+      ],
+      "cardId": 10,
+      "card": {
+        "id": 10,
+        "cues": [
+          42
+        ],
+        "highlights": [
+          "When the chips are down",
+          "civilized people"
+        ],
+        "items": [
+          {
+            "phrase": "when the chips are down",
+            "type": "慣用語",
+            "zh": "情勢危急、關鍵時刻"
+          },
+          {
+            "phrase": "eat each other",
+            "type": "片語",
+            "zh": "自相殘殺"
+          }
+        ],
+        "example": {
+          "en": "When the chips are down, you learn who your real friends are.",
+          "zh": "情勢危急的時候，你才知道誰是真正的朋友。"
+        },
+        "exampleTts": "__cursor/assets/good-cop-bat-cop/tts/ex-10.mp3"
+      },
+      "explainAudio": "__cursor/assets/good-cop-bat-cop/explain/card-10.mp3",
+      "explainDuration": 20
+    },
+    {
+      "id": 43,
+      "start": 125.76,
+      "end": 127.6,
+      "clipStart": 125.61,
+      "clipEnd": 127.8,
+      "en": "See, I'm not a monster.",
+      "zh": "你看，我不是怪物。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/43.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/43.mp3",
+      "grammar": "1. 「I'm not a monster.」是否定句，用 be 動詞 + not。See 同樣是口語的「你看」。",
+      "vocab": [
+        {
+          "w": "monster",
+          "type": "n.",
+          "zh": "怪物",
+          "audio": "__cursor/assets/good-cop-bat-cop/tts/w-050.mp3"
+        }
+      ],
+      "highlights": [
+        "not a monster"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 44,
+      "start": 129.44,
+      "end": 131.4,
+      "clipStart": 129.29,
+      "clipEnd": 131.6,
+      "en": "I'm just ahead of the curve.",
+      "zh": "我只是走在時代前面。",
+      "movie": "__cursor/assets/good-cop-bat-cop/movie/44.mp3",
+      "tts": "__cursor/assets/good-cop-bat-cop/tts/44.mp3",
+      "grammar": "1. 「ahead of the curve」是慣用語，意思是「領先潮流、比別人早一步」。just 在這裡是「只是」，小丑用來替自己辯解。",
+      "vocab": [],
+      "highlights": [
+        "ahead of the curve"
+      ],
+      "cardId": 11,
+      "card": {
+        "id": 11,
+        "cues": [
+          44
+        ],
+        "highlights": [
+          "ahead of the curve"
+        ],
+        "items": [
+          {
+            "phrase": "ahead of the curve",
+            "type": "慣用語",
+            "zh": "領先潮流、走在前面"
+          }
+        ],
+        "example": {
+          "en": "This company is ahead of the curve in electric cars.",
+          "zh": "這家公司在電動車方面走在前面。"
+        },
+        "exampleTts": "__cursor/assets/good-cop-bat-cop/tts/ex-11.mp3"
+      },
+      "explainAudio": "__cursor/assets/good-cop-bat-cop/explain/card-11.mp3",
+      "explainDuration": 19
+    }
+  ]
+}

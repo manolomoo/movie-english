@@ -1,0 +1,963 @@
+{
+  "id": "joker-rachel",
+  "title": "小丑在派對上威脅瑞秋",
+  "titleEn": "Joker Threatens Rachel",
+  "film": "黑暗騎士 The Dark Knight",
+  "year": 2008,
+  "duration": "2:57",
+  "youtube": "https://www.youtube.com/watch?v=7C5bSEZnywQ",
+  "youtubeId": "7C5bSEZnywQ",
+  "youtubeShort": "https://youtu.be/7C5bSEZnywQ",
+  "sourceTitle": "The Dark Knight (2008) 4K - Joker Threatens Rachel | Movieclips",
+  "channel": "Movieclips",
+  "sentenceCount": 35,
+  "sentences": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 1.62,
+      "clipStart": 0,
+      "clipEnd": 1.82,
+      "en": "Well, hello, beautiful.",
+      "zh": "喲，你好啊，美女。",
+      "movie": "__cursor/assets/joker-rachel/movie/01.mp3",
+      "tts": "__cursor/assets/joker-rachel/tts/01.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "skip": true
+    },
+    {
+      "id": 2,
+      "start": 4.5,
+      "end": 6.66,
+      "clipStart": 4.35,
+      "clipEnd": 6.86,
+      "en": "You must be Harvey's squeeze.",
+      "zh": "你一定就是哈維的女人吧。",
+      "movie": "__cursor/assets/joker-rachel/movie/02.mp3",
+      "tts": "__cursor/assets/joker-rachel/tts/02.mp3",
+      "grammar": "1. 「must be」表示根據情況做出的推測，意思是「一定是、想必是」，語氣很肯定。\n2. squeeze 原意是「擠、捏」，口語俚語裡可以指「女友、情人」，Harvey's squeeze 就是「哈維的女人」，帶點輕佻、不禮貌的語氣。",
+      "vocab": [
+        {
+          "w": "must be",
+          "type": "phr.",
+          "zh": "一定是（推測）",
+          "audio": "__cursor/assets/joker-rachel/tts/w-001.mp3"
+        }
+      ],
+      "highlights": [
+        "Harvey's squeeze"
+      ],
+      "cardId": 1,
+      "card": {
+        "id": 1,
+        "cues": [
+          2
+        ],
+        "highlights": [
+          "Harvey's squeeze"
+        ],
+        "items": [
+          {
+            "phrase": "squeeze",
+            "type": "口語俚語",
+            "zh": "（某人的）女友、情人"
+          }
+        ],
+        "example": {
+          "en": "Is that your new squeeze?",
+          "zh": "那是你的新女友嗎？"
+        },
+        "exampleTts": "__cursor/assets/joker-rachel/tts/ex-01.mp3"
+      },
+      "explainAudio": "__cursor/assets/joker-rachel/explain/card-01.mp3",
+      "explainDuration": 20
+    },
+    {
+      "id": 3,
+      "start": 9.0,
+      "end": 10.5,
+      "clipStart": 8.85,
+      "clipEnd": 10.7,
+      "en": "And you are beautiful.",
+      "zh": "而你，確實很美。",
+      "movie": "__cursor/assets/joker-rachel/movie/03.mp3",
+      "tts": "__cursor/assets/joker-rachel/tts/03.mp3",
+      "grammar": "1. 「And you are beautiful.」把重音放在 are 上，強調「而你確實很美」，是小丑故意拖長的讚美。",
+      "vocab": [
+        {
+          "w": "beautiful",
+          "type": "adj.",
+          "zh": "美麗的",
+          "audio": "__cursor/assets/joker-rachel/tts/w-002.mp3"
+        }
+      ],
+      "highlights": [
+        "you are beautiful"
+      ],
+      "cardId": null
+    },
+    {
+      "id": 4,
+      "start": 18.52,
+      "end": 19.74,
+      "clipStart": 18.37,
+      "clipEnd": 19.94,
+      "en": "Well, you look nervous.",
+      "zh": "嗯，你看起來很緊張。",
+      "movie": "__cursor/assets/joker-rachel/movie/04.mp3",
+      "tts": "__cursor/assets/joker-rachel/tts/04.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "skip": true
+    },
+    {
+      "id": 5,
+      "start": 20.26,
+      "end": 21.38,
+      "clipStart": 20.11,
+      "clipEnd": 21.58,
+      "en": "Is it the scars?",
+      "zh": "是因為這些疤嗎？",
+      "movie": "__cursor/assets/joker-rachel/movie/05.mp3",
+      "tts": "__cursor/assets/joker-rachel/tts/05.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "skip": true
+    },
+    {
+      "id": 6,
+      "start": 23.26,
+      "end": 24.72,
+      "clipStart": 23.11,
+      "clipEnd": 24.92,
+      "en": "You want to know how I got them?",
+      "zh": "想知道我這些疤是怎麼來的嗎？",
+      "movie": "__cursor/assets/joker-rachel/movie/06.mp3",
+      "tts": "__cursor/assets/joker-rachel/tts/06.mp3",
+      "grammar": "1. 「want to know + 疑問詞子句」表示「想知道……」，後面用 how I got them 這種直述句語序，不用倒裝。\n2. them 指前一句的 the scars；get 在這裡指「得到、留下」，how I got them 就是「這些疤是怎麼來的」。",
+      "vocab": [
+        {
+          "w": "scar",
+          "type": "n.",
+          "zh": "疤痕",
+          "audio": "__cursor/assets/joker-rachel/tts/w-003.mp3"
+        },
+        {
+          "w": "get (scars)",
+          "type": "v.",
+          "zh": "（疤）是怎麼來的",
+          "audio": "__cursor/assets/joker-rachel/tts/w-004.mp3"
+        }
+      ],
+      "highlights": [
+        "want to know how"
+      ],
+      "cardId": null
+    },
+    {
+      "id": 7,
+      "start": 26.7,
+      "end": 27.42,
+      "clipStart": 26.55,
+      "clipEnd": 27.59,
+      "en": "Come here.",
+      "zh": "過來。",
+      "movie": "__cursor/assets/joker-rachel/movie/07.mp3",
+      "tts": "__cursor/assets/joker-rachel/tts/07.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "skip": true
+    },
+    {
+      "id": 8,
+      "start": 27.76,
+      "end": 28.36,
+      "clipStart": 27.59,
+      "clipEnd": 28.56,
+      "en": "Hey.",
+      "zh": "嘿。",
+      "movie": "__cursor/assets/joker-rachel/movie/08.mp3",
+      "tts": "__cursor/assets/joker-rachel/tts/08.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "skip": true
+    },
+    {
+      "id": 9,
+      "start": 30.0,
+      "end": 30.48,
+      "clipStart": 29.85,
+      "clipEnd": 30.68,
+      "en": "Look at me.",
+      "zh": "看著我。",
+      "movie": "__cursor/assets/joker-rachel/movie/09.mp3",
+      "tts": "__cursor/assets/joker-rachel/tts/09.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "skip": true
+    },
+    {
+      "id": 10,
+      "start": 31.84,
+      "end": 33.08,
+      "clipStart": 31.69,
+      "clipEnd": 33.14,
+      "en": "So I had a wife.",
+      "zh": "我以前有個老婆。",
+      "movie": "__cursor/assets/joker-rachel/movie/10.mp3",
+      "tts": "__cursor/assets/joker-rachel/tts/10.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "skip": true
+    },
+    {
+      "id": 11,
+      "start": 33.2,
+      "end": 35.64,
+      "clipStart": 33.14,
+      "clipEnd": 35.84,
+      "en": "She was beautiful, like you.",
+      "zh": "她很漂亮，就像你一樣。",
+      "movie": "__cursor/assets/joker-rachel/movie/11.mp3",
+      "tts": "__cursor/assets/joker-rachel/tts/11.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "skip": true
+    },
+    {
+      "id": 12,
+      "start": 36.84,
+      "end": 40.8,
+      "clipStart": 36.69,
+      "clipEnd": 41.0,
+      "en": "Who tells me I worry too much.",
+      "zh": "她總是跟我說，我想太多了。",
+      "movie": "__cursor/assets/joker-rachel/movie/12.mp3",
+      "tts": "__cursor/assets/joker-rachel/tts/12.mp3",
+      "grammar": "1. 這裡的 Who 是關係代名詞，接續上一句的 a wife，補充描述「她是一個會……的人」。\n2. 連續三句都用 Who 開頭（Who tells me... / Who tells me... / Who gambles...），是小丑刻意的排比，讓故事聽起來像在慢慢鋪陳。",
+      "vocab": [
+        {
+          "w": "worry too much",
+          "type": "phr.",
+          "zh": "想太多、過度擔心",
+          "audio": "__cursor/assets/joker-rachel/tts/w-005.mp3"
+        }
+      ],
+      "highlights": [
+        "Who tells me"
+      ],
+      "cardId": null
+    },
+    {
+      "id": 13,
+      "start": 41.24,
+      "end": 43.5,
+      "clipStart": 41.09,
+      "clipEnd": 43.7,
+      "en": "Who tells me I ought to smile more.",
+      "zh": "她總是跟我說，我應該多笑一點。",
+      "movie": "__cursor/assets/joker-rachel/movie/13.mp3",
+      "tts": "__cursor/assets/joker-rachel/tts/13.mp3",
+      "grammar": "1. 「ought to + 原形動詞」意思和 should 很接近，表示「應該……」，語氣稍微正式或老派一點。\n2. ought to 後面一定要接 to，不能直接接動詞；否定是 ought not to。",
+      "vocab": [
+        {
+          "w": "smile more",
+          "type": "phr.",
+          "zh": "多笑一點",
+          "audio": "__cursor/assets/joker-rachel/tts/w-006.mp3"
+        }
+      ],
+      "highlights": [
+        "ought to smile more"
+      ],
+      "cardId": 2,
+      "card": {
+        "id": 2,
+        "cues": [
+          13
+        ],
+        "highlights": [
+          "ought to smile more"
+        ],
+        "items": [
+          {
+            "phrase": "ought to + V",
+            "type": "情態動詞",
+            "zh": "應該……"
+          }
+        ],
+        "example": {
+          "en": "You ought to get some rest.",
+          "zh": "你應該休息一下。"
+        },
+        "exampleTts": "__cursor/assets/joker-rachel/tts/ex-02.mp3"
+      },
+      "explainAudio": "__cursor/assets/joker-rachel/explain/card-02.mp3",
+      "explainDuration": 17
+    },
+    {
+      "id": 14,
+      "start": 44.54,
+      "end": 48.34,
+      "clipStart": 44.39,
+      "clipEnd": 48.44,
+      "en": "Who gambles and gets in deep with the sharks.",
+      "zh": "她愛賭博，結果欠了一屁股債，惹上那些放高利貸的狠角色。",
+      "movie": "__cursor/assets/joker-rachel/movie/14.mp3",
+      "tts": "__cursor/assets/joker-rachel/tts/14.mp3",
+      "grammar": "1. 「get in deep with + 人」表示和某人（通常是不好惹的人）牽扯很深，常指欠債或捲入麻煩。\n2. shark 原意是鯊魚，這裡比喻放高利貸、心狠手辣的人，也就是 loan shark（高利貸業者）。",
+      "vocab": [
+        {
+          "w": "gamble",
+          "type": "v.",
+          "zh": "賭博",
+          "audio": "__cursor/assets/joker-rachel/tts/w-007.mp3"
+        },
+        {
+          "w": "shark",
+          "type": "n.",
+          "zh": "鯊魚；放高利貸的人",
+          "audio": "__cursor/assets/joker-rachel/tts/w-008.mp3"
+        }
+      ],
+      "highlights": [
+        "gets in deep with the sharks"
+      ],
+      "cardId": 3,
+      "card": {
+        "id": 3,
+        "cues": [
+          14
+        ],
+        "highlights": [
+          "gets in deep with the sharks"
+        ],
+        "items": [
+          {
+            "phrase": "get in deep with ...",
+            "type": "口語片語",
+            "zh": "和……牽扯很深、欠……很多"
+          }
+        ],
+        "example": {
+          "en": "He got in deep with some dangerous people.",
+          "zh": "他和一些危險人物牽扯很深。"
+        },
+        "exampleTts": "__cursor/assets/joker-rachel/tts/ex-03.mp3"
+      },
+      "explainAudio": "__cursor/assets/joker-rachel/explain/card-03.mp3",
+      "explainDuration": 21
+    },
+    {
+      "id": 15,
+      "start": 48.54,
+      "end": 52.08,
+      "clipStart": 48.44,
+      "clipEnd": 52.28,
+      "en": "One day, they carve her face.",
+      "zh": "有一天，他們把她的臉割花了。",
+      "movie": "__cursor/assets/joker-rachel/movie/15.mp3",
+      "tts": "__cursor/assets/joker-rachel/tts/15.mp3",
+      "grammar": "1. carve 原意是「雕刻」，這裡指用刀「割、劃」臉，畫面感很強。\n2. 「One day」放句首，用來開始講故事裡的某一天：「有一天……」。",
+      "vocab": [
+        {
+          "w": "carve",
+          "type": "v.",
+          "zh": "雕刻；割、劃",
+          "audio": "__cursor/assets/joker-rachel/tts/w-009.mp3"
+        }
+      ],
+      "highlights": [
+        "carve her face"
+      ],
+      "cardId": null
+    },
+    {
+      "id": 16,
+      "start": 53.42,
+      "end": 54.86,
+      "clipStart": 53.27,
+      "clipEnd": 55.06,
+      "en": "And we have no money for surgeries.",
+      "zh": "而我們沒錢動手術。",
+      "movie": "__cursor/assets/joker-rachel/movie/16.mp3",
+      "tts": "__cursor/assets/joker-rachel/tts/16.mp3",
+      "grammar": "1. 「have no money for + 名詞」表示「沒錢做／買……」。\n2. surgery 指外科手術，這裡用複數 surgeries，指好幾次整形手術。",
+      "vocab": [
+        {
+          "w": "surgery",
+          "type": "n.",
+          "zh": "手術",
+          "audio": "__cursor/assets/joker-rachel/tts/w-010.mp3"
+        }
+      ],
+      "highlights": [
+        "no money for surgeries"
+      ],
+      "cardId": null
+    },
+    {
+      "id": 17,
+      "start": 55.3,
+      "end": 56.64,
+      "clipStart": 55.15,
+      "clipEnd": 56.84,
+      "en": "She can't take it.",
+      "zh": "她承受不住。",
+      "movie": "__cursor/assets/joker-rachel/movie/17.mp3",
+      "tts": "__cursor/assets/joker-rachel/tts/17.mp3",
+      "grammar": "1. 「can't take it」表示「承受不住、受不了」，it 指前面提到的痛苦或打擊，這裡指臉被毀容。\n2. take 在這裡不是「拿」，而是「承受、忍受」，和 can't stand、can't bear 意思相近。",
+      "vocab": [],
+      "highlights": [
+        "can't take it"
+      ],
+      "cardId": 4,
+      "card": {
+        "id": 4,
+        "cues": [
+          17
+        ],
+        "highlights": [
+          "can't take it"
+        ],
+        "items": [
+          {
+            "phrase": "can't take it",
+            "type": "口語片語",
+            "zh": "承受不住、受不了"
+          }
+        ],
+        "example": {
+          "en": "The pressure was too much, and he couldn't take it.",
+          "zh": "壓力太大了，他承受不住。"
+        },
+        "exampleTts": "__cursor/assets/joker-rachel/tts/ex-04.mp3"
+      },
+      "explainAudio": "__cursor/assets/joker-rachel/explain/card-04.mp3",
+      "explainDuration": 16
+    },
+    {
+      "id": 18,
+      "start": 57.78,
+      "end": 59.68,
+      "clipStart": 57.63,
+      "clipEnd": 59.88,
+      "en": "I just want to see her smile again.",
+      "zh": "我只是想再看到她的笑容。",
+      "movie": "__cursor/assets/joker-rachel/movie/18.mp3",
+      "tts": "__cursor/assets/joker-rachel/tts/18.mp3",
+      "grammar": "1. 「want to + 原形動詞」表示「想要做某事」。\n2. just 在這裡有「只是、只不過」的意思，讓語氣聽起來像在替自己辯解。",
+      "vocab": [
+        {
+          "w": "smile again",
+          "type": "phr.",
+          "zh": "再次微笑",
+          "audio": "__cursor/assets/joker-rachel/tts/w-011.mp3"
+        }
+      ],
+      "highlights": [
+        "see her smile again"
+      ],
+      "cardId": null
+    },
+    {
+      "id": 19,
+      "start": 61.14,
+      "end": 64.34,
+      "clipStart": 60.99,
+      "clipEnd": 64.54,
+      "en": "I just want her to know that I don't care about the scars.",
+      "zh": "我只是想讓她知道，我不在乎那些疤。",
+      "movie": "__cursor/assets/joker-rachel/movie/19.mp3",
+      "tts": "__cursor/assets/joker-rachel/tts/19.mp3",
+      "grammar": "1. 「want + 人 + to + 原形動詞」表示「想要某人做某事」，這裡是 want her to know，「想讓她知道」。\n2. 「know that + 子句」引出知道的內容；「don't care about + 名詞」表示「不在乎……」。",
+      "vocab": [
+        {
+          "w": "care about",
+          "type": "phr. v.",
+          "zh": "在乎、在意",
+          "audio": "__cursor/assets/joker-rachel/tts/w-012.mp3"
+        }
+      ],
+      "highlights": [
+        "want her to know"
+      ],
+      "cardId": 5,
+      "card": {
+        "id": 5,
+        "cues": [
+          19
+        ],
+        "highlights": [
+          "want her to know"
+        ],
+        "items": [
+          {
+            "phrase": "want + 人 + to V",
+            "type": "句型",
+            "zh": "想要某人做某事"
+          }
+        ],
+        "example": {
+          "en": "I want you to know that I'm proud of you.",
+          "zh": "我想讓你知道，我為你感到驕傲。"
+        },
+        "exampleTts": "__cursor/assets/joker-rachel/tts/ex-05.mp3"
+      },
+      "explainAudio": "__cursor/assets/joker-rachel/explain/card-05.mp3",
+      "explainDuration": 17
+    },
+    {
+      "id": 20,
+      "start": 66.56,
+      "end": 72.22,
+      "clipStart": 66.41,
+      "clipEnd": 72.42,
+      "en": "So, I stick a razor in my mouth and do this to myself.",
+      "zh": "所以，我把刀片塞進嘴裡，對自己這樣割下去。",
+      "movie": "__cursor/assets/joker-rachel/movie/20.mp3",
+      "tts": "__cursor/assets/joker-rachel/tts/20.mp3",
+      "grammar": "1. 「stick A in B」表示「把 A 插進、塞進 B」。\n2. 「do this to myself」的 myself 是反身代名詞，表示動作回到自己身上：「對自己做這件事」。",
+      "vocab": [
+        {
+          "w": "razor",
+          "type": "n.",
+          "zh": "剃刀、刀片",
+          "audio": "__cursor/assets/joker-rachel/tts/w-013.mp3"
+        },
+        {
+          "w": "stick ... in",
+          "type": "v.",
+          "zh": "把……塞進",
+          "audio": "__cursor/assets/joker-rachel/tts/w-014.mp3"
+        }
+      ],
+      "highlights": [
+        "stick a razor in my mouth",
+        "do this to myself"
+      ],
+      "cardId": null
+    },
+    {
+      "id": 21,
+      "start": 73.02,
+      "end": 74.06,
+      "clipStart": 72.87,
+      "clipEnd": 74.26,
+      "en": "And you know what?",
+      "zh": "結果你知道怎樣嗎？",
+      "movie": "__cursor/assets/joker-rachel/movie/21.mp3",
+      "tts": "__cursor/assets/joker-rachel/tts/21.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "skip": true
+    },
+    {
+      "id": 22,
+      "start": 74.98,
+      "end": 77.22,
+      "clipStart": 74.83,
+      "clipEnd": 77.42,
+      "en": "She can't stand the sight of me.",
+      "zh": "她光是看到我就受不了。",
+      "movie": "__cursor/assets/joker-rachel/movie/22.mp3",
+      "tts": "__cursor/assets/joker-rachel/tts/22.mp3",
+      "grammar": "1. 「can't stand + 名詞／V-ing」表示「受不了、無法忍受」。\n2. 「the sight of ...」指「看到……的景象」，合起來 can't stand the sight of me 就是「光看到我就受不了」，比 can't stand me 更生動。",
+      "vocab": [
+        {
+          "w": "sight",
+          "type": "n.",
+          "zh": "景象；看見",
+          "audio": "__cursor/assets/joker-rachel/tts/w-015.mp3"
+        }
+      ],
+      "highlights": [
+        "can't stand the sight of me"
+      ],
+      "cardId": 6,
+      "card": {
+        "id": 6,
+        "cues": [
+          22
+        ],
+        "highlights": [
+          "can't stand the sight of me"
+        ],
+        "items": [
+          {
+            "phrase": "can't stand the sight of ...",
+            "type": "慣用語",
+            "zh": "光看到……就受不了"
+          }
+        ],
+        "example": {
+          "en": "I can't stand the sight of blood.",
+          "zh": "我光看到血就受不了。"
+        },
+        "exampleTts": "__cursor/assets/joker-rachel/tts/ex-06.mp3"
+      },
+      "explainAudio": "__cursor/assets/joker-rachel/explain/card-06.mp3",
+      "explainDuration": 18
+    },
+    {
+      "id": 23,
+      "start": 78.34,
+      "end": 79.46,
+      "clipStart": 78.19,
+      "clipEnd": 79.66,
+      "en": "She leaves.",
+      "zh": "她離開了我。",
+      "movie": "__cursor/assets/joker-rachel/movie/23.mp3",
+      "tts": "__cursor/assets/joker-rachel/tts/23.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "skip": true
+    },
+    {
+      "id": 24,
+      "start": 80.56,
+      "end": 82.3,
+      "clipStart": 80.41,
+      "clipEnd": 82.5,
+      "en": "Now I see the funny side.",
+      "zh": "現在，我看到了好笑的一面。",
+      "movie": "__cursor/assets/joker-rachel/movie/24.mp3",
+      "tts": "__cursor/assets/joker-rachel/tts/24.mp3",
+      "grammar": "1. 「see the funny side (of something)」表示在倒楣或不愉快的事情中看到好笑的一面，也就是苦中作樂、往好處想。\n2. 小丑用這句帶出下一句「現在我永遠都在笑」，把悲劇講成笑話，語氣很諷刺。",
+      "vocab": [],
+      "highlights": [
+        "see the funny side"
+      ],
+      "cardId": 7,
+      "card": {
+        "id": 7,
+        "cues": [
+          24
+        ],
+        "highlights": [
+          "see the funny side"
+        ],
+        "items": [
+          {
+            "phrase": "see the funny side",
+            "type": "慣用語",
+            "zh": "看到好笑的一面、往好處想"
+          }
+        ],
+        "example": {
+          "en": "Try to see the funny side of it.",
+          "zh": "試著看看這件事好笑的一面吧。"
+        },
+        "exampleTts": "__cursor/assets/joker-rachel/tts/ex-07.mp3"
+      },
+      "explainAudio": "__cursor/assets/joker-rachel/explain/card-07.mp3",
+      "explainDuration": 17
+    },
+    {
+      "id": 25,
+      "start": 83.78,
+      "end": 85.64,
+      "clipStart": 83.63,
+      "clipEnd": 85.84,
+      "en": "Now I'm always smiling.",
+      "zh": "現在，我永遠都在笑。",
+      "movie": "__cursor/assets/joker-rachel/movie/25.mp3",
+      "tts": "__cursor/assets/joker-rachel/tts/25.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "skip": true
+    },
+    {
+      "id": 26,
+      "start": 88.64,
+      "end": 90.4,
+      "clipStart": 88.49,
+      "clipEnd": 90.6,
+      "en": "You got a little fight in you.",
+      "zh": "你還挺有骨氣的嘛。",
+      "movie": "__cursor/assets/joker-rachel/movie/26.mp3",
+      "tts": "__cursor/assets/joker-rachel/tts/26.mp3",
+      "grammar": "1. 「have (some) fight in + 人」表示某人有鬥志、不服輸、敢反抗，fight 在這裡是名詞「鬥志」。\n2. 原句省略了開頭的 You've got，口語裡很常見；a little 帶點調侃，意思是「還挺有骨氣的嘛」。",
+      "vocab": [
+        {
+          "w": "fight",
+          "type": "n.",
+          "zh": "鬥志、反抗的勁",
+          "audio": "__cursor/assets/joker-rachel/tts/w-016.mp3"
+        }
+      ],
+      "highlights": [
+        "a little fight in you"
+      ],
+      "cardId": 8,
+      "card": {
+        "id": 8,
+        "cues": [
+          26
+        ],
+        "highlights": [
+          "a little fight in you"
+        ],
+        "items": [
+          {
+            "phrase": "have a little fight in ...",
+            "type": "口語片語",
+            "zh": "有骨氣、不服輸"
+          }
+        ],
+        "example": {
+          "en": "She's small, but she has a lot of fight in her.",
+          "zh": "她個子小，但非常不服輸。"
+        },
+        "exampleTts": "__cursor/assets/joker-rachel/tts/ex-08.mp3"
+      },
+      "explainAudio": "__cursor/assets/joker-rachel/explain/card-08.mp3",
+      "explainDuration": 20
+    },
+    {
+      "id": 27,
+      "start": 91.04,
+      "end": 92.14,
+      "clipStart": 90.89,
+      "clipEnd": 92.27,
+      "en": "I like that.",
+      "zh": "我喜歡。",
+      "movie": "__cursor/assets/joker-rachel/movie/27.mp3",
+      "tts": "__cursor/assets/joker-rachel/tts/27.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "skip": true
+    },
+    {
+      "id": 28,
+      "start": 92.4,
+      "end": 93.64,
+      "clipStart": 92.27,
+      "clipEnd": 93.84,
+      "en": "Then you're gonna love me.",
+      "zh": "那你一定會愛上我的。",
+      "movie": "__cursor/assets/joker-rachel/movie/28.mp3",
+      "tts": "__cursor/assets/joker-rachel/tts/28.mp3",
+      "grammar": "1. 「be going to + 原形動詞」表示「將要、一定會」，口語常說成 gonna。\n2. 句首 Then 表示「那麼、這樣的話」，接續前一句的意思。",
+      "vocab": [
+        {
+          "w": "gonna",
+          "type": "口語",
+          "zh": "= going to，將要",
+          "audio": "__cursor/assets/joker-rachel/tts/w-017.mp3"
+        }
+      ],
+      "highlights": [
+        "gonna love me"
+      ],
+      "cardId": null
+    },
+    {
+      "id": 29,
+      "start": 122.12,
+      "end": 123.06,
+      "clipStart": 121.97,
+      "clipEnd": 123.21,
+      "en": "Drop the gun.",
+      "zh": "把槍放下。",
+      "movie": "__cursor/assets/joker-rachel/movie/29.mp3",
+      "tts": "__cursor/assets/joker-rachel/tts/29.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "skip": true
+    },
+    {
+      "id": 30,
+      "start": 123.36,
+      "end": 127.84,
+      "clipStart": 123.21,
+      "clipEnd": 127.98,
+      "en": "Oh, sure. You just take off your little mask and show us all who you really are.",
+      "zh": "喔，好啊。那你就把你的小面具摘下來，讓大家看看你到底是誰啊。",
+      "movie": "__cursor/assets/joker-rachel/movie/30.mp3",
+      "tts": "__cursor/assets/joker-rachel/tts/30.mp3",
+      "grammar": "1. 「take off」在這裡是「脫下、摘下」（衣服、帽子、面具）；它也可以指飛機起飛。\n2. 「who you really are」是名詞子句，當 show 的受詞，意思是「你到底是誰、你真正的身分」；注意子句內用直述語序 you are，不用 are you。",
+      "vocab": [
+        {
+          "w": "mask",
+          "type": "n.",
+          "zh": "面具",
+          "audio": "__cursor/assets/joker-rachel/tts/w-018.mp3"
+        }
+      ],
+      "highlights": [
+        "take off your little mask",
+        "who you really are"
+      ],
+      "cardId": 9,
+      "card": {
+        "id": 9,
+        "cues": [
+          30
+        ],
+        "highlights": [
+          "take off your little mask",
+          "who you really are"
+        ],
+        "items": [
+          {
+            "phrase": "take off",
+            "type": "片語動詞",
+            "zh": "脫下、摘下"
+          },
+          {
+            "phrase": "who you really are",
+            "type": "名詞子句",
+            "zh": "你真正的身分、你到底是誰"
+          }
+        ],
+        "example": {
+          "en": "Take off your coat and sit down.",
+          "zh": "把外套脫下來，坐下吧。"
+        },
+        "exampleTts": "__cursor/assets/joker-rachel/tts/ex-09.mp3"
+      },
+      "explainAudio": "__cursor/assets/joker-rachel/explain/card-09.mp3",
+      "explainDuration": 20
+    },
+    {
+      "id": 31,
+      "start": 128.12,
+      "end": 128.52,
+      "clipStart": 127.98,
+      "clipEnd": 128.72,
+      "en": "Hmm?",
+      "zh": "嗯？",
+      "movie": "__cursor/assets/joker-rachel/movie/31.mp3",
+      "tts": "__cursor/assets/joker-rachel/tts/31.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "skip": true
+    },
+    {
+      "id": 32,
+      "start": 133.76,
+      "end": 134.82,
+      "clipStart": 133.61,
+      "clipEnd": 135.02,
+      "en": "Let her go.",
+      "zh": "放開她。",
+      "movie": "__cursor/assets/joker-rachel/movie/32.mp3",
+      "tts": "__cursor/assets/joker-rachel/tts/32.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "skip": true
+    },
+    {
+      "id": 33,
+      "start": 135.88,
+      "end": 137.5,
+      "clipStart": 135.73,
+      "clipEnd": 137.7,
+      "en": "Very poor choice of words.",
+      "zh": "這句話你可說錯了。",
+      "movie": "__cursor/assets/joker-rachel/movie/33.mp3",
+      "tts": "__cursor/assets/joker-rachel/tts/33.mp3",
+      "grammar": "1. 「choice of words」指「用詞、措辭」；poor 表示「差的」，poor choice of words 就是「用詞不當、話說錯了」。\n2. 蝙蝠俠說「放開她」，但小丑接下來把她丟出窗外，所以這句是冷酷的雙關玩笑：你說「放開」，我就真的「放手」。",
+      "vocab": [],
+      "highlights": [
+        "poor choice of words"
+      ],
+      "cardId": 10,
+      "card": {
+        "id": 10,
+        "cues": [
+          33
+        ],
+        "highlights": [
+          "poor choice of words"
+        ],
+        "items": [
+          {
+            "phrase": "poor choice of words",
+            "type": "慣用語",
+            "zh": "用詞不當、話說得不好"
+          }
+        ],
+        "example": {
+          "en": "Saying that was a poor choice of words.",
+          "zh": "那樣說真的是用詞不當。"
+        },
+        "exampleTts": "__cursor/assets/joker-rachel/tts/ex-10.mp3"
+      },
+      "explainAudio": "__cursor/assets/joker-rachel/explain/card-10.mp3",
+      "explainDuration": 17
+    },
+    {
+      "id": 34,
+      "start": 158.62,
+      "end": 161.02,
+      "clipStart": 158.47,
+      "clipEnd": 161.22,
+      "en": "Are you all right?",
+      "zh": "你還好嗎？",
+      "movie": "__cursor/assets/joker-rachel/movie/34.mp3",
+      "tts": "__cursor/assets/joker-rachel/tts/34.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "skip": true
+    },
+    {
+      "id": 35,
+      "start": 163.82,
+      "end": 165.62,
+      "clipStart": 163.67,
+      "clipEnd": 165.82,
+      "en": "Let's not do that again.",
+      "zh": "我們別再這樣了。",
+      "movie": "__cursor/assets/joker-rachel/movie/35.mp3",
+      "tts": "__cursor/assets/joker-rachel/tts/35.mp3",
+      "grammar": "1. 「Let's + 原形動詞」表示提議「我們……吧」；否定是「Let's not + 原形動詞」，意思是「我們別……」。\n2. again 放句尾表示「再一次」，Let's not do that again 就是「我們別再這樣了」。",
+      "vocab": [
+        {
+          "w": "not ... again",
+          "type": "phr.",
+          "zh": "別再……",
+          "audio": "__cursor/assets/joker-rachel/tts/w-019.mp3"
+        }
+      ],
+      "highlights": [
+        "Let's not do that again"
+      ],
+      "cardId": null
+    }
+  ]
+}

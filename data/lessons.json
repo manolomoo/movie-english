@@ -238,6 +238,18 @@
       "sentences": 26,
       "tagline": "撞球間裡，小丑講起他臉上疤痕的由來",
       "blurb": "《黑暗騎士》撞球間名場面：被當成屍體抬進來的小丑突然醒來，拿刀抵著甘博，講起「我這些疤是怎麼來的」，最後丟下一句 Why so serious?，再邀大家加入他的團隊。26 句學間接問句、片語動詞與恐嚇式的道地口語。"
+    },
+    {
+      "id": "joker-rachel",
+      "file": "data/joker-rachel.json",
+      "title": "小丑在派對上威脅瑞秋",
+      "titleEn": "Joker Threatens Rachel",
+      "film": "黑暗騎士 The Dark Knight",
+      "year": 2008,
+      "duration": "2:57",
+      "sentences": 35,
+      "tagline": "募款派對上，小丑抓住瑞秋，講起他臉上疤痕的故事",
+      "blurb": "《黑暗騎士》派對名場面：小丑闖入布魯斯韋恩為哈維丹特辦的募款派對，抓住瑞秋，逼她聽自己臉上疤痕的由來，最後蝙蝠俠從天而降。35 句學 squeeze 俚語、ought to、get in deep with、can't stand the sight of、poor choice of words 等道地口語。"
     }
   ]
 }

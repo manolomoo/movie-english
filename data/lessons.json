@@ -166,6 +166,18 @@
       "sentences": 29,
       "tagline": "賽門貝克與吉米法倫即興尬舞，學道地美式口語與俚語",
       "blurb": "賽門貝克被吉米法倫拱上台來場米克傑格模仿大戰，對話充滿自然美式口語縮寫、過去習慣 used to、使役句型 get + O + p.p. 與 X-off 構詞法。"
+    },
+    {
+      "id": "alan-steve",
+      "file": "data/alan-steve.json",
+      "title": "動物配音秀：Alan! Steve!",
+      "titleEn": "Alan! Alan! Steve! (Walk on the Wild Side)",
+      "film": "BBC Walk on the Wild Side",
+      "year": 2009,
+      "duration": "1:15",
+      "sentences": 27,
+      "tagline": "BBC 爆笑動物配音短劇，學道地英式口語與雙關冷笑話",
+      "blurb": "土撥鼠狂喊 Alan 卻喊錯人、長頸鹿拌嘴、海豹尿尿怕人看、老鷹吐槽貝爾吉羅斯名字像烤爐。27 句濃縮英式日常片語、反意疑問句與文字雙關。"
     }
   ]
 }

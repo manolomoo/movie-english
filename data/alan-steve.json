@@ -1,0 +1,966 @@
+{
+  "id": "alan-steve",
+  "title": "動物配音秀：Alan! Steve!",
+  "titleEn": "Alan! Alan! Steve! (Walk on the Wild Side)",
+  "film": "BBC Walk on the Wild Side",
+  "year": 2009,
+  "duration": "1:15",
+  "youtube": "https://www.youtube.com/watch?v=xaPepCVepCg",
+  "youtubeId": "xaPepCVepCg",
+  "youtubeShort": "https://youtu.be/xaPepCVepCg",
+  "sourceTitle": "Funny talking animals: Alan!.. Alan!.. Steve! | Walk on the Wild Side - BBC",
+  "channel": "BBC",
+  "sentenceCount": 27,
+  "sentences": [
+    {
+      "id": 1,
+      "start": 0.26,
+      "end": 5.34,
+      "clipStart": 0.11,
+      "clipEnd": 5.52,
+      "en": "Alan! Alan! Alan! Alan! Alan! Al! Alan!",
+      "zh": "艾倫！艾倫！艾倫！艾倫！艾倫！艾！艾倫！",
+      "movie": "__cursor/assets/alan-steve/movie/01.mp3",
+      "tts": "__cursor/assets/alan-steve/tts/01.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 2,
+      "start": 5.86,
+      "end": 7.08,
+      "clipStart": 5.71,
+      "clipEnd": 7.2,
+      "en": "She's all neck and legs, look at her.",
+      "zh": "她全身只有脖子跟腿耶，你看她。",
+      "movie": "__cursor/assets/alan-steve/movie/02.mp3",
+      "tts": "__cursor/assets/alan-steve/tts/02.mp3",
+      "grammar": "1. be all + 名詞：口語誇飾，表示「全身幾乎都是⋯」，這裡指長頸鹿脖子和腿超長。\n2. look at her 放句尾當補充，像中文「你看看她」，語氣更生動。",
+      "vocab": [
+        {
+          "w": "be all neck and legs",
+          "type": "idiom",
+          "zh": "脖子和腿超長、身材細長",
+          "audio": "__cursor/assets/alan-steve/tts/w-001.mp3"
+        },
+        {
+          "w": "look at",
+          "type": "phr. v.",
+          "zh": "看著、注視",
+          "audio": "__cursor/assets/alan-steve/tts/w-002.mp3"
+        }
+      ],
+      "highlights": [
+        "all neck and legs",
+        "look at her"
+      ],
+      "cardId": 1,
+      "card": {
+        "id": 1,
+        "cues": [
+          2
+        ],
+        "highlights": [
+          "all neck and legs"
+        ],
+        "items": [
+          {
+            "phrase": "be all + 名詞",
+            "type": "句型",
+            "zh": "滿身都是……、整個人都是……"
+          }
+        ],
+        "example": {
+          "en": "My puppy is all ears and paws.",
+          "zh": "我家小狗耳朵跟腳掌大得特別顯眼。"
+        },
+        "exampleTts": "__cursor/assets/alan-steve/tts/ex-01.mp3"
+      },
+      "explainAudio": "__cursor/assets/alan-steve/explain/card-01.mp3",
+      "explainDuration": 14
+    },
+    {
+      "id": 3,
+      "start": 7.2,
+      "end": 8.62,
+      "clipStart": 7.08,
+      "clipEnd": 8.62,
+      "en": "Oh, I am looking at her.",
+      "zh": "喔，我有在看她啊。",
+      "movie": "__cursor/assets/alan-steve/movie/03.mp3",
+      "tts": "__cursor/assets/alan-steve/tts/03.mp3",
+      "grammar": "1. I am looking at her：現在進行式，表示「此刻正在看」。\n2. 這裡 am 要重讀，強調「我確實有在看」，回應對方的要求。",
+      "vocab": [
+        {
+          "w": "I am looking at",
+          "type": "phr.",
+          "zh": "我正在看（強調確實有在看）",
+          "audio": "__cursor/assets/alan-steve/tts/w-003.mp3"
+        }
+      ],
+      "highlights": [
+        "I am looking at her"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 4,
+      "start": 8.62,
+      "end": 9.7,
+      "clipStart": 8.62,
+      "clipEnd": 9.88,
+      "en": "Stop looking at her!",
+      "zh": "不准再看她了！",
+      "movie": "__cursor/assets/alan-steve/movie/04.mp3",
+      "tts": "__cursor/assets/alan-steve/tts/04.mp3",
+      "grammar": "1. stop + V-ing：停止正在做的事。\n2. 注意 stop to V 是「停下來去做某事」，意思完全不同。",
+      "vocab": [
+        {
+          "w": "stop + V-ing",
+          "type": "phr.",
+          "zh": "停止做某事",
+          "audio": "__cursor/assets/alan-steve/tts/w-004.mp3"
+        }
+      ],
+      "highlights": [
+        "Stop looking at her"
+      ],
+      "cardId": 2,
+      "card": {
+        "id": 2,
+        "cues": [
+          4
+        ],
+        "highlights": [
+          "Stop looking at her"
+        ],
+        "items": [
+          {
+            "phrase": "stop + V-ing",
+            "type": "句型",
+            "zh": "停止正在做的事"
+          },
+          {
+            "phrase": "stop + to V",
+            "type": "句型",
+            "zh": "停下手邊的事，去做另一件事"
+          }
+        ],
+        "example": {
+          "en": "We stopped to rest.",
+          "zh": "我們停下來休息。"
+        },
+        "exampleTts": "__cursor/assets/alan-steve/tts/ex-02.mp3"
+      },
+      "explainAudio": "__cursor/assets/alan-steve/explain/card-02.mp3",
+      "explainDuration": 15
+    },
+    {
+      "id": 5,
+      "start": 10.26,
+      "end": 11.8,
+      "clipStart": 10.11,
+      "clipEnd": 11.8,
+      "en": "You just told me to look at her.",
+      "zh": "你剛剛明明叫我看她的。",
+      "movie": "__cursor/assets/alan-steve/movie/05.mp3",
+      "tts": "__cursor/assets/alan-steve/tts/05.mp3",
+      "grammar": "1. tell sb to V：叫某人去做某事；過去式 told。\n2. just 放在動詞前表示「剛剛」，這裡也帶有「明明」的抱怨語氣。",
+      "vocab": [
+        {
+          "w": "tell sb to V",
+          "type": "phr.",
+          "zh": "叫某人做某事",
+          "audio": "__cursor/assets/alan-steve/tts/w-005.mp3"
+        }
+      ],
+      "highlights": [
+        "just told me to look at her"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 6,
+      "start": 11.8,
+      "end": 13.54,
+      "clipStart": 11.8,
+      "clipEnd": 13.72,
+      "en": "Ow. Ow!",
+      "zh": "噢。好痛！",
+      "movie": "__cursor/assets/alan-steve/movie/06.mp3",
+      "tts": "__cursor/assets/alan-steve/tts/06.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 7,
+      "start": 14.64,
+      "end": 16.24,
+      "clipStart": 14.49,
+      "clipEnd": 16.42,
+      "en": "That's right in me throat, that.",
+      "zh": "那一下直接卡進我喉嚨裡了。",
+      "movie": "__cursor/assets/alan-steve/movie/07.mp3",
+      "tts": "__cursor/assets/alan-steve/tts/07.mp3",
+      "grammar": "1. me throat：英國北部口語常把 my 說成 me，me throat = my throat。\n2. 句尾的 that 是英式口語的「尾巴標籤」，重複主詞 That 來加強語氣，中文不用翻出來。\n3. right in：right 強調「正好、直接」，right in = 直直地進到⋯裡面。",
+      "vocab": [
+        {
+          "w": "right in",
+          "type": "phr.",
+          "zh": "正中、直接進到⋯裡",
+          "audio": "__cursor/assets/alan-steve/tts/w-006.mp3"
+        },
+        {
+          "w": "throat",
+          "type": "n.",
+          "zh": "喉嚨",
+          "audio": "__cursor/assets/alan-steve/tts/w-007.mp3"
+        }
+      ],
+      "highlights": [
+        "right in me throat",
+        ", that"
+      ],
+      "cardId": 3,
+      "card": {
+        "id": 3,
+        "cues": [
+          7
+        ],
+        "highlights": [
+          "me throat",
+          ", that"
+        ],
+        "items": [
+          {
+            "phrase": "me = my",
+            "type": "英式口語",
+            "zh": "部分英國口音裡表示「我的」"
+          },
+          {
+            "phrase": "That’s …, that.",
+            "type": "口語句型",
+            "zh": "句尾再說一次「那個」，加強語氣"
+          }
+        ],
+        "example": {
+          "en": "That's me favourite song, that.",
+          "zh": "那首可是我最愛的歌啊。"
+        },
+        "exampleTts": "__cursor/assets/alan-steve/tts/ex-03.mp3"
+      },
+      "explainAudio": "__cursor/assets/alan-steve/explain/card-03.mp3",
+      "explainDuration": 14
+    },
+    {
+      "id": 8,
+      "start": 17.14,
+      "end": 19.1,
+      "clipStart": 16.99,
+      "clipEnd": 19.1,
+      "en": "Shaun, I don't think we're allowed to wee here.",
+      "zh": "尚恩，我覺得我們不能在這裡尿尿啦。",
+      "movie": "__cursor/assets/alan-steve/movie/08.mp3",
+      "tts": "__cursor/assets/alan-steve/tts/08.mp3",
+      "grammar": "1. I don't think + 子句：英文習慣把否定放在 think 前面，比說 I think we're not allowed 更自然。\n2. be allowed to V：被允許做某事。\n3. wee：英式口語「尿尿」，可當動詞或名詞，比 pee 更孩子氣。",
+      "vocab": [
+        {
+          "w": "be allowed to",
+          "type": "phr.",
+          "zh": "被允許做⋯",
+          "audio": "__cursor/assets/alan-steve/tts/w-008.mp3"
+        },
+        {
+          "w": "wee",
+          "type": "v.",
+          "zh": "（英式口語）尿尿",
+          "audio": "__cursor/assets/alan-steve/tts/w-009.mp3"
+        }
+      ],
+      "highlights": [
+        "I don't think",
+        "allowed to wee"
+      ],
+      "cardId": 4,
+      "card": {
+        "id": 4,
+        "cues": [
+          8
+        ],
+        "highlights": [
+          "allowed to wee"
+        ],
+        "items": [
+          {
+            "phrase": "be allowed to + V",
+            "type": "句型",
+            "zh": "獲准做某事、按規定可以做某事"
+          },
+          {
+            "phrase": "wee",
+            "type": "英式口語",
+            "zh": "尿尿"
+          }
+        ],
+        "example": {
+          "en": "Are we allowed to park here?",
+          "zh": "這裡可以停車嗎？"
+        },
+        "exampleTts": "__cursor/assets/alan-steve/tts/ex-04.mp3"
+      },
+      "explainAudio": "__cursor/assets/alan-steve/explain/card-04.mp3",
+      "explainDuration": 13
+    },
+    {
+      "id": 9,
+      "start": 19.1,
+      "end": 20.72,
+      "clipStart": 19.1,
+      "clipEnd": 20.9,
+      "en": "It's fine, just keep a lookout.",
+      "zh": "沒事啦，你幫我把風就好。",
+      "movie": "__cursor/assets/alan-steve/movie/09.mp3",
+      "tts": "__cursor/assets/alan-steve/tts/09.mp3",
+      "grammar": "1. It's fine：口語「沒關係、沒事」。\n2. keep a lookout：把風、留意有沒有人來；也可說 keep a lookout for sb/sth（注意某人或某物）。",
+      "vocab": [
+        {
+          "w": "It's fine",
+          "type": "phr.",
+          "zh": "沒事、沒關係",
+          "audio": "__cursor/assets/alan-steve/tts/w-010.mp3"
+        },
+        {
+          "w": "keep a lookout",
+          "type": "phr.",
+          "zh": "把風、提高警覺注意",
+          "audio": "__cursor/assets/alan-steve/tts/w-011.mp3"
+        }
+      ],
+      "highlights": [
+        "It's fine",
+        "keep a lookout"
+      ],
+      "cardId": 5,
+      "card": {
+        "id": 5,
+        "cues": [
+          9
+        ],
+        "highlights": [
+          "keep a lookout"
+        ],
+        "items": [
+          {
+            "phrase": "keep a lookout",
+            "type": "片語",
+            "zh": "把風、留意周遭動靜"
+          },
+          {
+            "phrase": "keep a lookout for + 名詞",
+            "type": "片語",
+            "zh": "留意某人或某物有沒有出現"
+          }
+        ],
+        "example": {
+          "en": "Keep a lookout for our bus.",
+          "zh": "幫忙看一下我們的公車來了沒。"
+        },
+        "exampleTts": "__cursor/assets/alan-steve/tts/ex-05.mp3"
+      },
+      "explainAudio": "__cursor/assets/alan-steve/explain/card-05.mp3",
+      "explainDuration": 14
+    },
+    {
+      "id": 10,
+      "start": 21.2,
+      "end": 21.94,
+      "clipStart": 21.05,
+      "clipEnd": 21.94,
+      "en": "What was that?",
+      "zh": "那是什麼聲音？",
+      "movie": "__cursor/assets/alan-steve/movie/10.mp3",
+      "tts": "__cursor/assets/alan-steve/tts/10.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 11,
+      "start": 21.94,
+      "end": 23.04,
+      "clipStart": 21.94,
+      "clipEnd": 23.04,
+      "en": "That was me zip.",
+      "zh": "那是我的拉鍊啦。",
+      "movie": "__cursor/assets/alan-steve/movie/11.mp3",
+      "tts": "__cursor/assets/alan-steve/tts/11.mp3",
+      "grammar": "1. me zip：me = my，英式口語說法。\n2. zip：英式英文「拉鍊」，美式說 zipper。",
+      "vocab": [
+        {
+          "w": "zip",
+          "type": "n.",
+          "zh": "（英式）拉鍊，美式為 zipper",
+          "audio": "__cursor/assets/alan-steve/tts/w-012.mp3"
+        }
+      ],
+      "highlights": [
+        "me zip"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 12,
+      "start": 23.04,
+      "end": 25.24,
+      "clipStart": 23.04,
+      "clipEnd": 25.42,
+      "en": "Whoa, where did all these come from?",
+      "zh": "哇，這些傢伙是從哪裡冒出來的？",
+      "movie": "__cursor/assets/alan-steve/movie/12.mp3",
+      "tts": "__cursor/assets/alan-steve/tts/12.mp3",
+      "grammar": "1. Where did ... come from?：「⋯是從哪來的？」常用來表達驚訝。\n2. all these 後面省略了名詞（這些動物／人），口語很常見。",
+      "vocab": [
+        {
+          "w": "come from",
+          "type": "phr. v.",
+          "zh": "從⋯來、冒出來",
+          "audio": "__cursor/assets/alan-steve/tts/w-013.mp3"
+        }
+      ],
+      "highlights": [
+        "where did all these come from"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 13,
+      "start": 25.52,
+      "end": 27.68,
+      "clipStart": 25.37,
+      "clipEnd": 27.68,
+      "en": "You know me, lads, I can't wee with an audience.",
+      "zh": "兄弟們，你們也知道我的，有人在看我就尿不出來。",
+      "movie": "__cursor/assets/alan-steve/movie/13.mp3",
+      "tts": "__cursor/assets/alan-steve/tts/13.mp3",
+      "grammar": "1. You know me：「你們了解我的」，用來引出自己的習慣或個性。\n2. lads：英式口語「兄弟們、夥伴們」，稱呼一群男生。\n3. with an audience：有觀眾在場的情況下；with 表示伴隨的狀況。",
+      "vocab": [
+        {
+          "w": "You know me",
+          "type": "phr.",
+          "zh": "你了解我的（我就是這樣）",
+          "audio": "__cursor/assets/alan-steve/tts/w-014.mp3"
+        },
+        {
+          "w": "lads",
+          "type": "n.",
+          "zh": "（英式）兄弟們、哥兒們",
+          "audio": "__cursor/assets/alan-steve/tts/w-015.mp3"
+        },
+        {
+          "w": "with an audience",
+          "type": "phr.",
+          "zh": "有人在看的時候",
+          "audio": "__cursor/assets/alan-steve/tts/w-016.mp3"
+        }
+      ],
+      "highlights": [
+        "You know me",
+        "lads",
+        "with an audience"
+      ],
+      "cardId": 6,
+      "card": {
+        "id": 6,
+        "cues": [
+          13
+        ],
+        "highlights": [
+          "lads",
+          "with an audience"
+        ],
+        "items": [
+          {
+            "phrase": "lads",
+            "type": "英式口語",
+            "zh": "兄弟們、各位，用來招呼一群男性朋友"
+          },
+          {
+            "phrase": "with an audience",
+            "type": "片語",
+            "zh": "有人在旁邊看著、有人圍觀"
+          }
+        ],
+        "example": {
+          "en": "I can't cook with an audience.",
+          "zh": "有人在旁邊看，我就沒辦法做菜。"
+        },
+        "exampleTts": "__cursor/assets/alan-steve/tts/ex-06.mp3"
+      },
+      "explainAudio": "__cursor/assets/alan-steve/explain/card-06.mp3",
+      "explainDuration": 15
+    },
+    {
+      "id": 14,
+      "start": 27.68,
+      "end": 32.44,
+      "clipStart": 27.68,
+      "clipEnd": 32.62,
+      "en": "Alan! Alan! Alan! Alan! Alan!",
+      "zh": "艾倫！艾倫！艾倫！艾倫！艾倫！",
+      "movie": "__cursor/assets/alan-steve/movie/14.mp3",
+      "tts": "__cursor/assets/alan-steve/tts/14.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 15,
+      "start": 33.48,
+      "end": 35.96,
+      "clipStart": 33.33,
+      "clipEnd": 35.96,
+      "en": "Bear Grylls, Bear Grylls?",
+      "zh": "貝爾・吉羅斯？貝爾・吉羅斯？",
+      "movie": "__cursor/assets/alan-steve/movie/15.mp3",
+      "tts": "__cursor/assets/alan-steve/tts/15.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 16,
+      "start": 35.96,
+      "end": 37.2,
+      "clipStart": 35.96,
+      "clipEnd": 37.2,
+      "en": "What kind of a name's that?",
+      "zh": "這算哪門子的名字啊？",
+      "movie": "__cursor/assets/alan-steve/movie/16.mp3",
+      "tts": "__cursor/assets/alan-steve/tts/16.mp3",
+      "grammar": "1. What kind of a ... is that?：「那算哪種⋯啊？」帶有嘲笑、不以為然的語氣。\n2. name's = name is 的縮寫。\n3. 笑點：Grylls 聽起來像 grill（烤架），所以名字像廚具。",
+      "vocab": [
+        {
+          "w": "What kind of",
+          "type": "phr.",
+          "zh": "什麼樣的；哪門子的",
+          "audio": "__cursor/assets/alan-steve/tts/w-017.mp3"
+        }
+      ],
+      "highlights": [
+        "What kind of a name's that"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 17,
+      "start": 37.2,
+      "end": 39.78,
+      "clipStart": 37.2,
+      "clipEnd": 39.78,
+      "en": "Are you an animal or a bit of an oven?",
+      "zh": "你到底是動物，還是有點像烤箱啊？",
+      "movie": "__cursor/assets/alan-steve/movie/17.mp3",
+      "tts": "__cursor/assets/alan-steve/tts/17.mp3",
+      "grammar": "1. A or B?：選擇疑問句，語調在 A 上升、B 下降。\n2. a bit of a + 名詞：英式口語「有點像個⋯」，例如 a bit of an idiot（有點蠢）。\n3. 笑點延續：Bear Grylls 的 grill（烤架）讓人聯想到 oven（烤箱）。",
+      "vocab": [
+        {
+          "w": "a bit of a",
+          "type": "phr.",
+          "zh": "（英式）有點像個⋯",
+          "audio": "__cursor/assets/alan-steve/tts/w-018.mp3"
+        },
+        {
+          "w": "oven",
+          "type": "n.",
+          "zh": "烤箱",
+          "audio": "__cursor/assets/alan-steve/tts/w-019.mp3"
+        }
+      ],
+      "highlights": [
+        "a bit of an oven"
+      ],
+      "cardId": 7,
+      "card": {
+        "id": 7,
+        "cues": [
+          17
+        ],
+        "highlights": [
+          "a bit of an oven"
+        ],
+        "items": [
+          {
+            "phrase": "a bit of a/an + 名詞",
+            "type": "句型",
+            "zh": "有點像是……、算是個……，可委婉吐槽"
+          },
+          {
+            "phrase": "a bit of an oven",
+            "type": "雙關",
+            "zh": "也可指烤箱的一部分。Bear 是熊，Grylls 和 grills 同音，讓人想到烤箱裡的烤架。"
+          }
+        ],
+        "example": {
+          "en": "He's a bit of a show-off.",
+          "zh": "他有點愛現。"
+        },
+        "exampleTts": "__cursor/assets/alan-steve/tts/ex-07.mp3"
+      },
+      "explainAudio": "__cursor/assets/alan-steve/explain/card-07.mp3",
+      "explainDuration": 15
+    },
+    {
+      "id": 18,
+      "start": 39.78,
+      "end": 41.72,
+      "clipStart": 39.78,
+      "clipEnd": 41.72,
+      "en": "I bet you went to private school, didn't you?",
+      "zh": "我敢說你一定是唸私立學校的，對吧？",
+      "movie": "__cursor/assets/alan-steve/movie/18.mp3",
+      "tts": "__cursor/assets/alan-steve/tts/18.mp3",
+      "grammar": "1. I bet + 子句：「我敢打賭⋯、我猜一定⋯」，口語很常用。\n2. didn't you?：附加問句，前面肯定（went）後面就用否定，向對方求證。\n3. private school：在英國常暗指上流、有錢人家的小孩，這裡是在酸對方。",
+      "vocab": [
+        {
+          "w": "I bet",
+          "type": "phr.",
+          "zh": "我敢說、我猜一定",
+          "audio": "__cursor/assets/alan-steve/tts/w-020.mp3"
+        },
+        {
+          "w": "private school",
+          "type": "n.",
+          "zh": "私立學校（英國常帶貴族感）",
+          "audio": "__cursor/assets/alan-steve/tts/w-021.mp3"
+        }
+      ],
+      "highlights": [
+        "I bet",
+        "private school",
+        "didn't you?"
+      ],
+      "cardId": 8,
+      "card": {
+        "id": 8,
+        "cues": [
+          18
+        ],
+        "highlights": [
+          "I bet",
+          "didn't you?"
+        ],
+        "items": [
+          {
+            "phrase": "I bet + 子句",
+            "type": "句型",
+            "zh": "我敢說……、我猜你一定……"
+          },
+          {
+            "phrase": "went …, didn't you?",
+            "type": "反意疑問句",
+            "zh": "前面用肯定的過去式，句尾用否定問句確認"
+          }
+        ],
+        "example": {
+          "en": "I bet you forgot, didn't you?",
+          "zh": "我猜你忘了，對吧？"
+        },
+        "exampleTts": "__cursor/assets/alan-steve/tts/ex-08.mp3"
+      },
+      "explainAudio": "__cursor/assets/alan-steve/explain/card-08.mp3",
+      "explainDuration": 15
+    },
+    {
+      "id": 19,
+      "start": 41.72,
+      "end": 45.36,
+      "clipStart": 41.72,
+      "clipEnd": 45.54,
+      "en": "With your mates Badger Hobs and Gas Stove Squirrel.",
+      "zh": "跟你那些朋友「獾爐台」和「瓦斯爐松鼠」一起。",
+      "movie": "__cursor/assets/alan-steve/movie/19.mp3",
+      "tts": "__cursor/assets/alan-steve/tts/19.mp3",
+      "grammar": "1. mates：英式口語「朋友、哥們」。\n2. 諧音梗：Badger Hobs 模仿 Bear Grylls 的格式，hob 是英式「爐台」，就像 grill 是「烤架」；Gas Stove（瓦斯爐）也是廚具，嘲笑這些名字都像廚房用品。",
+      "vocab": [
+        {
+          "w": "mates",
+          "type": "n.",
+          "zh": "（英式）朋友、哥們",
+          "audio": "__cursor/assets/alan-steve/tts/w-022.mp3"
+        },
+        {
+          "w": "hob",
+          "type": "n.",
+          "zh": "（英式）爐台、爐面",
+          "audio": "__cursor/assets/alan-steve/tts/w-023.mp3"
+        },
+        {
+          "w": "gas stove",
+          "type": "n.",
+          "zh": "瓦斯爐",
+          "audio": "__cursor/assets/alan-steve/tts/w-024.mp3"
+        }
+      ],
+      "highlights": [
+        "mates",
+        "Badger Hobs",
+        "Gas Stove Squirrel"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 20,
+      "start": 45.96,
+      "end": 49.18,
+      "clipStart": 45.81,
+      "clipEnd": 49.18,
+      "en": "At the Copa, Copacabana.",
+      "zh": "在科帕，科帕卡巴納。",
+      "movie": "__cursor/assets/alan-steve/movie/20.mp3",
+      "tts": "__cursor/assets/alan-steve/tts/20.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 21,
+      "start": 49.18,
+      "end": 53.1,
+      "clipStart": 49.18,
+      "clipEnd": 53.1,
+      "en": "Music and fashion is always the passion at the Copa...",
+      "zh": "在科帕，音樂和時尚永遠是大家的熱情所在⋯",
+      "movie": "__cursor/assets/alan-steve/movie/21.mp3",
+      "tts": "__cursor/assets/alan-steve/tts/21.mp3",
+      "grammar": "1. 歌詞為了押韻（fashion / passion），主詞 Music and fashion 搭配單數 is，把兩者當成一個整體。\n2. always 放在 be 動詞後面：is always。",
+      "vocab": [
+        {
+          "w": "passion",
+          "type": "n.",
+          "zh": "熱情、熱愛",
+          "audio": "__cursor/assets/alan-steve/tts/w-025.mp3"
+        },
+        {
+          "w": "fashion",
+          "type": "n.",
+          "zh": "時尚",
+          "audio": "__cursor/assets/alan-steve/tts/w-026.mp3"
+        }
+      ],
+      "highlights": [
+        "is always the passion"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 22,
+      "start": 53.1,
+      "end": 55.72,
+      "clipStart": 53.1,
+      "clipEnd": 55.9,
+      "en": "Hey! Are you filming me in the bath?",
+      "zh": "喂！你在拍我洗澡嗎？",
+      "movie": "__cursor/assets/alan-steve/movie/22.mp3",
+      "tts": "__cursor/assets/alan-steve/tts/22.mp3",
+      "grammar": "1. Are you + V-ing?：現在進行式問句，問「你現在正在⋯嗎？」。\n2. in the bath：在浴缸裡、洗澡中（英式）。",
+      "vocab": [
+        {
+          "w": "film",
+          "type": "v.",
+          "zh": "拍攝、錄影",
+          "audio": "__cursor/assets/alan-steve/tts/w-027.mp3"
+        },
+        {
+          "w": "in the bath",
+          "type": "phr.",
+          "zh": "在泡澡、洗澡中",
+          "audio": "__cursor/assets/alan-steve/tts/w-028.mp3"
+        }
+      ],
+      "highlights": [
+        "Are you filming me",
+        "in the bath"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 23,
+      "start": 55.96,
+      "end": 56.64,
+      "clipStart": 55.81,
+      "clipEnd": 56.66,
+      "en": "Get out!",
+      "zh": "出去！",
+      "movie": "__cursor/assets/alan-steve/movie/23.mp3",
+      "tts": "__cursor/assets/alan-steve/tts/23.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 24,
+      "start": 56.66,
+      "end": 57.54,
+      "clipStart": 56.64,
+      "clipEnd": 57.54,
+      "en": "Away, man, I'm naked.",
+      "zh": "走開啦，我沒穿衣服耶。",
+      "movie": "__cursor/assets/alan-steve/movie/24.mp3",
+      "tts": "__cursor/assets/alan-steve/tts/24.mp3",
+      "grammar": "1. Away, man：英國北部（紐卡索一帶）口語，意思是「走開啦、少來」，man 只是語氣詞，不一定指男生。\n2. naked：全裸的，形容詞，注意發音 /ˈneɪkɪd/。",
+      "vocab": [
+        {
+          "w": "Away, man",
+          "type": "phr.",
+          "zh": "（英國北部口語）走開啦",
+          "audio": "__cursor/assets/alan-steve/tts/w-029.mp3"
+        },
+        {
+          "w": "naked",
+          "type": "adj.",
+          "zh": "裸體的、沒穿衣服的",
+          "audio": "__cursor/assets/alan-steve/tts/w-030.mp3"
+        }
+      ],
+      "highlights": [
+        "Away, man",
+        "naked"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 25,
+      "start": 57.54,
+      "end": 59.07,
+      "clipStart": 57.54,
+      "clipEnd": 59.25,
+      "en": "You better not put it on YouTube.",
+      "zh": "你最好不要把它放上 YouTube。",
+      "movie": "__cursor/assets/alan-steve/movie/25.mp3",
+      "tts": "__cursor/assets/alan-steve/tts/25.mp3",
+      "grammar": "1. You better + 原形動詞：口語省略了 had，原本是 You'd better，帶有警告意味「你最好⋯，不然⋯」。\n2. 否定是 better not + V。\n3. put sth on YouTube：把影片上傳到 YouTube。",
+      "vocab": [
+        {
+          "w": "You better not",
+          "type": "phr.",
+          "zh": "你最好不要⋯（警告）",
+          "audio": "__cursor/assets/alan-steve/tts/w-031.mp3"
+        },
+        {
+          "w": "put it on",
+          "type": "phr.",
+          "zh": "把⋯放上（網站）",
+          "audio": "__cursor/assets/alan-steve/tts/w-032.mp3"
+        }
+      ],
+      "highlights": [
+        "You better not",
+        "put it on YouTube"
+      ],
+      "cardId": 9,
+      "card": {
+        "id": 9,
+        "cues": [
+          25
+        ],
+        "highlights": [
+          "You better not put"
+        ],
+        "items": [
+          {
+            "phrase": "you better not + V",
+            "type": "口語句型",
+            "zh": "你最好不要……，帶有警告意味"
+          },
+          {
+            "phrase": "you’d better not + V",
+            "type": "句型",
+            "zh": "完整說法是 you had better not，口語常省略 had"
+          }
+        ],
+        "example": {
+          "en": "You'd better not tell anyone.",
+          "zh": "你最好別跟任何人說。"
+        },
+        "exampleTts": "__cursor/assets/alan-steve/tts/ex-09.mp3"
+      },
+      "explainAudio": "__cursor/assets/alan-steve/explain/card-09.mp3",
+      "explainDuration": 14
+    },
+    {
+      "id": 26,
+      "start": 59.5,
+      "end": 62.34,
+      "clipStart": 59.35,
+      "clipEnd": 62.34,
+      "en": "Oh, that's not Alan, it's Steve, that.",
+      "zh": "喔，那不是艾倫，是史蒂夫啦。",
+      "movie": "__cursor/assets/alan-steve/movie/26.mp3",
+      "tts": "__cursor/assets/alan-steve/tts/26.mp3",
+      "grammar": "1. That's not A, it's B：「那不是 A，是 B」，用來更正。\n2. 句尾的 that 又是英式口語尾巴標籤，重複主詞加強語氣，中文可以用「啦」帶過。",
+      "vocab": [
+        {
+          "w": "That's not A, it's B",
+          "type": "phr.",
+          "zh": "那不是 A，是 B",
+          "audio": "__cursor/assets/alan-steve/tts/w-033.mp3"
+        }
+      ],
+      "highlights": [
+        "that's not Alan, it's Steve",
+        ", that"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 27,
+      "start": 62.34,
+      "end": 68.92,
+      "clipStart": 62.34,
+      "clipEnd": 69.1,
+      "en": "Steve. Steve! Ste! Steve! Steve! Steve! Steve! Steve! Steve!",
+      "zh": "史蒂夫。史蒂夫！史！史蒂夫！史蒂夫！史蒂夫！史蒂夫！史蒂夫！史蒂夫！",
+      "movie": "__cursor/assets/alan-steve/movie/27.mp3",
+      "tts": "__cursor/assets/alan-steve/tts/27.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    }
+  ]
+}

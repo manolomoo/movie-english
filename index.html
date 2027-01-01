@@ -7,16 +7,21 @@
 <meta name="theme-color" content="#101114">
 <title>電影英文</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=16">
+<link rel="stylesheet" href="style.css?v=17">
 </head>
 <body class="home">
-<div class="w">
-  <h1><span class="film" aria-hidden="true">▶</span>電影英文</h1>
-  <p class="sub">跟著電影逐句聽原音，學單字和文法。</p>
-  <h2>課程列表</h2>
+<main class="w">
+  <header>
+    <h1><span class="film" aria-hidden="true"></span>電影英文</h1>
+    <div id="filters" role="group" aria-label="課程語言" hidden>
+      <button value="all" aria-pressed="true">全部</button>
+      <button value="en" aria-pressed="false">英文</button>
+      <button value="es" aria-pressed="false" hidden>西語</button>
+    </div>
+  </header>
   <div id="list"><p class="empty">載入課程中…</p></div>
-</div>
-<script src="app.js?v=16"></script>
+</main>
+<script src="app.js?v=17"></script>
 <script>MovieEnglish.home()</script>
 </body>
 </html>

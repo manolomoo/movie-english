@@ -92,20 +92,72 @@
         box.innerHTML = '<p class="empty">目前還沒有課程。</p>';
         return;
       }
-      box.innerHTML = data.lessons
-        .map((lesson) => {
-          const tagline = lesson.tagline?.trim();
-          const detail = tagline
-            ? `<span>${esc(tagline)}</span>`
-            : `<span>${esc(lesson.film || "")}</span>` +
-              (lesson.year ? `（${esc(lesson.year)}）` : "") +
-              (lesson.duration ? ` · ${esc(lesson.duration)}` : "");
-          return `<a class="lesson-row" href="lesson.html?id=${encodeURIComponent(lesson.id)}">
-            <strong>${esc(lesson.title)}</strong>
-            <span class="detail">${detail}</span>
-          </a>`;
-        })
-        .join("");
+      const lessons = data.lessons.slice().reverse();
+      const filters = document.getElementById("filters");
+      const language = item => item.lang === "es" ? "es" : "en";
+      filters.querySelector('[value="es"]').hidden = !lessons.some(item => language(item) === "es");
+      filters.hidden = false;
+      let selected = "all";
+
+      // Share each metadata request across both sections and filter changes.
+      async function thumbnail(item) {
+        try {
+          const response = await fetchData(item.file);
+          if (!response.ok) return;
+          const { youtubeId } = await response.json();
+          if (youtubeId) return "https://i.ytimg.com/vi/" + encodeURIComponent(youtubeId) + "/mqdefault.jpg";
+        } catch (e) {}
+      }
+      const thumbnails = new Map(lessons.map(item => [item.id, thumbnail(item)]));
+
+      function card(item) {
+        const spanish = language(item) === "es";
+        const title = spanish ? item.title.replace(/^【西語】/, "") : item.title;
+        return `<a class="course" href="lesson.html?id=${encodeURIComponent(item.id)}">
+          <span class="preview">
+            <img alt="" loading="lazy" data-id="${esc(item.id)}">
+            ${item.duration ? `<span class="duration">${esc(item.duration)}</span>` : ""}
+          </span>
+          <strong>${esc(title)}</strong>
+          <span class="source">${esc(item.film || "")}</span>
+          <span class="stats"><span>${spanish ? "西語" : "英文"}</span>${esc(item.sentences)} 句</span>
+        </a>`;
+      }
+
+      function section(label, items) {
+        return `<section><h2>${label}<small>${items.length} 課</small></h2>
+          <div class="courses">${items.map(card).join("")}</div></section>`;
+      }
+
+      function render() {
+        const views = load("me_views", {});
+        const items = lessons.filter(item => selected === "all" || language(item) === selected);
+        const frequent = items.filter(({ id }) => {
+          const v = views[id];
+          return Number.isSafeInteger(v?.n) && v.n > 0 && Number.isSafeInteger(v.last) && v.last > 0;
+        }).sort((a, b) => views[b.id].n - views[a.id].n || views[b.id].last - views[a.id].last)
+          .slice(0, 6);
+        box.innerHTML = (frequent.length ? section("常看", frequent) : "") + section("全部課程", items);
+        box.querySelectorAll("img").forEach(async img => {
+          const url = await thumbnails.get(img.dataset.id);
+          if (!url || !img.isConnected) return;
+          img.onload = () => img.classList.add("ready");
+          img.onerror = () => img.remove();
+          img.src = url;
+        });
+      }
+
+      filters.querySelectorAll("button").forEach(button => {
+        button.onclick = () => {
+          selected = button.value;
+          for (const chip of filters.children) chip.setAttribute("aria-pressed", chip === button);
+          render();
+        };
+      });
+      window.addEventListener("pageshow", event => {
+        if (event.persisted) render();
+      });
+      render();
     } catch (err) {
       box.innerHTML = '<p class="err">' + esc(err.message || "載入失敗") + "</p>";
     }

@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#101114">
 <title>課程｜電影英文</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=16">
+<link rel="stylesheet" href="style.css?v=17">
 </head>
 <body class="lesson">
 <main>
@@ -61,7 +61,16 @@
   <a id="explained" hidden target="_blank" rel="noopener">🎓 中英講解版</a>
 </dialog>
 <div class="toast" role="status" id="toast"></div>
-<script src="app.js?v=16"></script>
-<script>MovieEnglish.lesson()</script>
+<script src="app.js?v=17"></script>
+<script>
+try {
+  const id = new URLSearchParams(location.search).get("id") || "joker-pencil";
+  const views = JSON.parse(localStorage.getItem("me_views") || "{}");
+  const n = views[id]?.n;
+  views[id] = { n: Number.isSafeInteger(n) && n > 0 ? n + 1 : 1, last: Date.now() };
+  localStorage.setItem("me_views", JSON.stringify(views));
+} catch (e) {}
+MovieEnglish.lesson();
+</script>
 </body>
 </html>

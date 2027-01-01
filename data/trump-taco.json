@@ -1,0 +1,983 @@
+{
+  "id": "trump-taco",
+  "title": "川普回應「TACO 交易」關稅提問",
+  "titleEn": "Trump Lashes Out Over 'TACO Trade' Tariff Question",
+  "film": "The Guardian News (2025/05/29)",
+  "year": 2025,
+  "duration": "1:56",
+  "youtube": "https://www.youtube.com/watch?v=Mm9BKq9NfrI",
+  "youtubeId": "Mm9BKq9NfrI",
+  "youtubeShort": "https://youtu.be/Mm9BKq9NfrI",
+  "sourceTitle": "Trump lashes out at reporter over claim he 'chickens out' of tariffs",
+  "channel": "Guardian News",
+  "sentenceCount": 29,
+  "sentences": [
+    {
+      "id": 1,
+      "start": 0.1,
+      "end": 3.56,
+      "clipStart": 0,
+      "clipEnd": 3.67,
+      "en": "Mr. President, Wall Street analysts have coined a new term called the TACO trade.",
+      "zh": "總統先生，華爾街分析師創造了一個新詞，叫做「TACO 交易」。",
+      "movie": "__cursor/assets/trump-taco/movie/01.mp3",
+      "tts": "__cursor/assets/trump-taco/tts/01.mp3",
+      "grammar": "1. 「have coined a new term」用現在完成式，表示「已經創造出一個新說法」，強調這個詞現在正在流行。\n2. 「called the TACO trade」是分詞片語，用來補充說明前面的 a new term。",
+      "vocab": [
+        {
+          "w": "Wall Street analyst",
+          "type": "n.",
+          "zh": "華爾街分析師",
+          "audio": "__cursor/assets/trump-taco/tts/w-001.mp3"
+        },
+        {
+          "w": "coin a term",
+          "type": "phr.",
+          "zh": "創造一個新詞彙",
+          "audio": "__cursor/assets/trump-taco/tts/w-002.mp3"
+        }
+      ],
+      "highlights": [
+        "coined a new term",
+        "Wall Street analysts"
+      ],
+      "cardId": 1,
+      "card": {
+        "id": 1,
+        "cues": [
+          1
+        ],
+        "highlights": [
+          "coined a new term"
+        ],
+        "items": [
+          {
+            "phrase": "coin a new term",
+            "type": "新聞高頻",
+            "zh": "創造一個新詞彙"
+          }
+        ],
+        "example": {
+          "en": "Tech reporters coined a new term for the trend.",
+          "zh": "科技記者為這股趨勢創造了一個新詞。"
+        },
+        "exampleTts": "__cursor/assets/trump-taco/tts/ex-01.mp3"
+      },
+      "explainAudio": "__cursor/assets/trump-taco/explain/card-01.mp3",
+      "explainDuration": 18
+    },
+    {
+      "id": 2,
+      "start": 3.78,
+      "end": 8.54,
+      "clipStart": 3.67,
+      "clipEnd": 8.71,
+      "en": "They're saying Trump always chickens out on your tariff threats, and that's why markets are higher this week.",
+      "zh": "他們說川普在關稅威脅上總是臨陣退縮，而這就是本週股市走高的原因。",
+      "movie": "__cursor/assets/trump-taco/movie/02.mp3",
+      "tts": "__cursor/assets/trump-taco/tts/02.mp3",
+      "grammar": "1. 「chicken out on + 名詞」表示「在某件事上臨陣退縮、縮手」，TACO 就是 Trump Always Chickens Out 的縮寫。\n2. 「that's why + 子句」用來引出結果，意思是「那就是為什麼……」。",
+      "vocab": [
+        {
+          "w": "chicken out",
+          "type": "phr.",
+          "zh": "臨陣退縮、打退堂鼓",
+          "audio": "__cursor/assets/trump-taco/tts/w-003.mp3"
+        },
+        {
+          "w": "tariff threat",
+          "type": "n.",
+          "zh": "關稅威脅",
+          "audio": "__cursor/assets/trump-taco/tts/w-004.mp3"
+        }
+      ],
+      "highlights": [
+        "chickens out",
+        "tariff threats",
+        "that's why"
+      ],
+      "cardId": 2,
+      "card": {
+        "id": 2,
+        "cues": [
+          2
+        ],
+        "highlights": [
+          "chickens out"
+        ],
+        "items": [
+          {
+            "phrase": "chicken out (on ...)",
+            "type": "口語片語",
+            "zh": "（在某事上）臨陣退縮、打退堂鼓"
+          }
+        ],
+        "example": {
+          "en": "He planned to go skydiving, but he chickened out at the last minute.",
+          "zh": "他原本打算去跳傘，但最後一刻打退堂鼓了。"
+        },
+        "exampleTts": "__cursor/assets/trump-taco/tts/ex-02.mp3"
+      },
+      "explainAudio": "__cursor/assets/trump-taco/explain/card-02.mp3",
+      "explainDuration": 17
+    },
+    {
+      "id": 3,
+      "start": 8.88,
+      "end": 9.88,
+      "clipStart": 8.73,
+      "clipEnd": 10.08,
+      "en": "What's your response to that?",
+      "zh": "您對此有什麼回應？",
+      "movie": "__cursor/assets/trump-taco/movie/03.mp3",
+      "tts": "__cursor/assets/trump-taco/tts/03.mp3",
+      "grammar": "1. 「What's your response to ...?」是記者提問的標準句型，介系詞固定用 to。\n2. 「that」指代前面剛提到的整件事或說法。",
+      "vocab": [
+        {
+          "w": "response to",
+          "type": "n.",
+          "zh": "對……的回應",
+          "audio": "__cursor/assets/trump-taco/tts/w-005.mp3"
+        }
+      ],
+      "highlights": [
+        "response to"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 4,
+      "start": 10.28,
+      "end": 10.76,
+      "clipStart": 10.13,
+      "clipEnd": 10.96,
+      "en": "I kick out?",
+      "zh": "我「踢出去」？",
+      "movie": "__cursor/assets/trump-taco/movie/04.mp3",
+      "tts": "__cursor/assets/trump-taco/tts/04.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 5,
+      "start": 11.3,
+      "end": 11.8,
+      "clipStart": 11.15,
+      "clipEnd": 12,
+      "en": "Chicken out.",
+      "zh": "是「退縮」（chicken out）。",
+      "movie": "__cursor/assets/trump-taco/movie/05.mp3",
+      "tts": "__cursor/assets/trump-taco/tts/05.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 6,
+      "start": 12.66,
+      "end": 15.22,
+      "clipStart": 12.51,
+      "clipEnd": 15.32,
+      "en": "Oh, isn't that... chicken out? I've never heard that.",
+      "zh": "喔，這還真是……「退縮」？我從沒聽過這說法。",
+      "movie": "__cursor/assets/trump-taco/movie/06.mp3",
+      "tts": "__cursor/assets/trump-taco/tts/06.mp3",
+      "grammar": "1. 「I've never heard that.」用現在完成式表示「截至目前為止從來沒聽過」，口語常省略 of 或 about。\n2. 說話者在聽到意外說法時，先停頓再重複關鍵詞「chicken out?」，帶有反問語氣。",
+      "vocab": [
+        {
+          "w": "never heard that",
+          "type": "phr.",
+          "zh": "從沒聽過這種說法",
+          "audio": "__cursor/assets/trump-taco/tts/w-006.mp3"
+        }
+      ],
+      "highlights": [
+        "I've never heard that"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 7,
+      "start": 15.42,
+      "end": 22.46,
+      "clipStart": 15.32,
+      "clipEnd": 22.6,
+      "en": "You mean because I reduced China from 145% that I set down to 100%, and then down to another number,",
+      "zh": "妳是指因為我把對中國設下的 145% 關稅降到 100%，接著又降到另一個數字，",
+      "movie": "__cursor/assets/trump-taco/movie/07.mp3",
+      "tts": "__cursor/assets/trump-taco/tts/07.mp3",
+      "grammar": "1. 「You mean because ...?」是口語確認對方意思的開頭，意思是「你是說因為……嗎？」。\n2. 「reduce A from X down to Y」表示「把 A 從 X 一路降到 Y」，加上 down 更強調往下降的幅度。",
+      "vocab": [
+        {
+          "w": "reduce ... from ... down to ...",
+          "type": "phr.",
+          "zh": "把……從……降到……",
+          "audio": "__cursor/assets/trump-taco/tts/w-007.mp3"
+        }
+      ],
+      "highlights": [
+        "reduced China from 145%",
+        "down to 100%"
+      ],
+      "cardId": 3,
+      "card": {
+        "id": 3,
+        "cues": [
+          7
+        ],
+        "highlights": [
+          "reduced China from 145%",
+          "down to 100%"
+        ],
+        "items": [
+          {
+            "phrase": "reduce A from X down to Y",
+            "type": "數據表達",
+            "zh": "把 A 從 X 降到 Y"
+          }
+        ],
+        "example": {
+          "en": "The store reduced the price from fifty dollars down to thirty.",
+          "zh": "這家店把價格從五十美元降到了三十美元。"
+        },
+        "exampleTts": "__cursor/assets/trump-taco/tts/ex-03.mp3"
+      },
+      "explainAudio": "__cursor/assets/trump-taco/explain/card-03.mp3",
+      "explainDuration": 20
+    },
+    {
+      "id": 8,
+      "start": 22.74,
+      "end": 25.22,
+      "clipStart": 22.6,
+      "clipEnd": 25.22,
+      "en": "and I said, \"You have to open up your whole country\"?",
+      "zh": "然後我說「你們必須開放整個國家」嗎？",
+      "movie": "__cursor/assets/trump-taco/movie/08.mp3",
+      "tts": "__cursor/assets/trump-taco/tts/08.mp3",
+      "grammar": "1. 「have to + 原形動詞」表示「必須」，在談判語境中用來表達強制條件。\n2. 「open up」表示「開放（市場、國家）」，比單用 open 更強調原本封閉、現在打開的狀態。",
+      "vocab": [
+        {
+          "w": "open up",
+          "type": "phr.",
+          "zh": "開放（市場、國家）；敞開心胸",
+          "audio": "__cursor/assets/trump-taco/tts/w-008.mp3"
+        }
+      ],
+      "highlights": [
+        "open up"
+      ],
+      "cardId": 4,
+      "card": {
+        "id": 4,
+        "cues": [
+          8
+        ],
+        "highlights": [
+          "open up"
+        ],
+        "items": [
+          {
+            "phrase": "open up",
+            "type": "片語動詞",
+            "zh": "開放（市場／國家）；敞開"
+          }
+        ],
+        "example": {
+          "en": "The deal will open up new markets for small businesses.",
+          "zh": "這項協議將為中小企業開放新的市場。"
+        },
+        "exampleTts": "__cursor/assets/trump-taco/tts/ex-04.mp3"
+      },
+      "explainAudio": "__cursor/assets/trump-taco/explain/card-04.mp3",
+      "explainDuration": 15
+    },
+    {
+      "id": 9,
+      "start": 25.22,
+      "end": 32.74,
+      "clipStart": 25.22,
+      "clipEnd": 32.94,
+      "en": "And because I gave the European Union a 50% tax—uh, tariff—",
+      "zh": "還有因為我對歐盟祭出了 50% 的稅——呃，關稅——",
+      "movie": "__cursor/assets/trump-taco/movie/09.mp3",
+      "tts": "__cursor/assets/trump-taco/tts/09.mp3",
+      "grammar": "1. 「give + 對象 + 事物」在口語裡很靈活，這裡「gave the European Union a 50% tariff」指「對歐盟課徵 50% 關稅」。\n2. 說話者先講 tax 再自我修正成 tariff（關稅），這是即席發言很常見的口語現象。",
+      "vocab": [
+        {
+          "w": "European Union",
+          "type": "n.",
+          "zh": "歐洲聯盟（歐盟）",
+          "audio": "__cursor/assets/trump-taco/tts/w-009.mp3"
+        },
+        {
+          "w": "tariff",
+          "type": "n.",
+          "zh": "關稅",
+          "audio": "__cursor/assets/trump-taco/tts/w-010.mp3"
+        }
+      ],
+      "highlights": [
+        "European Union",
+        "tariff"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 10,
+      "start": 33.48,
+      "end": 38.16,
+      "clipStart": 33.33,
+      "clipEnd": 38.36,
+      "en": "and they called up and they said, \"Please, let's meet right now. Please, let's meet right now.\"",
+      "zh": "然後他們打電話來說：「拜託，我們現在就見面。拜託，我們現在就見面。」",
+      "movie": "__cursor/assets/trump-taco/movie/10.mp3",
+      "tts": "__cursor/assets/trump-taco/tts/10.mp3",
+      "grammar": "1. 「call up」是「打電話給某人／打電話來」，口語中加上 up 語氣更生動自然。\n2. 重複兩次「Please, let's meet right now.」是口語敘事用來強調對方急迫態度的手法。",
+      "vocab": [
+        {
+          "w": "call up",
+          "type": "phr.",
+          "zh": "打電話（來／去）",
+          "audio": "__cursor/assets/trump-taco/tts/w-011.mp3"
+        },
+        {
+          "w": "right now",
+          "type": "adv.",
+          "zh": "立刻、馬上",
+          "audio": "__cursor/assets/trump-taco/tts/w-012.mp3"
+        }
+      ],
+      "highlights": [
+        "called up",
+        "right now"
+      ],
+      "cardId": 5,
+      "card": {
+        "id": 5,
+        "cues": [
+          10
+        ],
+        "highlights": [
+          "called up"
+        ],
+        "items": [
+          {
+            "phrase": "call up",
+            "type": "口語片語",
+            "zh": "主動打電話（來／去）"
+          }
+        ],
+        "example": {
+          "en": "She called up this morning to confirm the meeting.",
+          "zh": "她今天早上打電話來確認會議時間。"
+        },
+        "exampleTts": "__cursor/assets/trump-taco/tts/ex-05.mp3"
+      },
+      "explainAudio": "__cursor/assets/trump-taco/explain/card-05.mp3",
+      "explainDuration": 17
+    },
+    {
+      "id": 11,
+      "start": 38.72,
+      "end": 41.38,
+      "clipStart": 38.57,
+      "clipEnd": 41.48,
+      "en": "And I said, \"Okay, I'll give you till July 9th.\"",
+      "zh": "然後我說：「好，我給你們期限到 7 月 9 日。」",
+      "movie": "__cursor/assets/trump-taco/movie/11.mp3",
+      "tts": "__cursor/assets/trump-taco/tts/11.mp3",
+      "grammar": "1. 「till」是「until」的口語常用拼法，意思是「直到……為止」。\n2. 「give someone till + 日期」表示「給某人寬限期到某一天」。",
+      "vocab": [
+        {
+          "w": "till",
+          "type": "prep.",
+          "zh": "直到……為止（= until）",
+          "audio": "__cursor/assets/trump-taco/tts/w-013.mp3"
+        }
+      ],
+      "highlights": [
+        "give you till July 9th"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 12,
+      "start": 41.58,
+      "end": 43.7,
+      "clipStart": 41.48,
+      "clipEnd": 43.73,
+      "en": "I actually asked them, I said, \"What's the date?\"",
+      "zh": "我還真的問他們，我說：「那是幾號？」",
+      "movie": "__cursor/assets/trump-taco/movie/12.mp3",
+      "tts": "__cursor/assets/trump-taco/tts/12.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 13,
+      "start": 43.76,
+      "end": 45.16,
+      "clipStart": 43.73,
+      "clipEnd": 45.36,
+      "en": "Because they weren't willing to meet.",
+      "zh": "因為他們原本根本不願意會面。",
+      "movie": "__cursor/assets/trump-taco/movie/13.mp3",
+      "tts": "__cursor/assets/trump-taco/tts/13.mp3",
+      "grammar": "1. 「be willing to + 原形動詞」表示「願意做某事」，否定形式「weren't willing to」表示「原本不願意」。\n2. 這個句型在談判、職場溝通中非常常用，語氣比「didn't want to」更正式客觀。",
+      "vocab": [
+        {
+          "w": "willing to",
+          "type": "phr.",
+          "zh": "願意（做某事）",
+          "audio": "__cursor/assets/trump-taco/tts/w-014.mp3"
+        }
+      ],
+      "highlights": [
+        "weren't willing to meet"
+      ],
+      "cardId": 6,
+      "card": {
+        "id": 6,
+        "cues": [
+          13
+        ],
+        "highlights": [
+          "weren't willing to meet"
+        ],
+        "items": [
+          {
+            "phrase": "be willing to + V",
+            "type": "職場高頻",
+            "zh": "願意做某事"
+          }
+        ],
+        "example": {
+          "en": "Both sides are willing to talk if the terms are fair.",
+          "zh": "只要條件公平，雙方都願意坐下來談。"
+        },
+        "exampleTts": "__cursor/assets/trump-taco/tts/ex-06.mp3"
+      },
+      "explainAudio": "__cursor/assets/trump-taco/explain/card-06.mp3",
+      "explainDuration": 16
+    },
+    {
+      "id": 14,
+      "start": 45.6,
+      "end": 49.56,
+      "clipStart": 45.45,
+      "clipEnd": 49.76,
+      "en": "And after I did what I did, they said, \"We'll meet any time you want.\"",
+      "zh": "而在我採取那一步之後，他們就說：「你什麼時候想見面都可以。」",
+      "movie": "__cursor/assets/trump-taco/movie/14.mp3",
+      "tts": "__cursor/assets/trump-taco/tts/14.mp3",
+      "grammar": "1. 「after I did what I did」字面是「在我做了我做的事之後」，口語常用來模糊指稱前面提過的強硬手段。\n2. 「any time you want」是省略關係副詞 when 的時間副詞片語，表示「任何你想的時候」。",
+      "vocab": [
+        {
+          "w": "any time you want",
+          "type": "phr.",
+          "zh": "任何你想的時候",
+          "audio": "__cursor/assets/trump-taco/tts/w-015.mp3"
+        }
+      ],
+      "highlights": [
+        "after I did what I did",
+        "any time you want"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 15,
+      "start": 50.28,
+      "end": 53.74,
+      "clipStart": 50.13,
+      "clipEnd": 53.74,
+      "en": "And we have an end date of July 9th.",
+      "zh": "而且我們的截止日期是 7 月 9 日。",
+      "movie": "__cursor/assets/trump-taco/movie/15.mp3",
+      "tts": "__cursor/assets/trump-taco/tts/15.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 16,
+      "start": 53.74,
+      "end": 55.26,
+      "clipStart": 53.74,
+      "clipEnd": 55.3,
+      "en": "You call that chickening out?",
+      "zh": "妳把那叫做「臨陣退縮」？",
+      "movie": "__cursor/assets/trump-taco/movie/16.mp3",
+      "tts": "__cursor/assets/trump-taco/tts/16.mp3",
+      "grammar": "1. 「You call that + 名詞／V-ing?」是帶有質疑或反駁語氣的問句，意思是「你把這叫做……？」。\n2. 「chickening out」在這裡當動名詞（V-ing）作受詞補語。",
+      "vocab": [
+        {
+          "w": "call that",
+          "type": "phr.",
+          "zh": "把那叫做……（常帶反問語氣）",
+          "audio": "__cursor/assets/trump-taco/tts/w-016.mp3"
+        }
+      ],
+      "highlights": [
+        "You call that chickening out"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 17,
+      "start": 55.34,
+      "end": 60.5,
+      "clipStart": 55.3,
+      "clipEnd": 60.59,
+      "en": "Because we have $14 trillion now invested—committed to investing—",
+      "zh": "因為我們現在有 14 兆美元的投資——承諾要投入的資金——",
+      "movie": "__cursor/assets/trump-taco/movie/17.mp3",
+      "tts": "__cursor/assets/trump-taco/tts/17.mp3",
+      "grammar": "1. 「$14 trillion」是「14 兆美元」；英文數字單位 million（百萬）、billion（十億）、trillion（兆）在財經新聞必背。\n2. 「committed to + V-ing」表示「承諾要……、致力於……」，注意這裡的 to 是介系詞，後面要接動名詞 investing。",
+      "vocab": [
+        {
+          "w": "trillion",
+          "type": "n.",
+          "zh": "兆（一萬億）",
+          "audio": "__cursor/assets/trump-taco/tts/w-017.mp3"
+        },
+        {
+          "w": "committed to",
+          "type": "phr.",
+          "zh": "承諾要……、致力於……（後接 V-ing 或名詞）",
+          "audio": "__cursor/assets/trump-taco/tts/w-018.mp3"
+        }
+      ],
+      "highlights": [
+        "$14 trillion",
+        "committed to investing"
+      ],
+      "cardId": 7,
+      "card": {
+        "id": 7,
+        "cues": [
+          17
+        ],
+        "highlights": [
+          "committed to investing"
+        ],
+        "items": [
+          {
+            "phrase": "be committed to + V-ing",
+            "type": "必考文法",
+            "zh": "承諾要……、致力於……"
+          }
+        ],
+        "example": {
+          "en": "The company is committed to reducing its carbon footprint.",
+          "zh": "這家公司致力於減少碳足跡。"
+        },
+        "exampleTts": "__cursor/assets/trump-taco/tts/ex-07.mp3"
+      },
+      "explainAudio": "__cursor/assets/trump-taco/explain/card-07.mp3",
+      "explainDuration": 21
+    },
+    {
+      "id": 18,
+      "start": 60.68,
+      "end": 65.08,
+      "clipStart": 60.59,
+      "clipEnd": 65.19,
+      "en": "when Biden didn't have practically anything. Biden—this country was dying.",
+      "zh": "而拜登當時幾乎什麼都沒有。拜登時期——這個國家正在走下坡。",
+      "movie": "__cursor/assets/trump-taco/movie/18.mp3",
+      "tts": "__cursor/assets/trump-taco/tts/18.mp3",
+      "grammar": "1. 「practically anything」放在否定句「didn't have practically anything」裡，口語表示「幾乎什麼都沒有」，語氣比幾乎沒有更強烈。\n2. 「was dying」用過去進行式形容當時正處於衰退、垂死的狀態。",
+      "vocab": [
+        {
+          "w": "practically",
+          "type": "adv.",
+          "zh": "幾乎、差不多",
+          "audio": "__cursor/assets/trump-taco/tts/w-019.mp3"
+        }
+      ],
+      "highlights": [
+        "didn't have practically anything",
+        "was dying"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 19,
+      "start": 65.3,
+      "end": 67.08,
+      "clipStart": 65.19,
+      "clipEnd": 67.15,
+      "en": "You know, we have the hottest country anywhere in the world.",
+      "zh": "妳知道，我們現在擁有全世界最炙手可熱的國家。",
+      "movie": "__cursor/assets/trump-taco/movie/19.mp3",
+      "tts": "__cursor/assets/trump-taco/tts/19.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 20,
+      "start": 67.22,
+      "end": 73.8,
+      "clipStart": 67.15,
+      "clipEnd": 74,
+      "en": "I went to Saudi Arabia. The king told me, he said, \"You got the hottest...\" We have the hottest country in the world right now.",
+      "zh": "我去沙烏地阿拉伯的時候，國王跟我說，他說：「你們擁有最火熱的……」我們現在擁有全世界最受矚目的國家。",
+      "movie": "__cursor/assets/trump-taco/movie/20.mp3",
+      "tts": "__cursor/assets/trump-taco/tts/20.mp3",
+      "grammar": "1. 「the hottest country」這裡的 hot 不是指天氣熱，而是「最火熱、最受投資人青睞」的意思。\n2. 「You got ...」是口語「You've got ...」的省略，意思是「你們擁有……」。",
+      "vocab": [
+        {
+          "w": "Saudi Arabia",
+          "type": "n.",
+          "zh": "沙烏地阿拉伯",
+          "audio": "__cursor/assets/trump-taco/tts/w-020.mp3"
+        },
+        {
+          "w": "hottest",
+          "type": "adj.",
+          "zh": "最熱門的、最受矚目的",
+          "audio": "__cursor/assets/trump-taco/tts/w-021.mp3"
+        }
+      ],
+      "highlights": [
+        "Saudi Arabia",
+        "hottest country"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 21,
+      "start": 74.5,
+      "end": 77.46,
+      "clipStart": 74.35,
+      "clipEnd": 77.66,
+      "en": "Six months ago, this country was stone-cold dead.",
+      "zh": "六個月前，這個國家還徹底死氣沉沉。",
+      "movie": "__cursor/assets/trump-taco/movie/21.mp3",
+      "tts": "__cursor/assets/trump-taco/tts/21.mp3",
+      "grammar": "1. 「stone-cold dead」是加強語氣的慣用語，字面是「像石頭一樣冰冷地死去」，用來形容「徹底沒救、毫無生氣」。\n2. 「Six months ago」明確指過去時間點，所以主句用過去簡單式 was。",
+      "vocab": [
+        {
+          "w": "stone-cold dead",
+          "type": "phr.",
+          "zh": "徹底死去、毫無生氣",
+          "audio": "__cursor/assets/trump-taco/tts/w-022.mp3"
+        }
+      ],
+      "highlights": [
+        "stone-cold dead"
+      ],
+      "cardId": 8,
+      "card": {
+        "id": 8,
+        "cues": [
+          21
+        ],
+        "highlights": [
+          "stone-cold dead"
+        ],
+        "items": [
+          {
+            "phrase": "stone-cold dead",
+            "type": "強調慣用語",
+            "zh": "徹底死去、毫無生氣"
+          }
+        ],
+        "example": {
+          "en": "My phone battery was stone-cold dead by noon.",
+          "zh": "我手機電池到中午就徹底沒電了。"
+        },
+        "exampleTts": "__cursor/assets/trump-taco/tts/ex-08.mp3"
+      },
+      "explainAudio": "__cursor/assets/trump-taco/explain/card-08.mp3",
+      "explainDuration": 16
+    },
+    {
+      "id": 22,
+      "start": 78.12,
+      "end": 81.68,
+      "clipStart": 77.97,
+      "clipEnd": 81.68,
+      "en": "We had a dead country. We had a country people didn't think was going to survive.",
+      "zh": "我們當時是個垂死的國家，人們都不覺得它撐得下去。",
+      "movie": "__cursor/assets/trump-taco/movie/22.mp3",
+      "tts": "__cursor/assets/trump-taco/tts/22.mp3",
+      "grammar": "1. 「a country people didn't think was going to survive」是省略關係代名詞 that 的修飾結構，其中「people didn't think」是插入語，修飾後面的「was going to survive」。\n2. 「survive」在這裡指國家經濟或整體局勢「撐下去、挺過危機」。",
+      "vocab": [
+        {
+          "w": "survive",
+          "type": "v.",
+          "zh": "存活、撐過去",
+          "audio": "__cursor/assets/trump-taco/tts/w-023.mp3"
+        }
+      ],
+      "highlights": [
+        "didn't think was going to survive"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 23,
+      "start": 81.68,
+      "end": 83.92,
+      "clipStart": 81.68,
+      "clipEnd": 84.12,
+      "en": "And you ask a nasty question like that.",
+      "zh": "結果妳還問這種不友善的問題。",
+      "movie": "__cursor/assets/trump-taco/movie/23.mp3",
+      "tts": "__cursor/assets/trump-taco/tts/23.mp3",
+      "grammar": "1. 「nasty」形容問題、語氣或評論時，表示「尖酸刻薄、不友善、令人不快的」，是川普回應記者時最常使用的形容詞之一。\n2. 「like that」放在名詞後面，表示「像那樣的」。",
+      "vocab": [
+        {
+          "w": "nasty",
+          "type": "adj.",
+          "zh": "不友善的、尖酸刻薄的、討厭的",
+          "audio": "__cursor/assets/trump-taco/tts/w-024.mp3"
+        }
+      ],
+      "highlights": [
+        "nasty question",
+        "like that"
+      ],
+      "cardId": 9,
+      "card": {
+        "id": 9,
+        "cues": [
+          23
+        ],
+        "highlights": [
+          "nasty question"
+        ],
+        "items": [
+          {
+            "phrase": "a nasty question",
+            "type": "高頻形容詞",
+            "zh": "尖銳／不友善的提問"
+          }
+        ],
+        "example": {
+          "en": "The speaker handled a nasty question calmly during the press briefing.",
+          "zh": "發言人在記者會上冷靜應對了一個尖銳的提問。"
+        },
+        "exampleTts": "__cursor/assets/trump-taco/tts/ex-09.mp3"
+      },
+      "explainAudio": "__cursor/assets/trump-taco/explain/card-09.mp3",
+      "explainDuration": 18
+    },
+    {
+      "id": 24,
+      "start": 84.88,
+      "end": 87.12,
+      "clipStart": 84.73,
+      "clipEnd": 87.32,
+      "en": "It's called negotiation. You set a number...",
+      "zh": "這叫做談判。你先定一個數字……",
+      "movie": "__cursor/assets/trump-taco/movie/24.mp3",
+      "tts": "__cursor/assets/trump-taco/tts/24.mp3",
+      "grammar": "1. 「It's called + 名詞」常用來反駁對方的標籤、重新定義一件事，意思是「這叫做……」。\n2. 「set a number」表示「設定一個數字（價碼、稅率）」。",
+      "vocab": [
+        {
+          "w": "negotiation",
+          "type": "n.",
+          "zh": "談判、協商",
+          "audio": "__cursor/assets/trump-taco/tts/w-025.mp3"
+        },
+        {
+          "w": "set a number",
+          "type": "phr.",
+          "zh": "設定一個數字／條件",
+          "audio": "__cursor/assets/trump-taco/tts/w-026.mp3"
+        }
+      ],
+      "highlights": [
+        "It's called negotiation",
+        "set a number"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 25,
+      "start": 87.8,
+      "end": 93.9,
+      "clipStart": 87.65,
+      "clipEnd": 94.1,
+      "en": "And if you go down—you know, if I set a number at a ridiculous high number, and I go down a little bit, you know, a little bit—",
+      "zh": "然後如果你往下降——妳知道，如果我定了一個高得離譜的數字，再稍微往下降一點點，妳知道，就一點點——",
+      "movie": "__cursor/assets/trump-taco/movie/25.mp3",
+      "tts": "__cursor/assets/trump-taco/tts/25.mp3",
+      "grammar": "1. 「set a number at + 數值」表示「把數字定在某個水準」，介系詞用 at。\n2. 口語中講「a ridiculous high number」，書面更標準的寫法是「a ridiculously high number」（用副詞修飾形容詞 high）。",
+      "vocab": [
+        {
+          "w": "go down",
+          "type": "phr.",
+          "zh": "下降、調降",
+          "audio": "__cursor/assets/trump-taco/tts/w-027.mp3"
+        },
+        {
+          "w": "ridiculous",
+          "type": "adj.",
+          "zh": "荒謬的、高得離譜的",
+          "audio": "__cursor/assets/trump-taco/tts/w-028.mp3"
+        }
+      ],
+      "highlights": [
+        "ridiculous high number",
+        "go down a little bit"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 26,
+      "start": 94.36,
+      "end": 97.88,
+      "clipStart": 94.21,
+      "clipEnd": 98.08,
+      "en": "they want me to hold that number. 145% tariff.",
+      "zh": "他們就希望我死守那個數字。145% 的關稅。",
+      "movie": "__cursor/assets/trump-taco/movie/26.mp3",
+      "tts": "__cursor/assets/trump-taco/tts/26.mp3",
+      "grammar": "1. 「want + 受詞 + to + 原形動詞」表示「希望某人做某事」。\n2. 「hold that number」在這裡表示「維持、守住那個數字不放」。",
+      "vocab": [
+        {
+          "w": "hold that number",
+          "type": "phr.",
+          "zh": "維持那個數字不變",
+          "audio": "__cursor/assets/trump-taco/tts/w-029.mp3"
+        }
+      ],
+      "highlights": [
+        "want me to hold that number"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 27,
+      "start": 98.66,
+      "end": 101.46,
+      "clipStart": 98.51,
+      "clipEnd": 101.66,
+      "en": "Even I said, \"Man, that really got up.\" You know how it got?",
+      "zh": "連我都說：「天啊，那數字真的衝好高。」妳知道是怎麼變那麼高的嗎？",
+      "movie": "__cursor/assets/trump-taco/movie/27.mp3",
+      "tts": "__cursor/assets/trump-taco/tts/27.mp3",
+      "grammar": "1. 「Even I said ...」裡的 even 強調「就連我自己都……」。\n2. 「get up」在這裡指數字「攀升、漲上去」；口語開頭加「Man, ...」表示感嘆「天啊、哇」。",
+      "vocab": [
+        {
+          "w": "get up",
+          "type": "phr.",
+          "zh": "（數字）升上去、攀高",
+          "audio": "__cursor/assets/trump-taco/tts/w-030.mp3"
+        }
+      ],
+      "highlights": [
+        "Even I said",
+        "really got up"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 28,
+      "start": 101.86,
+      "end": 105,
+      "clipStart": 101.71,
+      "clipEnd": 105.2,
+      "en": "Because of fentanyl and many other things, and you added it up.",
+      "zh": "是因為芬太尼和許多其他因素，全部加總起來。",
+      "movie": "__cursor/assets/trump-taco/movie/28.mp3",
+      "tts": "__cursor/assets/trump-taco/tts/28.mp3",
+      "grammar": "1. 「Because of + 名詞」表示原因，後面直接接名詞片語「fentanyl and many other things」（不能接完整子句）。\n2. 「add it up」表示「把它加總起來」，這裡指多項關稅層層疊加。",
+      "vocab": [
+        {
+          "w": "fentanyl",
+          "type": "n.",
+          "zh": "芬太尼（強效合成鴉片類藥物）",
+          "audio": "__cursor/assets/trump-taco/tts/w-031.mp3"
+        },
+        {
+          "w": "add up",
+          "type": "phr.",
+          "zh": "加總、累積起來",
+          "audio": "__cursor/assets/trump-taco/tts/w-032.mp3"
+        }
+      ],
+      "highlights": [
+        "Because of fentanyl",
+        "added it up"
+      ],
+      "cardId": 10,
+      "card": {
+        "id": 10,
+        "cues": [
+          28
+        ],
+        "highlights": [
+          "added it up"
+        ],
+        "items": [
+          {
+            "phrase": "add (it) up",
+            "type": "片語動詞",
+            "zh": "把……加總起來；累積起來"
+          }
+        ],
+        "example": {
+          "en": "Small daily expenses really add up over a year.",
+          "zh": "每天的小額花費一整年累積起來其實很可觀。"
+        },
+        "exampleTts": "__cursor/assets/trump-taco/tts/ex-10.mp3"
+      },
+      "explainAudio": "__cursor/assets/trump-taco/explain/card-10.mp3",
+      "explainDuration": 14
+    },
+    {
+      "id": 29,
+      "start": 105.8,
+      "end": 110.14,
+      "clipStart": 105.65,
+      "clipEnd": 110.34,
+      "en": "I said, \"Where are we now? We're at 145%.\" I said, \"Whoa, that's high.\"",
+      "zh": "我問：「我們現在到哪了？到 145% 了。」我說：「哇，那真高。」",
+      "movie": "__cursor/assets/trump-taco/movie/29.mp3",
+      "tts": "__cursor/assets/trump-taco/tts/29.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    }
+  ]
+}

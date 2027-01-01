@@ -178,6 +178,18 @@
       "sentences": 27,
       "tagline": "BBC 爆笑動物配音短劇，學道地英式口語與雙關冷笑話",
       "blurb": "土撥鼠狂喊 Alan 卻喊錯人、長頸鹿拌嘴、海豹尿尿怕人看、老鷹吐槽貝爾吉羅斯名字像烤爐。27 句濃縮英式日常片語、反意疑問句與文字雙關。"
+    },
+    {
+      "id": "trump-taco",
+      "file": "data/trump-taco.json",
+      "title": "川普回應「TACO 交易」關稅提問",
+      "titleEn": "Trump Lashes Out Over 'TACO Trade' Tariff Question",
+      "film": "The Guardian News (2025/05/29)",
+      "year": 2025,
+      "duration": "1:56",
+      "sentences": 29,
+      "tagline": "白宮記者會現場：記者問「TACO 交易」引爆川普反擊",
+      "blurb": "記者在白宮記者會提問華爾街新詞「TACO 交易」（Trump Always Chickens Out），川普當場反駁並大談美中、美歐關稅談判。29 句學財經新聞高頻片語、數據表達與談判口語。"
     }
   ]
 }

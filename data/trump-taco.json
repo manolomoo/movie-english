@@ -29,12 +29,6 @@
           "type": "n.",
           "zh": "華爾街分析師",
           "audio": "__cursor/assets/trump-taco/tts/w-001.mp3"
-        },
-        {
-          "w": "coin a term",
-          "type": "phr.",
-          "zh": "創造一個新詞彙",
-          "audio": "__cursor/assets/trump-taco/tts/w-002.mp3"
         }
       ],
       "highlights": [
@@ -78,12 +72,6 @@
       "tts": "__cursor/assets/trump-taco/tts/02.mp3",
       "grammar": "1. 「chicken out on + 名詞」表示「在某件事上臨陣退縮、縮手」，TACO 就是 Trump Always Chickens Out 的縮寫。\n2. 「that's why + 子句」用來引出結果，意思是「那就是為什麼……」。",
       "vocab": [
-        {
-          "w": "chicken out",
-          "type": "phr.",
-          "zh": "臨陣退縮、打退堂鼓",
-          "audio": "__cursor/assets/trump-taco/tts/w-003.mp3"
-        },
         {
           "w": "tariff threat",
           "type": "n.",
@@ -216,14 +204,7 @@
       "movie": "__cursor/assets/trump-taco/movie/07.mp3",
       "tts": "__cursor/assets/trump-taco/tts/07.mp3",
       "grammar": "1. 「You mean because ...?」是口語確認對方意思的開頭，意思是「你是說因為……嗎？」。\n2. 「reduce A from X down to Y」表示「把 A 從 X 一路降到 Y」，加上 down 更強調往下降的幅度。",
-      "vocab": [
-        {
-          "w": "reduce ... from ... down to ...",
-          "type": "phr.",
-          "zh": "把……從……降到……",
-          "audio": "__cursor/assets/trump-taco/tts/w-007.mp3"
-        }
-      ],
+      "vocab": [],
       "highlights": [
         "reduced China from 145%",
         "down to 100%"
@@ -265,14 +246,7 @@
       "movie": "__cursor/assets/trump-taco/movie/08.mp3",
       "tts": "__cursor/assets/trump-taco/tts/08.mp3",
       "grammar": "1. 「have to + 原形動詞」表示「必須」，在談判語境中用來表達強制條件。\n2. 「open up」表示「開放（市場、國家）」，比單用 open 更強調原本封閉、現在打開的狀態。",
-      "vocab": [
-        {
-          "w": "open up",
-          "type": "phr.",
-          "zh": "開放（市場、國家）；敞開心胸",
-          "audio": "__cursor/assets/trump-taco/tts/w-008.mp3"
-        }
-      ],
+      "vocab": [],
       "highlights": [
         "open up"
       ],
@@ -345,12 +319,6 @@
       "tts": "__cursor/assets/trump-taco/tts/10.mp3",
       "grammar": "1. 「call up」是「打電話給某人／打電話來」，口語中加上 up 語氣更生動自然。\n2. 重複兩次「Please, let's meet right now.」是口語敘事用來強調對方急迫態度的手法。",
       "vocab": [
-        {
-          "w": "call up",
-          "type": "phr.",
-          "zh": "打電話（來／去）",
-          "audio": "__cursor/assets/trump-taco/tts/w-011.mp3"
-        },
         {
           "w": "right now",
           "type": "adv.",
@@ -440,14 +408,7 @@
       "movie": "__cursor/assets/trump-taco/movie/13.mp3",
       "tts": "__cursor/assets/trump-taco/tts/13.mp3",
       "grammar": "1. 「be willing to + 原形動詞」表示「願意做某事」，否定形式「weren't willing to」表示「原本不願意」。\n2. 這個句型在談判、職場溝通中非常常用，語氣比「didn't want to」更正式客觀。",
-      "vocab": [
-        {
-          "w": "willing to",
-          "type": "phr.",
-          "zh": "願意（做某事）",
-          "audio": "__cursor/assets/trump-taco/tts/w-014.mp3"
-        }
-      ],
+      "vocab": [],
       "highlights": [
         "weren't willing to meet"
       ],
@@ -561,12 +522,6 @@
           "type": "n.",
           "zh": "兆（一萬億）",
           "audio": "__cursor/assets/trump-taco/tts/w-017.mp3"
-        },
-        {
-          "w": "committed to",
-          "type": "phr.",
-          "zh": "承諾要……、致力於……（後接 V-ing 或名詞）",
-          "audio": "__cursor/assets/trump-taco/tts/w-018.mp3"
         }
       ],
       "highlights": [
@@ -684,14 +639,7 @@
       "movie": "__cursor/assets/trump-taco/movie/21.mp3",
       "tts": "__cursor/assets/trump-taco/tts/21.mp3",
       "grammar": "1. 「stone-cold dead」是加強語氣的慣用語，字面是「像石頭一樣冰冷地死去」，用來形容「徹底沒救、毫無生氣」。\n2. 「Six months ago」明確指過去時間點，所以主句用過去簡單式 was。",
-      "vocab": [
-        {
-          "w": "stone-cold dead",
-          "type": "phr.",
-          "zh": "徹底死去、毫無生氣",
-          "audio": "__cursor/assets/trump-taco/tts/w-022.mp3"
-        }
-      ],
+      "vocab": [],
       "highlights": [
         "stone-cold dead"
       ],
@@ -756,14 +704,7 @@
       "movie": "__cursor/assets/trump-taco/movie/23.mp3",
       "tts": "__cursor/assets/trump-taco/tts/23.mp3",
       "grammar": "1. 「nasty」形容問題、語氣或評論時，表示「尖酸刻薄、不友善、令人不快的」，是川普回應記者時最常使用的形容詞之一。\n2. 「like that」放在名詞後面，表示「像那樣的」。",
-      "vocab": [
-        {
-          "w": "nasty",
-          "type": "adj.",
-          "zh": "不友善的、尖酸刻薄的、討厭的",
-          "audio": "__cursor/assets/trump-taco/tts/w-024.mp3"
-        }
-      ],
+      "vocab": [],
       "highlights": [
         "nasty question",
         "like that"
@@ -925,12 +866,6 @@
           "type": "n.",
           "zh": "芬太尼（強效合成鴉片類藥物）",
           "audio": "__cursor/assets/trump-taco/tts/w-031.mp3"
-        },
-        {
-          "w": "add up",
-          "type": "phr.",
-          "zh": "加總、累積起來",
-          "audio": "__cursor/assets/trump-taco/tts/w-032.mp3"
         }
       ],
       "highlights": [

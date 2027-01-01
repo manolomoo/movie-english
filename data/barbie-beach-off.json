@@ -1,0 +1,634 @@
+{
+  "id": "barbie-beach-off",
+  "title": "芭比海灘大戰：Beach You Off",
+  "titleEn": "Beach You Off (Barbie)",
+  "film": "芭比 Barbie",
+  "year": 2023,
+  "duration": "0:41",
+  "youtube": "https://www.youtube.com/watch?v=iGZSC2NxQhk",
+  "youtubeId": "iGZSC2NxQhk",
+  "youtubeShort": "https://youtu.be/iGZSC2NxQhk",
+  "sourceTitle": "Barbie Movie Clip - Beach You Off (2023)",
+  "channel": "Rotten Tomatoes Coming Soon",
+  "sentenceCount": 14,
+  "sentences": [
+    {
+      "id": 1,
+      "start": 1.28,
+      "end": 3.78,
+      "clipStart": 1.13,
+      "clipEnd": 3.92,
+      "en": "Oh, looks like this beach was a little too much beach for you, Ken.",
+      "zh": "喔，看來這片海灘對你來說有點太猛了喔，肯尼。",
+      "movie": "__cursor/assets/barbie-beach-off/movie/01.mp3",
+      "tts": "__cursor/assets/barbie-beach-off/tts/01.mp3",
+      "grammar": "1. 「looks like + 子句」省略了開頭的 It，口語超常用來表示「看起來好像……」。\n2. 「too much + 名詞 + for someone」表示「對某人來說太超過、吃不消」；這裡刻意重複 beach 製造搞笑效果。",
+      "vocab": [
+        {
+          "w": "looks like",
+          "type": "phr.",
+          "zh": "看起來好像",
+          "audio": "__cursor/assets/barbie-beach-off/tts/w-001.mp3"
+        },
+        {
+          "w": "a little too much",
+          "type": "phr.",
+          "zh": "有點太超過、吃不消",
+          "audio": "__cursor/assets/barbie-beach-off/tts/w-002.mp3"
+        }
+      ],
+      "highlights": [
+        "looks like",
+        "too much beach for you"
+      ],
+      "cardId": 1,
+      "card": {
+        "id": 1,
+        "cues": [
+          1
+        ],
+        "highlights": [
+          "looks like",
+          "too much beach for you"
+        ],
+        "items": [
+          {
+            "phrase": "looks like ...",
+            "type": "口語推測",
+            "zh": "看起來好像……（省略 It）"
+          },
+          {
+            "phrase": "too much ... for someone",
+            "type": "常用搭配",
+            "zh": "對某人來說太超過、應付不來"
+          }
+        ],
+        "example": {
+          "en": "Looks like this spicy ramen was a little too much for you.",
+          "zh": "看來這碗辣拉麵對你來說有點太辣了。"
+        },
+        "exampleTts": "__cursor/assets/barbie-beach-off/tts/ex-01.mp3"
+      },
+      "explainAudio": "__cursor/assets/barbie-beach-off/explain/card-01.mp3",
+      "explainDuration": 19
+    },
+    {
+      "id": 2,
+      "start": 3.96,
+      "end": 7.08,
+      "clipStart": 3.85,
+      "clipEnd": 7.2,
+      "en": "If I wasn't severely injured, I would beach you off right now, Ken.",
+      "zh": "要不是我受了重傷，我現在就跟你海灘對決了，肯尼。",
+      "movie": "__cursor/assets/barbie-beach-off/movie/02.mp3",
+      "tts": "__cursor/assets/barbie-beach-off/tts/02.mp3",
+      "grammar": "1. 「If I wasn't ..., I would + 原形動詞」是與現在事實相反的假設語氣（口語常用 wasn't 取代 weren't），表示「要不是我現在……，我就會……」。\n2. 「beach you off」是《芭比》全片最經典的諧音雙關梗：肯尼把「海灘（beach）」當動詞硬湊成「決鬥」，但聽起來很像不雅俚語 beat off，反差感爆表。",
+      "vocab": [
+        {
+          "w": "severely injured",
+          "type": "phr.",
+          "zh": "受重傷、傷勢嚴重",
+          "audio": "__cursor/assets/barbie-beach-off/tts/w-003.mp3"
+        },
+        {
+          "w": "right now",
+          "type": "adv.",
+          "zh": "馬上、現在立刻",
+          "audio": "__cursor/assets/barbie-beach-off/tts/w-004.mp3"
+        }
+      ],
+      "highlights": [
+        "If I wasn't severely injured",
+        "would beach you off"
+      ],
+      "cardId": 2,
+      "card": {
+        "id": 2,
+        "cues": [
+          2
+        ],
+        "highlights": [
+          "If I wasn't severely injured",
+          "would beach you off"
+        ],
+        "items": [
+          {
+            "phrase": "If I wasn't ..., I would ...",
+            "type": "假設語氣",
+            "zh": "要不是我現在……，我就會……"
+          },
+          {
+            "phrase": "severely injured",
+            "type": "固定搭配",
+            "zh": "受重傷、傷勢嚴重"
+          }
+        ],
+        "example": {
+          "en": "If I wasn't so tired, I would go to the gym right now.",
+          "zh": "要不是我這麼累，我現在就去健身房了。"
+        },
+        "exampleTts": "__cursor/assets/barbie-beach-off/tts/ex-02.mp3"
+      },
+      "explainAudio": "__cursor/assets/barbie-beach-off/explain/card-02.mp3",
+      "explainDuration": 28
+    },
+    {
+      "id": 3,
+      "start": 7.26,
+      "end": 8.7,
+      "clipStart": 7.16,
+      "clipEnd": 8.84,
+      "en": "I'll beach off with you any day, Ken.",
+      "zh": "我隨時奉陪跟你海灘對決，肯尼。",
+      "movie": "__cursor/assets/barbie-beach-off/movie/03.mp3",
+      "tts": "__cursor/assets/barbie-beach-off/tts/03.mp3",
+      "grammar": "1. 「any day」放在句尾是超道地的口語用法，意思是「隨時奉陪、哪天都行」，常帶有挑釁或自信滿滿的語氣。\n2. 「I'll + 原形動詞」在這裡表達「我隨時願意……」。",
+      "vocab": [
+        {
+          "w": "any day",
+          "type": "adv.",
+          "zh": "隨時奉陪、哪天都行",
+          "audio": "__cursor/assets/barbie-beach-off/tts/w-005.mp3"
+        }
+      ],
+      "highlights": [
+        "any day"
+      ],
+      "cardId": 3,
+      "card": {
+        "id": 3,
+        "cues": [
+          3
+        ],
+        "highlights": [
+          "any day"
+        ],
+        "items": [
+          {
+            "phrase": "any day",
+            "type": "口語副詞",
+            "zh": "隨時奉陪、哪一天都行"
+          }
+        ],
+        "example": {
+          "en": "I'll take you on in basketball any day.",
+          "zh": "打籃球我隨時奉陪你單挑。"
+        },
+        "exampleTts": "__cursor/assets/barbie-beach-off/tts/ex-03.mp3"
+      },
+      "explainAudio": "__cursor/assets/barbie-beach-off/explain/card-03.mp3",
+      "explainDuration": 12
+    },
+    {
+      "id": 4,
+      "start": 8.88,
+      "end": 9.88,
+      "clipStart": 8.78,
+      "clipEnd": 10.1,
+      "en": "Hold my ice cream, Ken.",
+      "zh": "肯尼，幫我拿著冰淇淋。",
+      "movie": "__cursor/assets/barbie-beach-off/movie/04.mp3",
+      "tts": "__cursor/assets/barbie-beach-off/tts/04.mp3",
+      "grammar": "1. 「Hold my + 物品」源自美式網路迷因「Hold my beer」，字面是「幫我拿一下」，潛台詞是「我要出手了、看我表演」。\n2. 肯尼一本正經叫陣卻要人幫拿冰淇淋，喜劇反差感拉滿。",
+      "vocab": [
+        {
+          "w": "hold",
+          "type": "v.",
+          "zh": "拿著、握住",
+          "audio": "__cursor/assets/barbie-beach-off/tts/w-006.mp3"
+        }
+      ],
+      "highlights": [
+        "Hold my ice cream"
+      ],
+      "cardId": 4,
+      "card": {
+        "id": 4,
+        "cues": [
+          4
+        ],
+        "highlights": [
+          "Hold my ice cream"
+        ],
+        "items": [
+          {
+            "phrase": "Hold my ...",
+            "type": "迷因口語",
+            "zh": "幫我拿一下（暗示「看我出手」）"
+          }
+        ],
+        "example": {
+          "en": "Hold my coffee, I'm going to fix this myself.",
+          "zh": "幫我拿著咖啡，我自己來搞定這件事。"
+        },
+        "exampleTts": "__cursor/assets/barbie-beach-off/tts/ex-04.mp3"
+      },
+      "explainAudio": "__cursor/assets/barbie-beach-off/explain/card-04.mp3",
+      "explainDuration": 17
+    },
+    {
+      "id": 5,
+      "start": 11.32,
+      "end": 12.3,
+      "clipStart": 11.18,
+      "clipEnd": 12.5,
+      "en": "All right, Ken, you're on.",
+      "zh": "好啊，肯尼，來就來！",
+      "movie": "__cursor/assets/barbie-beach-off/movie/05.mp3",
+      "tts": "__cursor/assets/barbie-beach-off/tts/05.mp3",
+      "grammar": "1. 「You're on.」是接受挑戰、打賭或約定時最俐落的口語，意思是「一言為定！我接招了！」。\n2. 前面加上「All right」帶出「好喔，既然你這麼說」的氣勢。",
+      "vocab": [
+        {
+          "w": "you're on",
+          "type": "phr.",
+          "zh": "一言為定、我接招了、來啊",
+          "audio": "__cursor/assets/barbie-beach-off/tts/w-007.mp3"
+        }
+      ],
+      "highlights": [
+        "you're on"
+      ],
+      "cardId": 5,
+      "card": {
+        "id": 5,
+        "cues": [
+          5
+        ],
+        "highlights": [
+          "you're on"
+        ],
+        "items": [
+          {
+            "phrase": "You're on.",
+            "type": "接受挑戰",
+            "zh": "一言為定！來啊！我接招了！"
+          }
+        ],
+        "example": {
+          "en": "A bet on who finishes first? All right, you're on.",
+          "zh": "賭誰先完成嗎？好啊，一言為定。"
+        },
+        "exampleTts": "__cursor/assets/barbie-beach-off/tts/ex-05.mp3"
+      },
+      "explainAudio": "__cursor/assets/barbie-beach-off/explain/card-05.mp3",
+      "explainDuration": 12
+    },
+    {
+      "id": 6,
+      "start": 14.02,
+      "end": 14.68,
+      "clipStart": 13.9,
+      "clipEnd": 14.82,
+      "en": "Let's beach off.",
+      "zh": "來海灘對決吧。",
+      "movie": "__cursor/assets/barbie-beach-off/movie/06.mp3",
+      "tts": "__cursor/assets/barbie-beach-off/tts/06.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 7,
+      "start": 14.96,
+      "end": 17.44,
+      "clipStart": 14.84,
+      "clipEnd": 17.5,
+      "en": "Anyone who wants to beach him off has to beach me off first.",
+      "zh": "誰想找他海灘對決，就得先過我這關。",
+      "movie": "__cursor/assets/barbie-beach-off/movie/07.mp3",
+      "tts": "__cursor/assets/barbie-beach-off/tts/07.mp3",
+      "grammar": "1. 「Anyone who + 動詞」作主詞時視為單數，所以後面的主要動詞用單數「has to」，表示「凡是……的人都必須……」。\n2. 「has to ... first」用在力挺朋友時超有氣勢，就是「想動他，得先過我這關」。",
+      "vocab": [
+        {
+          "w": "anyone who",
+          "type": "phr.",
+          "zh": "凡是……的人",
+          "audio": "__cursor/assets/barbie-beach-off/tts/w-008.mp3"
+        },
+        {
+          "w": "have to",
+          "type": "v.",
+          "zh": "必須、不得不",
+          "audio": "__cursor/assets/barbie-beach-off/tts/w-009.mp3"
+        }
+      ],
+      "highlights": [
+        "Anyone who wants to",
+        "has to",
+        "first"
+      ],
+      "cardId": 6,
+      "card": {
+        "id": 6,
+        "cues": [
+          7
+        ],
+        "highlights": [
+          "Anyone who wants to",
+          "has to",
+          "first"
+        ],
+        "items": [
+          {
+            "phrase": "Anyone who ... has to ... first",
+            "type": "霸氣句型",
+            "zh": "凡是想……的人，都得先……（先過我這關）"
+          }
+        ],
+        "example": {
+          "en": "Anyone who wants to talk to him has to go through me first.",
+          "zh": "誰想找他談，都得先過我這關。"
+        },
+        "exampleTts": "__cursor/assets/barbie-beach-off/tts/ex-06.mp3"
+      },
+      "explainAudio": "__cursor/assets/barbie-beach-off/explain/card-06.mp3",
+      "explainDuration": 15
+    },
+    {
+      "id": 8,
+      "start": 17.52,
+      "end": 19.6,
+      "clipStart": 17.45,
+      "clipEnd": 19.75,
+      "en": "I will beach both of you off at the same time.",
+      "zh": "我一次把你們兩個一起海灘對決掉。",
+      "movie": "__cursor/assets/barbie-beach-off/movie/08.mp3",
+      "tts": "__cursor/assets/barbie-beach-off/tts/08.mp3",
+      "grammar": "1. 「both of you」指「你們兩個人一起」，強調兩個都不放過。\n2. 「at the same time」表示「同時」，放在句尾加強「一打二」的氣勢。",
+      "vocab": [
+        {
+          "w": "both of you",
+          "type": "phr.",
+          "zh": "你們兩個",
+          "audio": "__cursor/assets/barbie-beach-off/tts/w-010.mp3"
+        },
+        {
+          "w": "at the same time",
+          "type": "phr.",
+          "zh": "同時、一起",
+          "audio": "__cursor/assets/barbie-beach-off/tts/w-011.mp3"
+        }
+      ],
+      "highlights": [
+        "both of you",
+        "at the same time"
+      ],
+      "cardId": 7,
+      "card": {
+        "id": 7,
+        "cues": [
+          8
+        ],
+        "highlights": [
+          "both of you",
+          "at the same time"
+        ],
+        "items": [
+          {
+            "phrase": "both of you",
+            "type": "數量代名詞",
+            "zh": "你們兩個人"
+          },
+          {
+            "phrase": "at the same time",
+            "type": "時間片語",
+            "zh": "同時、一起"
+          }
+        ],
+        "example": {
+          "en": "I can't talk to both of you at the same time.",
+          "zh": "我沒辦法同時跟你們兩個人講話。"
+        },
+        "exampleTts": "__cursor/assets/barbie-beach-off/tts/ex-07.mp3"
+      },
+      "explainAudio": "__cursor/assets/barbie-beach-off/explain/card-07.mp3",
+      "explainDuration": 14
+    },
+    {
+      "id": 9,
+      "start": 19.82,
+      "end": 21.4,
+      "clipStart": 19.75,
+      "clipEnd": 21.43,
+      "en": "But you don't even know how to beach yourself off.",
+      "zh": "但你連自己怎麼海灘對決都不會啊。",
+      "movie": "__cursor/assets/barbie-beach-off/movie/09.mp3",
+      "tts": "__cursor/assets/barbie-beach-off/tts/09.mp3",
+      "grammar": "1. 「don't even know how to + 原形動詞」表示「連怎麼……都不會」，加上 even 讓吐槽語氣更強烈。\n2. 反身代名詞「yourself」指「你自己」，原本想吐槽實力不夠，配上 beach off 卻更讓人噴飯。",
+      "vocab": [
+        {
+          "w": "not even",
+          "type": "adv.",
+          "zh": "甚至連……都不",
+          "audio": "__cursor/assets/barbie-beach-off/tts/w-012.mp3"
+        },
+        {
+          "w": "know how to",
+          "type": "phr.",
+          "zh": "知道怎麼……、會做……",
+          "audio": "__cursor/assets/barbie-beach-off/tts/w-013.mp3"
+        }
+      ],
+      "highlights": [
+        "don't even know how to",
+        "yourself"
+      ],
+      "cardId": 8,
+      "card": {
+        "id": 8,
+        "cues": [
+          9
+        ],
+        "highlights": [
+          "don't even know how to"
+        ],
+        "items": [
+          {
+            "phrase": "don't even know how to + V",
+            "type": "吐槽句型",
+            "zh": "連怎麼……都不會"
+          }
+        ],
+        "example": {
+          "en": "You don't even know how to swim, so don't jump in.",
+          "zh": "你連怎麼游泳都不會，別往下跳。"
+        },
+        "exampleTts": "__cursor/assets/barbie-beach-off/tts/ex-08.mp3"
+      },
+      "explainAudio": "__cursor/assets/barbie-beach-off/explain/card-08.mp3",
+      "explainDuration": 15
+    },
+    {
+      "id": 10,
+      "start": 21.44,
+      "end": 22.5,
+      "clipStart": 21.43,
+      "clipEnd": 22.51,
+      "en": "How are you going to beach both of us off?",
+      "zh": "你到底要怎麼同時對付我們兩個？",
+      "movie": "__cursor/assets/barbie-beach-off/movie/10.mp3",
+      "tts": "__cursor/assets/barbie-beach-off/tts/10.mp3",
+      "grammar": "1. 「How are you going to + 原形動詞?」用來反問「你打算怎麼……？」，口語常連讀成 How are you gonna...?。\n2. 和前一句連在一起，形成「連 A 都做不到，怎麼可能做到 B」的吐槽語氣。",
+      "vocab": [
+        {
+          "w": "be going to",
+          "type": "phr.",
+          "zh": "打算、將要",
+          "audio": "__cursor/assets/barbie-beach-off/tts/w-014.mp3"
+        }
+      ],
+      "highlights": [
+        "How are you going to",
+        "both of us"
+      ],
+      "cardId": null,
+      "card": null
+    },
+    {
+      "id": 11,
+      "start": 22.52,
+      "end": 23.22,
+      "clipStart": 22.51,
+      "clipEnd": 23.38,
+      "en": "It doesn't make sense.",
+      "zh": "這根本說不通啊。",
+      "movie": "__cursor/assets/barbie-beach-off/movie/11.mp3",
+      "tts": "__cursor/assets/barbie-beach-off/tts/11.mp3",
+      "grammar": "1. 「make sense」是英文必背的高頻片語，意思是「合理、有道理、說得通」。\n2. 否定句「It doesn't make sense.」超實用，遇到邏輯不通或荒謬的事就能直接講。",
+      "vocab": [
+        {
+          "w": "make sense",
+          "type": "phr.",
+          "zh": "合理、說得通、有道理",
+          "audio": "__cursor/assets/barbie-beach-off/tts/w-015.mp3"
+        }
+      ],
+      "highlights": [
+        "doesn't make sense"
+      ],
+      "cardId": 9,
+      "card": {
+        "id": 9,
+        "cues": [
+          11
+        ],
+        "highlights": [
+          "doesn't make sense"
+        ],
+        "items": [
+          {
+            "phrase": "It doesn't make sense.",
+            "type": "高頻口語",
+            "zh": "這說不通、不合理、沒道理"
+          }
+        ],
+        "example": {
+          "en": "That price doesn't make sense. It's way too expensive.",
+          "zh": "這價格不合理，貴得太誇張了。"
+        },
+        "exampleTts": "__cursor/assets/barbie-beach-off/tts/ex-09.mp3"
+      },
+      "explainAudio": "__cursor/assets/barbie-beach-off/explain/card-09.mp3",
+      "explainDuration": 15
+    },
+    {
+      "id": 12,
+      "start": 23.46,
+      "end": 24.84,
+      "clipStart": 23.38,
+      "clipEnd": 24.9,
+      "en": "Why are you getting emotional?",
+      "zh": "你幹嘛突然走心啊？",
+      "movie": "__cursor/assets/barbie-beach-off/movie/12.mp3",
+      "tts": "__cursor/assets/barbie-beach-off/tts/12.mp3",
+      "grammar": "1. 「get + 形容詞」表示狀態轉變，意思是「變得……」，比 be 動詞更有「情緒突然上來」的動態感。\n2. 「get emotional」指「情緒激動、走心、認真起來」，吵架時這樣反問超容易火上加油。",
+      "vocab": [
+        {
+          "w": "get emotional",
+          "type": "phr.",
+          "zh": "情緒激動、走心",
+          "audio": "__cursor/assets/barbie-beach-off/tts/w-016.mp3"
+        }
+      ],
+      "highlights": [
+        "getting emotional"
+      ],
+      "cardId": 10,
+      "card": {
+        "id": 10,
+        "cues": [
+          12
+        ],
+        "highlights": [
+          "getting emotional"
+        ],
+        "items": [
+          {
+            "phrase": "get emotional",
+            "type": "情緒片語",
+            "zh": "情緒激動、走心、動氣"
+          }
+        ],
+        "example": {
+          "en": "Don't get emotional; we're just having a discussion.",
+          "zh": "別激動，我們只是在討論而已。"
+        },
+        "exampleTts": "__cursor/assets/barbie-beach-off/tts/ex-10.mp3"
+      },
+      "explainAudio": "__cursor/assets/barbie-beach-off/explain/card-10.mp3",
+      "explainDuration": 20
+    },
+    {
+      "id": 13,
+      "start": 24.94,
+      "end": 26.26,
+      "clipStart": 24.9,
+      "clipEnd": 26.5,
+      "en": "I'm gonna beach both of you off!",
+      "zh": "我就是要一次對付你們兩個！",
+      "movie": "__cursor/assets/barbie-beach-off/movie/13.mp3",
+      "tts": "__cursor/assets/barbie-beach-off/tts/13.mp3",
+      "grammar": "",
+      "vocab": [],
+      "highlights": [],
+      "cardId": null,
+      "card": null,
+      "skip": true
+    },
+    {
+      "id": 14,
+      "start": 26.72,
+      "end": 27.96,
+      "clipStart": 26.58,
+      "clipEnd": 28.2,
+      "en": "Nobody's gonna beach anyone off.",
+      "zh": "誰都不准跟任何人海灘對決！",
+      "movie": "__cursor/assets/barbie-beach-off/movie/14.mp3",
+      "tts": "__cursor/assets/barbie-beach-off/tts/14.mp3",
+      "grammar": "1. 「Nobody's gonna + 原形動詞」是「Nobody is going to ...」的口語縮寫，用來霸氣收尾制止大家：「誰都不會／不准做這件事」。\n2. 因為主詞 Nobody 本身已經是否定，受詞要配「anyone」而不是 no one，避免雙重否定。",
+      "vocab": [
+        {
+          "w": "nobody",
+          "type": "pron.",
+          "zh": "沒有人、誰也不",
+          "audio": "__cursor/assets/barbie-beach-off/tts/w-017.mp3"
+        },
+        {
+          "w": "gonna",
+          "type": "phr.",
+          "zh": "going to 的口語縮寫",
+          "audio": "__cursor/assets/barbie-beach-off/tts/w-018.mp3"
+        }
+      ],
+      "highlights": [
+        "Nobody's gonna",
+        "anyone"
+      ],
+      "cardId": null,
+      "card": null
+    }
+  ]
+}
